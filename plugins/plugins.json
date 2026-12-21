@@ -29,11 +29,18 @@
     "agent-skills@addy-agent-skills": true,
     "andrej-karpathy-skills@karpathy-skills": true,
     "mattpocock-skills@claude-plugins-official": true,
-    "context-mode@context-mode": true,
+    "context-mode@context-mode": false,
     "taste-skill@taste-skill": true,
-    "ui-craft@ui-craft": true
+    "ui-craft@ui-craft": true,
+    "ecc@ecc": true
   },
   "extraKnownMarketplaces": {
+    "ecc": {
+      "source": {
+        "source": "github",
+        "repo": "affaan-m/ECC"
+      }
+    },
     "claude-plugins-official": {
       "source": {
         "source": "github",

@@ -200,6 +200,30 @@ Só o evento e o que faz (o comando completo fica no meu PC).
 
 Reservas: hook `SessionEnd` ao fechar cada conversa, tarefa diária às 21h e o pedido "atualiza meu kit no GitHub".
 
+## Quem fez
+
+Kit feito por **Matheus Ribeiro**, desenvolvedor web em Umuarama-PR e fundador da
+**[Syntaxis Tech](https://www.syntaxistech.com.br/syntaxis/)** (sites, apps e automações com IA para negócios).
+
+- 🌐 [Site da Syntaxis Tech](https://www.syntaxistech.com.br/syntaxis/)
+- 🗂️ [Portfólio](https://matheus-sites.vercel.app/portfolio/)
+- 👤 [Meu perfil no GitHub](https://github.com/matheus-rib1108)
+- 💼 [LinkedIn](https://www.linkedin.com/in/matheusribdev)
+- 📸 [Instagram](https://www.instagram.com/matheusribdev)
+- 𝕏 [X / Twitter](https://x.com/matheusribdev)
+- 📝 [TabNews](https://www.tabnews.com.br/matheusribdev)
+
+Quer um site, app ou robô de WhatsApp para o seu negócio? Fale comigo pelo
+[site da Syntaxis Tech](https://www.syntaxistech.com.br/syntaxis/).
+
+## Links úteis
+
+- [Documentação do Claude Code](https://code.claude.com/docs/pt/overview)
+- [O que são skills](https://platform.claude.com/docs/pt-BR/agents-and-tools/agent-skills/overview)
+- [Plugins do Claude Code](https://code.claude.com/docs/pt/plugins)
+- [Conectores MCP](https://modelcontextprotocol.io/docs/getting-started/intro)
+- [Skills oficiais da Anthropic](https://github.com/anthropics/skills)
+
 ## Avalie e sugira
 
 Usou alguma skill? A sua nota ajuda outras pessoas a escolher e me mostra o que melhorar.

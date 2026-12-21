@@ -256,3 +256,10 @@ Marca real com cores parecidas: Conta Azul (azul + neutros) — https://contaazu
 8. **No Brasil, cheque política e futebol**: verde+amarelo juntos, vermelho dominante em serviço profissional e combinações de clube local podem afastar parte do público.
 9. **Em comida, a foto manda.** Fundo neutro (creme, branco quente ou quase-preto) deixa a comida apetitosa; "vermelho dá fome" é mito, o vermelho só funciona como atenção e reconhecimento da categoria.
 10. **Teste com gente e com ferramenta**: confira cada par no WebAIM Contrast Checker ou no DevTools e simule daltonismo (DevTools → Rendering → Emulate vision deficiencies) antes de publicar.
+
+### Extras 60/30/10 (reel Daniel Machado, 26/11/2026; contraste conferido com scripts/contraste.mjs)
+| Negócio | 60% base | 30% estrutura | 10% impacto (só CTA) | Contraste |
+|---|---|---|---|---|
+| Clínica odontológica | Porcelana `#EDF3F2` | Azul `#0B5D7A` (texto 6.54:1) | Laranja `#FF8C42` com texto `#1B1416` (7.84:1) | laranja como texto no fundo REPROVA (2.06:1): só fundo de botão |
+| Vinícola / clube do vinho (dark) | Rolha `#1B1416` | Rosé `#E7C9C0` (texto 11.67:1) | Rubi `#D6174F` com texto `#FFFFFF` (5.13:1) | rubi como texto no fundo escuro só ≥24px (3.54:1) |
+| Coworking / café | Concreto `#DCDBD6` | Ameixa `#6B2D5C` (texto 7.03:1) | Verde-limão `#A3E635` com texto `#1B1416` (12.02:1) | limão no fundo claro REPROVA (1.09:1): botão precisa de borda/sombra escura |

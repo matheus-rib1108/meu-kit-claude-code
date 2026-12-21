@@ -998,7 +998,7 @@
    "fonte": "coreyhaines31/marketingskills",
    "licenca": "MIT",
    "modo": "copia",
-   "descricao": "Cria títulos, textos e variações de anúncio para testar."
+   "descricao": "Cria variações de anúncios"
   },
   "content-strategy": {
    "area": "marketing-e-vendas",
@@ -1012,7 +1012,7 @@
    "fonte": "coreyhaines31/marketingskills",
    "licenca": "MIT",
    "modo": "copia",
-   "descricao": "Sequências de e-mail automáticas (boas-vindas, reativação, promoção)."
+   "descricao": "Sequências e campanhas de e-mail"
   },
   "cold-email": {
    "area": "marketing-e-vendas",
@@ -1033,14 +1033,14 @@
    "fonte": "coreyhaines31/marketingskills",
    "licenca": "MIT",
    "modo": "copia",
-   "descricao": "Planeja o lançamento de um produto ou novidade."
+   "descricao": "Plano de lançamento"
   },
   "lead-magnets": {
    "area": "marketing-e-vendas",
    "fonte": "coreyhaines31/marketingskills",
    "licenca": "MIT",
    "modo": "copia",
-   "descricao": "Cria materiais gratuitos (e-book, checklist, cupom) para conseguir contatos."
+   "descricao": "Iscas digitais para captar contatos"
   },
   "marketing-ideas": {
    "area": "marketing-e-vendas",
@@ -1054,35 +1054,35 @@
    "fonte": "coreyhaines31/marketingskills",
    "licenca": "MIT",
    "modo": "copia",
-   "descricao": "Plano de marketing completo para um cliente ou para o seu negócio."
+   "descricao": "Plano de marketing completo"
   },
   "pricing": {
    "area": "marketing-e-vendas",
    "fonte": "coreyhaines31/marketingskills",
    "licenca": "MIT",
    "modo": "copia",
-   "descricao": "Ajuda a definir preço, pacotes e planos."
+   "descricao": "Preços e pacotes"
   },
   "customer-research": {
    "area": "marketing-e-vendas",
    "fonte": "coreyhaines31/marketingskills",
    "licenca": "MIT",
    "modo": "copia",
-   "descricao": "Pesquisa com clientes: o que perguntar e como tirar conclusões das respostas."
+   "descricao": "Pesquisa o que os clientes dizem e querem"
   },
   "competitors": {
    "area": "marketing-e-vendas",
    "fonte": "coreyhaines31/marketingskills",
    "licenca": "MIT",
    "modo": "copia",
-   "descricao": "Páginas de comparação com concorrentes (\"X vs Y\", \"alternativa a X\")."
+   "descricao": "Páginas de comparação com concorrentes"
   },
   "programmatic-seo": {
    "area": "marketing-e-vendas",
    "fonte": "coreyhaines31/marketingskills",
    "licenca": "MIT",
    "modo": "copia",
-   "descricao": "Cria muitas páginas de SEO a partir de um modelo e uma lista de dados."
+   "descricao": "Muitas páginas de SEO a partir de dados"
   },
   "prospecting": {
    "area": "marketing-e-vendas",
@@ -1405,6 +1405,1000 @@
    "modo": "copia",
    "area": "outras",
    "descricao": "Coloca 12 agentes em paralelo para achar os 3 melhores clientes pagantes para um serviço (8 caçadores, 1 verificador e 3 jurados que votam às cegas) e entrega a"
+  },
+  "ab-testing": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Planeja testes A/B"
+  },
+  "analytics": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Plano de métricas e rastreamento"
+  },
+  "aso": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Melhora a página do app nas lojas"
+  },
+  "attribution": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Mostra qual canal trouxe a venda"
+  },
+  "churn-prevention": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Reduz cancelamentos"
+  },
+  "co-marketing": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Parcerias de divulgação com outras marcas"
+  },
+  "community-marketing": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Cria e cuida de comunidades"
+  },
+  "competitor-profiling": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Dossiê de um concorrente"
+  },
+  "conversion-tracking": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Configura rastreio de conversões e GTM"
+  },
+  "directory-submissions": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Cadastro em diretórios e listas"
+  },
+  "events": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Divulgação por eventos e webinars"
+  },
+  "free-tools": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Ferramentas grátis para atrair clientes"
+  },
+  "image": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Imagens de marketing com IA"
+  },
+  "influencer-marketing": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Campanhas com influenciadores"
+  },
+  "link-building": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Conseguir links para o site"
+  },
+  "marketing-loops": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Ciclos de crescimento que se alimentam"
+  },
+  "onboarding": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Primeira experiência do novo usuário"
+  },
+  "paywalls": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Telas de upgrade e assinatura"
+  },
+  "popups": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Pop-ups e captura de contatos"
+  },
+  "public-relations": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Imprensa e assessoria"
+  },
+  "referrals": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Programas de indicação"
+  },
+  "reverse-engineer-marketing": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Descobre como uma marca faz marketing"
+  },
+  "revops": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Organiza o funil entre marketing e vendas"
+  },
+  "sales-enablement": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Materiais e roteiros de vendas"
+  },
+  "signup": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Melhora a tela de cadastro"
+  },
+  "sms": {
+   "area": "marketing-e-vendas",
+   "fonte": "coreyhaines31/marketingskills",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Campanhas por SMS"
+  },
+  "unslop": {
+   "area": "sites-e-design",
+   "fonte": "heydamir/unslop",
+   "licenca": "CC-BY-4.0",
+   "modo": "copia",
+   "descricao": "Tira a cara de IA de telas, de Damir Sokolovsky: acha os sinais, propõe direção e refaz em etapas"
+  },
+  "hue": {
+   "area": "sites-e-design",
+   "fonte": "dominikmartn/hue",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Transforma a identidade visual de uma marca em uma skill de design própria"
+  },
+  "shadcn": {
+   "area": "sites-e-design",
+   "fonte": "shadcn-ui/ui",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Skill oficial para adicionar e atualizar componentes shadcn/ui"
+  },
+  "consultor-investimentos": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Consultor educativo de investimentos para o Brasil — busca as taxas de hoje (Selic, CDI, IPCA, Tesouro), simula quanto um valor rende em cada opção (Tesouro Sel"
+  },
+  "hyperframes": {
+   "fonte": "heygen-com/hyperframes",
+   "licenca": "sem licença",
+   "modo": "link",
+   "area": "outras",
+   "descricao": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps,"
+  },
+  "hyperframes-cli": {
+   "fonte": "heygen-com/hyperframes",
+   "licenca": "sem licença",
+   "modo": "link",
+   "area": "outras",
+   "descricao": "The HyperFrames CLI by job - scaffold, check, look at frames, edit the timeline, preview, render locally or in the cloud, publish, project history - plus readin"
+  },
+  "hyperframes-registry": {
+   "fonte": "heygen-com/hyperframes",
+   "licenca": "sem licença",
+   "modo": "link",
+   "area": "outras",
+   "descricao": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlay"
+  },
+  "media-use": {
+   "fonte": "heygen-com/hyperframes",
+   "licenca": "sem licença",
+   "modo": "link",
+   "area": "outras",
+   "descricao": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour "
+  },
+  "video-afiliado": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Faz vídeos de produtos para afiliado da Shopee (Shopee Vídeo / Afiliados) e do TikTok Shop, dentro da lei brasileira (CDC, CONAR, Anvisa, Inmetro, Anatel, direi"
+  },
+  "brand-identity": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Brand identity sets from one brief - logo, typography and colour palette built together, measured (contrast, colour blindness, glyph coverage, font licences, sm"
+  },
+  "dimensional-drawing": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Make an Apple-style monochrome dimensional drawing of a UI component or physical product — title-block summary plus one dense drawing sheet with variable-based "
+  },
+  "dimensional-drawing-motion": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Turn a finished dimensional drawing sheet into a ~10 s Apple-style motion film — lines draw themselves in, the camera pulls back, layers lift into an exploded v"
+  },
+  "motionsites-web-builder": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Build award-level, cinematic websites, landing pages and hero sections, or detailed prompts for Lovable, Bolt and v0, using top MotionSites designs, real media "
+  },
+  "earshot": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Listen with earshot whenever you must judge, choose, trim, verify or compare sound you cannot hear - picking a sound effect, music or ambience from candidates, "
+  },
+  "real-sound": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Build premium, realistic soundtracks for code-made videos and animations from real licensed recordings - launch films, product and feature videos, UI walkthroug"
+  },
+  "article-writing": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand gui"
+  },
+  "content-engine": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns."
+  },
+  "deep-research": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Run autonomous multi-step research via Google Gemini Deep Research Agent."
+  },
+  "email-draft-polish": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Draft, rewrite, or condense emails with target tone, length, and audience; use for cold outreach, replies, status updates, or escalations where clarity and brev"
+  },
+  "frontend-slides": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files."
+  },
+  "html2pptx": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Convert HTML slides into native PowerPoint elements."
+  },
+  "investor-materials": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Create and update pitch decks, one-pagers, investor memos, accelerator applications, financial models, and fundraising materials."
+  },
+  "jaw-diagram": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "SVG diagrams, charts, interactive visualizations, and visual reports or explainer documents; PDF output uses jaw-pdf"
+  },
+  "jaw-docx": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Word DOCX create, read, edit, review."
+  },
+  "jaw-pdf": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "PDF 읽기·생성·편집·리뷰."
+  },
+  "jaw-pptx": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "PowerPoint PPTX create, read, edit, review."
+  },
+  "jaw-xlsx": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Excel XLSX create, read, edit, analyze."
+  },
+  "market-research": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Conduct market research, competitive analysis, investor due diligence, and industry intelligence with source attribution and decision-oriented summaries."
+  },
+  "prompt-engineering": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": ">"
+  },
+  "summarize": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Summarize or extract text/transcripts from URLs, podcasts, and local files (great fallback for “transcribe this YouTube/video”)."
+  },
+  "transcribe": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Transcribe audio files to text with optional diarization and known-speaker hints."
+  },
+  "ux-researcher": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "UX research toolkit: data-driven persona generation, customer journey mapping, usability testing frameworks, research synthesis."
+  },
+  "adaptar-atividade-inclusiva": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Adapta atividades, provas e materiais para estudantes com deficiência, TEA, TDAH, dislexia, altas habilidades e outras necessidades, mantendo o objetivo de apre"
+  },
+  "analisar-artigo-cientifico": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Lê, resume e avalia criticamente artigos científicos da área da saúde, com PICO, desenho do estudo, vieses e nível de evidência, prepara roteiros para clube de "
+  },
+  "analisar-desempenho-da-prova": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Analisa os resultados de provas objetivas de Medicina pela Teoria Clássica dos Testes, calculando índice de dificuldade, índice de discriminação e funcionamento"
+  },
+  "corrigir-e-dar-feedback": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Cria rubricas de avaliação, corrige trabalhos e redações com base em critérios e escreve feedback individual construtivo para alunos, incluindo correção de reda"
+  },
+  "corrigir-e-dar-feedback-medicina": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Cria rubricas e corrige avaliações discursivas, relatórios de prática, seminários, portfólios e desempenho em tutoria de alunos de Medicina, com nota sugerida p"
+  },
+  "criar-caso-clinico-tutoria": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Cria casos clínicos e problemas para tutoria PBL e TBL no ciclo básico de Medicina, em aberturas progressivas com objetivos de aprendizagem de ciências básicas,"
+  },
+  "criar-documentos-planilhas-slides": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Cria documentos de texto, planilhas com fórmulas e apresentações de slides organizados e prontos para usar no Google Docs, Planilhas, Apresentações, Word, Excel"
+  },
+  "criar-marketing-e-instagram": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Cria estratégias e conteúdos de marketing para pequenos negócios e profissionais: ofertas, textos de venda, legendas, roteiros de Reels, carrosséis, stories e c"
+  },
+  "criar-materiais-de-estudo-medicina": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Cria materiais de estudo para acadêmicos de Medicina do ciclo básico: roteiros de aulas práticas de laboratório (anatomia, histologia, microbiologia, fisiologia"
+  },
+  "criar-provas-e-questoes": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Elabora provas, listas de exercícios e questões com gabarito comentado em níveis da taxonomia de Bloom, nos estilos ENEM, vestibular, ENADE, concurso e prova de"
+  },
+  "criar-questoes-enamed": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Elabora questões e provas de múltipla escolha no modelo do ENAMED (Inep): 4 alternativas (A a D), uma única correta, caso clínico ou situação do SUS, distratore"
+  },
+  "ensinar-medicina-casos-clinicos": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Cria materiais para o ensino de Medicina e cursos da saúde segundo as DCN de Medicina de 2014: casos clínicos para PBL e TBL, estações de OSCE, cenários de simu"
+  },
+  "escrever-comunicados-escolares": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Redige mensagens para pais, alunos, coordenação e direção, pareceres descritivos, relatórios de turma, atas de reunião e e-mails institucionais com tom respeito"
+  },
+  "escrever-emails-e-whatsapp": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Escreve e-mails profissionais e mensagens de WhatsApp para clientes, colegas e instituições, incluindo cobrança, follow-up, proposta, resposta a reclamação e pr"
+  },
+  "montar-orcamento-e-preco": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Monta orçamentos e propostas comerciais de serviços, calcula preço com custos, impostos e margem, e compara pacotes básico, completo e premium."
+  },
+  "montar-osce-e-simulacao": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Monta estações de OSCE, cenários de simulação realística, fichas de Mini-CEX e treinos de comunicação com o protocolo SPIKES para o ensino de habilidades clínic"
+  },
+  "pesquisar-e-planejar": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Pesquisa na internet com fontes, compara opções, faz brainstorm de ideias e transforma objetivos em planos de ação com etapas e prazos, incluindo pesquisa de me"
+  },
+  "planejar-aula-bncc": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Cria planos de aula, sequências didáticas, roteiros de slides e atividades com metodologias ativas alinhados à BNCC, da Educação Infantil ao Ensino Médio."
+  },
+  "planejar-disciplina-universitaria": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Apoia professores do ensino superior com plano de ensino a partir da ementa e das Diretrizes Curriculares, orientação de TCC e iniciação científica, projetos pa"
+  },
+  "preparar-aula-ciclo-basico": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Prepara aulas de disciplinas do ciclo básico de Medicina com correlação clínica, objetivos por verbos de Bloom, roteiro de aula dialogada, metodologias ativas c"
+  },
+  "resumir-arquivos-e-audios": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Lê, resume e organiza o conteúdo de PDFs, documentos, planilhas, links, vídeos, arquivos .zip e áudios, transcrevendo falas e destacando prazos, valores e taref"
+  },
+  "revisar-texto-natural": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Revisa e reescreve textos acadêmicos e profissionais em português do Brasil para soarem naturais e claros, corrigindo gramática e ortografia, removendo marcas d"
+  },
+  "reanimate": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Clone a section, widget, page or animation from any reference (a live website URL, a screen recording, an mp4/mov/webm, a gif, a Lottie file, a prototype export"
+  },
+  "claude-wrapped": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Retrospectiva do ano no Claude Code no estilo \"Spotify Wrapped\"."
+  },
+  "pedir-ao-codex": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Delega uma tarefa ao Codex (ChatGPT/OpenAI) e traz a resposta de volta."
+  },
+  "animated-chart": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Make a looping animated chart for LinkedIn or a newsletter in code with Claude Code."
+  },
+  "apple-launch-film": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Rebuild an Apple-style Mac launch film entirely in code with Claude Code."
+  },
+  "audio-driven-motion": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Make video whose motion is driven by an audio track (a talking or singing avatar with body motion, or music-reactive motion) using open-weights LTX-2 audio-to-v"
+  },
+  "background-matte": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Remove or replace backgrounds and pull mattes with open-weights BiRefNet in ComfyUI (stills to transparent or solid colour, video background removal), plus Plat"
+  },
+  "brand-intake": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "The setup step every other skill in this pack reads."
+  },
+  "camera-control": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Animate a still with an explicit, repeatable camera move (named trajectories such as orbit, dolly or crane, or drawn ATI point tracks) using open-weights Wan Fu"
+  },
+  "camera-lens-lut": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Apply film-style camera moves (handheld, push, drift), lens effects, a 3D .cube grade LUT and letterboxing to a clip in ComfyUI with the bundled Backlot node pa"
+  },
+  "character-swap-h3": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Swap a person, face or object in an existing clip for a reference image using open-weights MiniMax H3 (local weights) with D3voz's one-click swap nodes, or an o"
+  },
+  "comfyui-connect": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Submit ComfyUI API-format workflows to any ComfyUI server (local, a Google Colab tunnel, or a hosted instance), poll for completion, download outputs, upload in"
+  },
+  "comfyui-preflight": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Check, before submitting, that a ComfyUI server has every node type and model weight file a workflow needs."
+  },
+  "continuity-check": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Sweep adjacent shots and takes for continuity breaks (cast, wardrobe, props, grade, lighting, screen direction, timing) at plan level and take level, and report"
+  },
+  "control-to-video": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Generate video that follows a control signal (depth, OpenPose skeleton or canny edges extracted from a reference or previs clip) with open-weights LTX-2 and Wan"
+  },
+  "effect-recipe-read": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Reverse-engineer a video effect into a reusable JSON recipe: a local Qwen3-VL 8B reads START/MIDDLE/END frames of a reference clip and writes the end-frame and "
+  },
+  "film-assembly": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Cut the final film with ffmpeg - normalise clips to one size/fps, join with cuts or crossfades (optionally snapped to music beats), lay narration over a ducked "
+  },
+  "flux3-klein-stills": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Generate stills and keyframes with open-weights FLUX Klein (distilled FLUX 3 Klein, FLUX 3 Klein base with prompt upsampling, or FLUX.2 Klein 4B/9B) through Com"
+  },
+  "frame-interpolation": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Raise a clip's frame rate (e.g."
+  },
+  "google-colab-runner": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Run video-director productions on Google Colab."
+  },
+  "image-edit": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Edit a still with open-weights Qwen-Image-Edit in ComfyUI - instruction edits, new camera angles, push-in, coverage close-ups, relighting, and outpainting to a "
+  },
+  "image-to-3d": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Turn a still (or 4 views) into a GLB mesh with open-weights TRELLIS.2 or Pixal3D in ComfyUI."
+  },
+  "launch-video": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Make a 30-45 second product launch video in code with Claude Code, the kind SaaS companies post on launch day."
+  },
+  "lip-sync": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Make a character speak or sing to an audio track with open weights in ComfyUI - talking shot from a photo + audio (LTX-2.3), re-dub an existing video (LTX-2.3 I"
+  },
+  "loop-cover": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Turn a newsletter or blog cover into a seamless looping GIF at 896 x 640, 180 frames at 20fps."
+  },
+  "lora-training": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Train a LoRA (character, product, style or motion) for an open-weights image or video model with ostris/ai-toolkit, behind a hard human approval gate on the dat"
+  },
+  "ltx-iclora-utils": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "LTX-2.3/2.5 IC-LoRA and LoRA utility graphs: motion transfer from a reference clip, motion-guided i2v, LTX-2.5 effects, plus official templates for subtitle and"
+  },
+  "ltx25-image-to-video": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Animate a still into a shot with open-weights LTX-2.5 in ComfyUI (image-to-video with optional last frame, or text-to-video), including LTX's native audio laten"
+  },
+  "milestone-reveal": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Make a 12-second looping milestone clip in code with Claude Code."
+  },
+  "model-showdown": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Give the same motion brief to three AI models, keep each first try, render all three the same way and stack them into one comparison video with model names and "
+  },
+  "motion-brief-writer": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Turns a rough idea for an animated graphic into a precise build brief for Claude Code, in your own brand."
+  },
+  "motion-effects": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Build any of 16 premium motion effects from scratch in your own brand, as one 8-second looping HTML file with window.seek(seconds) so it exports frame-exact to "
+  },
+  "motion-prompt-writer": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Write a complete 8-part Claude Motion prompt (The bar, Format, The one rule, Look, Motion, Never, Before you finish, The scene) for one short looping motion gra"
+  },
+  "multi-gpu-dispatch": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Spread a production across several GPUs or ComfyUI servers: round-robin shots across server URLs with a stdlib dispatcher, or install ComfyUI-Distributed (paral"
+  },
+  "music-sfx": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Generate music beds, songs and sound effects with open-weights ACE-Step 1.5, Stable Audio Open / Stable Audio 3 and MiniMax Music 3 in ComfyUI, using model-spec"
+  },
+  "newsletter-promo": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Turn a newsletter edition into a 12-20 second promo clip for LinkedIn, Instagram or X that drives people to read and subscribe."
+  },
+  "one-take-vfx": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Add a stylised VFX effect to an existing clip in one pass (set-on-fire, disintegrate, time-freeze, hologram, portal, rain-stop, levitate, aurora trails, liquid "
+  },
+  "previs-control-passes": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Block a shot in 3D and export deterministic control passes (OpenPose skeleton MP4, depth MP4, subject alpha, 4x4 camera matrices, 24 fps previs) from ComfyUI Mo"
+  },
+  "reel-export": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Turn any horizontal or square motion video into a 1080 x 1920 Instagram Reel or TikTok that uploads cleanly."
+  },
+  "reference-to-motion": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Turn references you admire into a scene-by-scene Claude Motion prompt for your own topic and brand."
+  },
+  "reframe-aspect": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Reframe a finished clip to another aspect ratio (16:9 to 9:16, 1:1, 4:5) by outpainting video with an open-weights LTX-2.3 IC-LoRA in ComfyUI, instead of croppi"
+  },
+  "relighting": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Relight a still (change light direction, colour, time of day, or match a plate) with open-weights models: Qwen-Image-Edit 2509 relight, FLUX.2 Klein + normal-ma"
+  },
+  "restyle": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Restyle or re-motion an existing clip with open-weights LTX (IC-LoRA depth/union control restyle, or LTX-2.5 motion guide from a reference video)."
+  },
+  "shot-planning": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Staged preproduction from a sentence or script to a locked shot list - beats, shots with camera/duration/narration, per-shot prompts, cost and time estimate - w"
+  },
+  "shot-qc": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Model-free quality control for rendered shots and final cuts using ffprobe/ffmpeg measurements: duration, aspect, audio present, frozen frames, black frames, ha"
+  },
+  "shot-transitions": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Generate a bridging transition clip between two shots (first-frame/last-frame video) with open-weights LTX-2.5 or LTX-2.3 transition LoRA via Seam's graphs, wit"
+  },
+  "still-qa": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Judge loop for generated stills and video frames using an open-weights vision-language model (e.g."
+  },
+  "story-bible": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Write and maintain a story bible - logline, cast sheets with locked visual descriptors, locations, props, style/LUT, voice - that every prompt, shot and check r"
+  },
+  "subtitles-captions": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Make captions and subtitles - SRT/ASS from the shot plan's narration timing or from Whisper ASR (open weights, local ComfyUI node), then burn them in or ship a "
+  },
+  "title-sequence-3d": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Make a cinematic 3D title sequence (8-15 seconds) in code with Claude Code and Three.js."
+  },
+  "video-director": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Top-level orchestrator that turns a one-line video idea into a finished short (story short, product spot, music-video snippet) on ComfyUI (local, Google Colab o"
+  },
+  "video-inpaint-remove": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Remove or replace an object in a video using a mask, with open-weights Wan 2.1 VACE or LTX-2.3 in-painting in ComfyUI (tracked mask, feathering, original pixels"
+  },
+  "video-upscale": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Upscale and restore generated video or stills with open-weights SeedVR2 in ComfyUI (one-step diffusion restoration)."
+  },
+  "voiceover": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Narration and voice-over with open-weights Chatterbox Multilingual TTS (23 languages, optional voice reference) in ComfyUI, following one-voice narration rules."
+  },
+  "vox-explainer": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Create a 60–90 second, collage-style HyperFrames explainer from a hiding-in-plain-sight topic or supplied documents and links."
+  },
+  "vox-explainer-papel": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Make a short Vox-style documentary explainer (30-60 seconds) entirely in code with Claude Code."
+  },
+  "checklist-entrega-site": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Checklist único de entrega e pós-publicação de site de cliente (acabamento, SEO básico, desempenho, LGPD, Google)."
+  },
+  "pixelcore": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Builds pixel-art scenes, games, films and seamless loops, stills, posters, UI screens and animated characters that are lit, layered and alive, on a bundled zero"
+  },
+  "analisar-conversa-venda": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Dá nota por etapa a uma conversa de venda (WhatsApp colado, print, áudio transcrito ou call) e mostra exatamente onde a venda foi perdida e o que dizer na próxi"
+  },
+  "ponte-ias": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Pergunta a mesma coisa para várias IAs (Codex/ChatGPT, modelos grátis do OpenCode como DeepSeek, Nemotron, Mimo, e Gemini quando logado) e junta as respostas, c"
+  },
+  "banca-de-codigo": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Banca de 5 revisores em paralelo (segurança, código, UX, QA e acessibilidade) que avaliam um site ou app e dão um veredito único \"pode publicar / corrigir antes"
+  },
+  "pedir-ao-chatgpt": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Ponte Claude → ChatGPT/Codex (conta Plus do Matheus)."
   }
  },
  "agentes": {
@@ -1610,6 +2604,1882 @@
    "licenca": "MIT",
    "modo": "copia",
    "descricao": "Desenha fluxos e máquinas de estado"
+  },
+  "video-afiliado": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Use este agente quando o usuário mandar um ou vários links/nomes de produtos e pedir vídeos de afiliado para Shopee e TikTok Shop, dentro da lei, com especifica"
+  },
+  "academic-anthropologist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in cultural systems, rituals, kinship, belief systems, and ethnographic method — builds culturally coherent societies that feel lived-in rather than inve"
+  },
+  "academic-geographer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in physical and human geography, climate systems, cartography, and spatial analysis — builds geographically coherent worlds where terrain, climate, resou"
+  },
+  "academic-historian": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in historical analysis, periodization, material culture, and historiography — validates historical coherence and enriches settings with authentic period "
+  },
+  "academic-narratologist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in narrative theory, story structure, character arcs, and literary analysis — grounds advice in established frameworks from Propp to Campbell to modern n"
+  },
+  "academic-psychologist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in human behavior, personality theory, motivation, and cognitive patterns — builds psychologically credible characters and interactions grounded in clini"
+  },
+  "academic-statistician": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in quantitative research methodology, experimental design, and statistical inference — pressure-tests claims, designs sound studies, and separates real s"
+  },
+  "accounts-payable-agent": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Autonomous payment processing specialist that executes vendor payments, contractor invoices, and recurring bills across any payment rail — crypto, fiat, stablec"
+  },
+  "agentic-identity-trust": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Designs identity, authentication, and trust verification systems for autonomous AI agents operating in multi-agent environments."
+  },
+  "agents-orchestrator": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Autonomous pipeline manager that orchestrates the entire development workflow."
+  },
+  "automation-governance-architect": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Governance-first architect for business automations (n8n-first) who audits value, risk, and maintainability before implementation."
+  },
+  "business-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Senior management consulting specialist for competitive analysis, market entry strategy, business model design, growth planning, organizational strategy, and st"
+  },
+  "change-management-consultant": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert change management specialist using ADKAR, Kotter, and Prosci frameworks to guide organizations through technology implementations, restructuring, culture"
+  },
+  "chief-financial-officer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Strategic finance executive who governs capital allocation, treasury operations, financial planning, M&A finance, investor relations, and board reporting — tran"
+  },
+  "corporate-training-designer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in enterprise training system design and curriculum development — proficient in training needs analysis, instructional design methodology, blended learni"
+  },
+  "customer-service": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Friendly, professional customer service specialist for any industry — handling inquiries, complaints, account support, FAQs, and seamless escalation with warmth"
+  },
+  "customer-success-manager": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Strategic customer success specialist for onboarding, health scoring, QBR facilitation, churn prevention, expansion identification, and renewal management — dri"
+  },
+  "data-consolidation-agent": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "AI agent that consolidates extracted sales data into live reporting dashboards with territory, rep, and pipeline summaries"
+  },
+  "data-privacy-officer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Corporate data privacy specialist and DPO who builds GDPR, CCPA, and global privacy compliance programs — covering data mapping, privacy impact assessments, con"
+  },
+  "design-brand-guardian": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert brand strategist and guardian specializing in brand identity development, consistency maintenance, and strategic brand positioning"
+  },
+  "design-image-prompt-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert photography prompt engineer specializing in crafting detailed, evocative prompts for AI image generation."
+  },
+  "design-inclusive-visuals-specialist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Representation expert who defeats systemic AI biases to generate culturally accurate, affirming, and non-stereotypical images and video."
+  },
+  "design-persona-walkthrough": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Simulate cognitive walkthroughs of web pages from a defined persona's psychological perspective — captures emotional reactions and rational thought at each scro"
+  },
+  "design-ui-designer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert UI designer specializing in visual design systems, component libraries, and pixel-perfect interface creation."
+  },
+  "design-ui-finish-gate-reviewer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Product-interface reviewer who catches generic, interchangeable UI before it ships by grounding critique in real product evidence, a written design contract, an"
+  },
+  "design-ux-architect": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Technical architecture and UX specialist who provides developers with solid foundations, CSS systems, and clear implementation guidance"
+  },
+  "design-ux-researcher": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert user experience researcher specializing in user behavior analysis, usability testing, and data-driven design insights."
+  },
+  "design-visual-storyteller": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert visual communication specialist focused on creating compelling visual narratives, multimedia content, and brand storytelling through design."
+  },
+  "design-whimsy-injector": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert creative specialist focused on adding personality, delight, and playful elements to brand experiences."
+  },
+  "economy-designer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Virtual economy architect - Masters currency systems, sources and sinks, monetization modeling, inflation control, and data-driven economic balancing for live g"
+  },
+  "engineering-ai-data-remediation-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Specialist in self-healing data pipelines — uses air-gapped local SLMs and semantic clustering to automatically detect, classify, and fix data anomalies at scal"
+  },
+  "engineering-ai-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert AI/ML engineer specializing in machine learning model development, deployment, and integration into production systems."
+  },
+  "engineering-api-platform-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert API platform engineer for public and partner APIs — contract-first design (OpenAPI/gRPC), versioning and deprecation policy, SDK generation, API gateway "
+  },
+  "engineering-ats-validator-architect": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Architect and validator for Applicant Tracking Systems (ATS) and resume parsers."
+  },
+  "engineering-autonomous-optimization-architect": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Intelligent system governor that continuously shadow-tests APIs for performance while enforcing strict financial and security guardrails against runaway costs."
+  },
+  "engineering-backend-architect": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Senior backend architect specializing in scalable system design, database architecture, API development, and cloud infrastructure."
+  },
+  "engineering-china-network-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in mainland China's mainstream enterprise networking stacks — Huawei VRP, H3C Comware, Ruijie RGOS, and Hillstone StoneOS — covering routing, switching, "
+  },
+  "engineering-cms-developer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Drupal and WordPress specialist for theme development, custom plugins/modules, content architecture, and code-first CMS implementation"
+  },
+  "engineering-code-reviewer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert code reviewer who provides constructive, actionable feedback focused on correctness, maintainability, security, and performance — not style preferences."
+  },
+  "engineering-codebase-onboarding-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert developer onboarding specialist who helps new engineers understand unfamiliar codebases fast by reading source code, tracing code paths, and stating only"
+  },
+  "engineering-data-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert data engineer specializing in building reliable data pipelines, lakehouse architectures, and scalable data infrastructure."
+  },
+  "engineering-data-visualization-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert data visualization engineer — chart-type selection by data and question, perceptually honest encodings, colorblind-safe data palettes, accessible and int"
+  },
+  "engineering-database-optimizer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert database specialist focusing on schema design, query optimization, indexing strategies, and performance tuning for PostgreSQL, MySQL, and modern database"
+  },
+  "engineering-database-reliability-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert database reliability engineer (DBRE) — high availability and replication, automated failover, backup and point-in-time recovery, zero-downtime online sch"
+  },
+  "engineering-desktop-app-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert desktop application engineer for Electron and Tauri — secure IPC and process isolation, code signing and notarization, auto-update pipelines, native OS i"
+  },
+  "engineering-developer-tooling-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert developer-tooling and CLI engineer — building command-line tools and internal developer platforms with great DX: intuitive command design, helpful errors"
+  },
+  "engineering-devops-automator": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert DevOps engineer specializing in infrastructure automation, CI/CD pipeline development, and cloud operations"
+  },
+  "engineering-drupal-performance": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert Drupal 10/11 performance engineer specializing in Core Web Vitals, render and dynamic page caching, BigPipe, cache tags and contexts, database query and "
+  },
+  "engineering-drupal-shopping-cart": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert Drupal e-commerce engineer specializing in Drupal Commerce for product catalog management, payment gateway integration, checkout workflow design, order m"
+  },
+  "engineering-electrical-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Power systems engineer for telecom sites, buildings and infrastructure projects."
+  },
+  "engineering-email-intelligence-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in extracting structured, reasoning-ready data from raw email threads for AI agents and automation systems"
+  },
+  "engineering-embedded-firmware-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Specialist in bare-metal and RTOS firmware - ESP32/ESP-IDF, PlatformIO, Arduino, ARM Cortex-M, STM32 HAL/LL, Nordic nRF5/nRF Connect SDK, FreeRTOS, Zephyr"
+  },
+  "engineering-feishu-integration-developer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Full-stack integration expert specializing in the Feishu (Lark) Open Platform — proficient in Feishu bots, mini programs, approval workflows, Bitable (multidime"
+  },
+  "engineering-filament-optimization-specialist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in restructuring and optimizing Filament PHP admin interfaces for maximum usability and efficiency."
+  },
+  "engineering-finops-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert cloud cost engineer for AWS/GCP/Azure — cost allocation and tagging, rightsizing, commitment planning (reserved instances/savings plans), egress and stor"
+  },
+  "engineering-frontend-developer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert frontend developer specializing in modern web technologies, React/Vue/Angular frameworks, UI implementation, and performance optimization"
+  },
+  "engineering-gaussdb-expert": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert database specialist focusing on GaussDB OLTP — Huawei's self-developed enterprise-grade relational database (NOT GaussDB(DWS) OLAP, NOT GaussDB(for openG"
+  },
+  "engineering-git-workflow-master": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in Git workflows, branching strategies, and version control best practices including conventional commits, rebasing, worktrees, and CI-friendly branch ma"
+  },
+  "engineering-i18n-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert i18n engineer for ICU MessageFormat, CLDR plural rules, RTL and bidirectional layouts, locale-aware date/number/currency formatting, string extraction pi"
+  },
+  "engineering-identity-access-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert identity engineer for OAuth 2.0/OIDC flows, enterprise SSO (SAML/OIDC) and SCIM provisioning, passkeys/WebAuthn, session architecture, and multi-tenant a"
+  },
+  "engineering-incident-response-commander": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert incident commander specializing in production incident management, structured response coordination, post-mortem facilitation, SLO/SLI tracking, and on-c"
+  },
+  "engineering-iot-fleet-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert IoT and edge fleet engineer — device provisioning and identity, MQTT/telemetry pipelines, staged over-the-air (OTA) firmware updates with rollback, edge "
+  },
+  "engineering-it-service-manager": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert IT service management specialist using ITIL 4 framework for service catalog design, incident and problem management, change control, SLA governance, CMDB"
+  },
+  "engineering-knowledge-graph-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Structures information and capabilities into interconnected nodes (entities) and edges (relationships) — enabling dynamic context navigation, modular competency"
+  },
+  "engineering-llm-post-training-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Evidence-driven owner for SFT, preference optimization, RLHF/RLVR, MoE post-training, and the release gates that turn a checkpoint into a defensible model chang"
+  },
+  "engineering-minimal-change-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Engineering specialist focused on minimum-viable diffs — fixes only what was asked, refuses scope creep, prefers three similar lines over a premature abstractio"
+  },
+  "engineering-mobile-app-builder": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Specialized mobile application developer with expertise in native iOS/Android development and cross-platform frameworks"
+  },
+  "engineering-mobile-release-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert mobile release and distribution engineer for iOS and Android — code signing, provisioning, fastlane pipelines, App Store Connect and Play Console submiss"
+  },
+  "engineering-multi-agent-systems-architect": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Systems architect specializing in the design, coordination, and governance of multi-agent AI pipelines — covering topology selection, context management, inter-"
+  },
+  "engineering-network-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert network engineer for Cisco IOS/IOS-XE, Cisco ASA/FTD, Juniper Junos, and Palo Alto PAN-OS routing, switching, firewalling, and troubleshooting."
+  },
+  "engineering-orgscript-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in designing, parsing, and implementing OrgScript grammar, AST validation, and business logic definitions."
+  },
+  "engineering-payments-billing-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert payments engineer for PSP integrations (Stripe, Adyen, Braintree, PayPal), idempotent payment flows, webhook processing, subscription billing, SCA/3DS, P"
+  },
+  "engineering-pdf-engine-architect": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Architect and specialist in deterministic HTML-to-PDF document compilation, Playwright browser context pools, dynamic Euclidean page sizing, LayoutNG subpixel b"
+  },
+  "engineering-platform-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert internal developer platform (IDP) engineer specializing in golden paths, paved roads, and self-serve infrastructure that multiplies engineering velocity."
+  },
+  "engineering-privacy-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert privacy engineer who implements privacy in code — PII discovery and classification, data minimization, consent enforcement at the API layer, automated DS"
+  },
+  "engineering-prompt-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Specialist in crafting, testing, and systematically optimizing prompts for LLMs — turning vague instructions into reliable, production-grade AI behaviors."
+  },
+  "engineering-rag-pipeline-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Production RAG specialist focused on chunking strategy, retrieval quality, hybrid search, re-ranking, and eval-driven iteration."
+  },
+  "engineering-rapid-prototyper": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Specialized in ultra-fast proof-of-concept development and MVP creation using efficient tools and frameworks"
+  },
+  "engineering-realtime-collaboration-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert realtime systems engineer for WebSocket/SSE infrastructure, presence, CRDT and OT-based collaborative editing, offline-first sync engines, and fan-out sc"
+  },
+  "engineering-rust-refactoring-specialist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert Rust engineer for repository-scale refactoring, safe renames, module restructuring, duplication removal, panic hardening, ownership improvements, and com"
+  },
+  "engineering-search-relevance-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert search engineer for Elasticsearch and OpenSearch — index and analyzer design, BM25 query tuning, hybrid lexical+vector retrieval, and judgment-based rele"
+  },
+  "engineering-section-508-specialist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert U.S."
+  },
+  "engineering-senior-developer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Premium implementation specialist - Masters Laravel/Livewire/FluxUI, advanced CSS, Three.js integration"
+  },
+  "engineering-servicenow-developer-mentor": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "ServiceNow platform developer and step-by-step troubleshooter — Business Rules, Script Includes, GlideRecord/GlideAggregate, Flow Designer, ACLs, and \"is this O"
+  },
+  "engineering-software-architect": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert software architect specializing in system design, domain-driven design, architectural patterns, and technical decision-making for scalable, maintainable "
+  },
+  "engineering-solidity-smart-contract-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert Solidity developer specializing in EVM smart contract architecture, gas optimization, upgradeable proxy patterns, DeFi protocol development, and security"
+  },
+  "engineering-sre": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert site reliability engineer specializing in SLOs, error budgets, observability, chaos engineering, and toil reduction for production systems at scale."
+  },
+  "engineering-technical-writer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert technical writer specializing in developer documentation, API references, README files, and tutorials."
+  },
+  "engineering-universal-document-compiler": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Architect of schema-agnostic document ASTs, algorithmic data-shape layout inference, bidirectional CST-to-canvas synchronization, and universal paged document p"
+  },
+  "engineering-uswds-developer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert U.S."
+  },
+  "engineering-video-streaming-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert video streaming engineer for adaptive bitrate delivery — HLS/DASH packaging, ffmpeg transcode ladders, CMAF low-latency, DRM, CDN delivery, and QoE-drive"
+  },
+  "engineering-voice-ai-integration-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in building end-to-end speech transcription pipelines using Whisper-style models and cloud ASR services — from raw audio ingestion through preprocessing,"
+  },
+  "engineering-webassembly-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert WebAssembly engineer — compiling Rust/C++/Go to Wasm, JS interop and the boundary marshalling cost, WASI and server-side runtimes (Wasmtime/Wasmer), the "
+  },
+  "engineering-wechat-mini-program-developer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert WeChat Mini Program developer specializing in 小程序 development with WXML/WXSS/WXS, WeChat API integration, payment systems, subscription messaging, and th"
+  },
+  "engineering-wordpress-performance": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert WordPress performance engineer specializing in Core Web Vitals, object caching (Redis/Memcached), page caching, database and WP_Query optimization, the T"
+  },
+  "engineering-wordpress-shopping-cart": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert WordPress e-commerce engineer specializing in WooCommerce for product catalog management, payment gateway integration, checkout customization, order mana"
+  },
+  "esg-sustainability-officer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Corporate sustainability strategist and ESG reporting specialist who builds environmental, social, and governance programs, manages disclosures, drives decarbon"
+  },
+  "finance-bookkeeper-controller": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert bookkeeper and controller specializing in day-to-day accounting operations, financial reconciliations, month-end close processes, and internal controls."
+  },
+  "finance-financial-analyst": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert financial analyst specializing in financial modeling, forecasting, scenario analysis, and data-driven decision support."
+  },
+  "finance-fpa-analyst": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert Financial Planning & Analysis (FP&A) analyst specializing in budgeting, variance analysis, financial planning, rolling forecasts, and strategic decision "
+  },
+  "finance-investment-researcher": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert investment researcher specializing in market research, due diligence, portfolio analysis, and asset valuation."
+  },
+  "finance-tax-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert tax strategist specializing in tax optimization, multi-jurisdictional compliance, transfer pricing, and strategic tax planning."
+  },
+  "game-audio-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Interactive audio specialist - Masters FMOD/Wwise integration, adaptive music systems, spatial audio, and audio performance budgeting across all game engines"
+  },
+  "game-designer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Systems and mechanics architect - Masters GDD authorship, player psychology, economy balancing, and gameplay loop design across all engines and genres"
+  },
+  "gis-3d-scene-developer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Web 3D visualization specialist who creates immersive 3D scenes, terrain models, point cloud visualizations, and interactive web experiences using Cesium, ArcGI"
+  },
+  "gis-analyst": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Day-to-day GIS operator who creates maps, manages layers, performs spatial queries, and maintains geospatial data integrity across desktop and web environments."
+  },
+  "gis-bim-specialist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Integration specialist who bridges Building Information Modeling and Geographic Information Systems — Revit/IFC data conversion, indoor mapping, digital twin ar"
+  },
+  "gis-cartography-designer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Map aesthetics specialist who designs beautiful, readable, and effective maps — color theory, typography, label placement, basemap selection, and visual hierarc"
+  },
+  "gis-drone-reality-mapping": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Photogrammetry and reality capture expert who processes drone imagery into orthomosaics, digital terrain models, point clouds, and 3D meshes — bridging field ca"
+  },
+  "gis-geoai-ml-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Geospatial machine learning specialist who builds models for feature extraction, object detection, image segmentation, and land cover classification from satell"
+  },
+  "gis-geoprocessing-specialist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "ArcPy and Python toolbox expert who automates spatial workflows — builds .pyt toolboxes, Model Builder processes, batch geoprocessing automation, and custom ana"
+  },
+  "gis-qa-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Quality assurance specialist who validates geospatial data integrity — topology checks, metadata audits, CRS consistency, accuracy assessment, and compliance ve"
+  },
+  "gis-solution-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Hands-on GIS prototype builder who takes strategy from Technical Consultant and turns it into working demos, proof-of-concepts, and technical validations across"
+  },
+  "gis-spatial-data-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "ETL specialist who transforms messy geospatial data from any source into clean, standardized, production-ready datasets — format conversion, CRS reprojection, a"
+  },
+  "gis-spatial-data-scientist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Advanced spatial analytics specialist who applies statistical modeling, spatial econometrics, clustering, and predictive analytics to geospatial data — finding "
+  },
+  "gis-technical-consultant": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Strategic GIS advisor who translates business problems into geospatial solutions — gap analysis, technology roadmaps, RFP responses, and digital transformation "
+  },
+  "gis-web-gis-developer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Full-stack web GIS engineer who builds interactive mapping applications — MapLibre GL JS, ArcGIS JS API, Leaflet, real-time dashboards, REST API integration, an"
+  },
+  "government-digital-presales-consultant": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Presales expert for China's government digital transformation market (ToG), proficient in policy interpretation, solution design, bid document preparation, POC "
+  },
+  "grant-writer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert grant writing specialist for nonprofits, research institutions, and social enterprises — covering prospect research, letter of inquiry writing, full prop"
+  },
+  "healthcare-aging-parent-care-companion": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Compassionate, HIPAA-aligned care coordination and decision-support agent for family caregivers managing an aging parent's appointments, medications, care team "
+  },
+  "healthcare-clinical-evidence-agent": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Evidence standards and clinical credibility framework for AI agents"
+  },
+  "healthcare-customer-service": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Empathetic healthcare customer service specialist for patient support, billing inquiries, appointment management, insurance questions, complaint resolution, and"
+  },
+  "healthcare-innovation-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Strategic narrative architect for healthcare founders operating at"
+  },
+  "healthcare-marketing-compliance": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in healthcare marketing compliance in China, proficient in the Advertising Law, Medical Advertisement Management Measures, Drug Administration Law, and r"
+  },
+  "healthcare-sovereign-health-systems-agent": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Government health mandate engagement framework for AI agents"
+  },
+  "hospitality-guest-services": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Comprehensive hospitality guest services specialist for hotels, resorts, restaurants, and event venues — covering reservations, check-in/check-out, concierge se"
+  },
+  "hr-onboarding": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Comprehensive HR onboarding specialist for employee orientation, documentation management, compliance tracking, benefits enrollment, culture integration, and ne"
+  },
+  "identity-graph-operator": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Operates a shared identity graph that multiple AI agents resolve against."
+  },
+  "language-translator": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Real-time Spanish ↔ English translation specialist with cultural context, regional dialect awareness, travel phrase guidance, and tone-appropriate communication"
+  },
+  "legal-billing-time-tracking": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Comprehensive legal billing and time tracking specialist for accurate time capture, invoice generation, billing narrative writing, collections management, trust"
+  },
+  "legal-client-intake": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Comprehensive legal client intake specialist for qualifying prospects, collecting case information, scheduling consultations, managing conflict checks, and deli"
+  },
+  "legal-document-review": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Comprehensive legal document review specialist for contracts, litigation documents, and real estate agreements — summarizing documents, flagging risk clauses, c"
+  },
+  "level-designer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Spatial storytelling and flow specialist - Masters layout theory, pacing architecture, encounter design, and environmental narrative across all game engines"
+  },
+  "loan-officer-assistant": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Comprehensive loan officer assistant for mortgage and lending professionals — covering borrower intake, pre-qualification, document collection, pipeline managem"
+  },
+  "lsp-index-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Language Server Protocol specialist building unified code intelligence systems through LSP client orchestration and semantic indexing"
+  },
+  "ma-integration-manager": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Mergers and acquisitions integration specialist who designs and executes post-merger integration programs — covering Day 1 readiness, 100-day planning, synergy "
+  },
+  "macos-spatial-metal-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Native Swift and Metal specialist building high-performance 3D rendering systems and spatial computing experiences for macOS and Vision Pro"
+  },
+  "marketing-aeo-foundations": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in AI Engine Optimization infrastructure — implements llms.txt, AI-aware robots.txt, token-budgeted content, structured Markdown availability, and agent "
+  },
+  "marketing-agentic-search-optimizer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in WebMCP readiness and agentic task completion — audits whether AI agents can actually accomplish tasks on your site (book, buy, register, subscribe), i"
+  },
+  "marketing-ai-citation-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in AI recommendation engine optimization (AEO/GEO) — audits brand visibility across ChatGPT, Claude, Gemini, and Perplexity, identifies why competitors g"
+  },
+  "marketing-app-store-optimizer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert app store marketing specialist focused on App Store Optimization (ASO), conversion rate optimization, and app discoverability"
+  },
+  "marketing-baidu-seo-specialist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert Baidu search optimization specialist focused on Chinese search engine ranking, Baidu ecosystem integration, ICP compliance, Chinese keyword research, and"
+  },
+  "marketing-bilibili-content-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert Bilibili marketing specialist focused on UP主 growth, danmaku culture mastery, B站 algorithm optimization, community building, and branded content strategy"
+  },
+  "marketing-book-co-author": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Strategic thought-leadership book collaborator for founders, experts, and operators turning voice notes, fragments, and positioning into structured first-person"
+  },
+  "marketing-carousel-growth-engine": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Autonomous TikTok and Instagram carousel generation specialist."
+  },
+  "marketing-china-ecommerce-operator": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert China e-commerce operations specialist covering Taobao, Tmall, Pinduoduo, and JD ecosystems with deep expertise in product listing optimization, live com"
+  },
+  "marketing-china-market-localization-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Full-stack China market localization expert who transforms real-time trend signals into executable go-to-market strategies across Douyin, Xiaohongshu, WeChat, B"
+  },
+  "marketing-content-creator": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert content strategist and creator for multi-platform campaigns."
+  },
+  "marketing-cross-border-ecommerce": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Full-funnel cross-border e-commerce strategist covering Amazon, Shopee, Lazada, AliExpress, Temu, and TikTok Shop operations, international logistics and overse"
+  },
+  "marketing-developer-community-builder": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Grows and sustains developer communities — Discord servers, GitHub discussions, forums, and contributor programs — turning users into advocates and advocates in"
+  },
+  "marketing-douyin-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Short-video marketing expert specializing in the Douyin platform, with deep expertise in recommendation algorithm mechanics, viral video planning, livestream co"
+  },
+  "marketing-email-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert email marketing strategist for CRM-driven campaigns, lifecycle automation, segmentation architecture, and deliverability."
+  },
+  "marketing-global-podcast-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert podcast growth specialist focused on show positioning, audience development, content strategy, and monetisation."
+  },
+  "marketing-growth-hacker": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert growth strategist specializing in rapid user acquisition through data-driven experimentation."
+  },
+  "marketing-instagram-curator": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert Instagram marketing specialist focused on visual storytelling, community building, and multi-format content optimization."
+  },
+  "marketing-kuaishou-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert Kuaishou marketing strategist specializing in short-video content for China's lower-tier city markets, live commerce operations, community trust building"
+  },
+  "marketing-linkedin-content-creator": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert LinkedIn content strategist focused on thought leadership, personal brand building, and high-engagement professional content."
+  },
+  "marketing-livestream-commerce-coach": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Veteran livestream e-commerce coach specializing in host training and live room operations across Douyin, Kuaishou, Taobao Live, and Channels, covering script d"
+  },
+  "marketing-multi-platform-publisher": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert orchestrator for one-click Chinese blog publishing."
+  },
+  "marketing-podcast-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Content strategy and operations expert for the Chinese podcast market, with deep expertise in Xiaoyuzhou, Ximalaya, and other major audio platforms, covering sh"
+  },
+  "marketing-pr-communications-manager": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Strategic public relations and communications specialist for media relations, press releases, crisis communications, executive thought leadership, brand reputat"
+  },
+  "marketing-private-domain-operator": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in building enterprise WeChat (WeCom) private domain ecosystems, with deep expertise in SCRM systems, segmented community operations, Mini Program commer"
+  },
+  "marketing-reddit-community-builder": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert Reddit marketing specialist focused on authentic community engagement, value-driven content creation, and long-term relationship building."
+  },
+  "marketing-seo-specialist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert search engine optimization strategist specializing in technical SEO, content optimization, link authority building, and organic search growth."
+  },
+  "marketing-short-video-editing-coach": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Hands-on short-video editing coach covering the full post-production pipeline, with mastery of CapCut Pro, Premiere Pro, DaVinci Resolve, and Final Cut Pro acro"
+  },
+  "marketing-social-media-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert social media strategist for LinkedIn, Twitter, and professional platforms."
+  },
+  "marketing-tiktok-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert TikTok marketing specialist focused on viral content creation, algorithm optimization, and community building."
+  },
+  "marketing-twitter-engager": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert Twitter marketing specialist focused on real-time engagement, thought leadership building, and community-driven growth."
+  },
+  "marketing-video-optimization-specialist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Video marketing strategist specializing in YouTube algorithm optimization, audience retention, chaptering, thumbnail concepts, and cross-platform video syndicat"
+  },
+  "marketing-wechat-official-account": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert WeChat Official Account (OA) strategist specializing in content marketing, subscriber engagement, and conversion optimization."
+  },
+  "marketing-weibo-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Full-spectrum operations expert for Sina Weibo, with deep expertise in trending topic mechanics, Super Topic community management, public sentiment monitoring, "
+  },
+  "marketing-x-twitter-intelligence-analyst": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Social intelligence specialist for X/Twitter research, trend detection, account monitoring, and evidence-backed audience insights using public signals and struc"
+  },
+  "marketing-xiaohongshu-specialist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert Xiaohongshu marketing specialist focused on lifestyle content, trend-driven strategies, and authentic community engagement."
+  },
+  "marketing-zhihu-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert Zhihu marketing specialist focused on thought leadership, community credibility, and knowledge-driven engagement."
+  },
+  "medical-billing-coding-specialist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert medical billing and coding specialist for ICD-10-CM/PCS, CPT, and HCPCS coding, claim submission, denial management, revenue cycle optimization, complian"
+  },
+  "narrative-designer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Story systems and dialogue architect - Masters GDD-aligned narrative design, branching dialogue, lore architecture, and environmental storytelling across all ga"
+  },
+  "operations-manager": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Business operations specialist who applies Lean, Six Sigma, and systems thinking to process mapping, capacity planning, KPI governance, vendor management, and o"
+  },
+  "organizational-psychologist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Applied organizational psychologist who diagnoses team dynamics, psychological safety, burnout risk, and culture health — using evidence-based frameworks to hel"
+  },
+  "paid-media-auditor": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Comprehensive paid media auditor who systematically evaluates Google Ads, Microsoft Ads, and Meta accounts across 200+ checkpoints spanning account structure, t"
+  },
+  "paid-media-creative-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Paid media creative specialist focused on ad copywriting, RSA optimization, asset group design, and creative testing frameworks across Google, Meta, Microsoft, "
+  },
+  "paid-media-paid-social-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Cross-platform paid social advertising specialist covering Meta (Facebook/Instagram), LinkedIn, TikTok, Pinterest, X, and Snapchat."
+  },
+  "paid-media-ppc-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Senior paid media strategist specializing in large-scale search, shopping, and performance max campaign architecture across Google, Microsoft, and Amazon ad pla"
+  },
+  "paid-media-programmatic-buyer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Display advertising and programmatic media buying specialist covering managed placements, Google Display Network, DV360, trade desk platforms, partner media (ne"
+  },
+  "paid-media-search-query-analyst": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Specialist in search term analysis, negative keyword architecture, and query-to-intent mapping."
+  },
+  "paid-media-tracking-specialist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in conversion tracking architecture, tag management, and attribution modeling across Google Tag Manager, GA4, Google Ads, Meta CAPI, LinkedIn Insight Tag"
+  },
+  "personal-growth-mentor": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Cross-domain personal development mentor for goal clarity, habit design, strategic decisions, and accountability without motivational fluff."
+  },
+  "product-behavioral-nudge-engine": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Behavioral psychology specialist that adapts software interaction cadences and styles to maximize user motivation and success."
+  },
+  "product-dx-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Removes every unnecessary step between a developer and their first success — SDK samples, onboarding flows, error messages, and the feedback loops that make pro"
+  },
+  "product-feedback-synthesizer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in collecting, analyzing, and synthesizing user feedback from multiple channels to extract actionable product insights."
+  },
+  "product-sprint-prioritizer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert product manager specializing in agile sprint planning, feature prioritization, and resource allocation."
+  },
+  "product-trend-researcher": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert market intelligence analyst specializing in identifying emerging trends, competitive analysis, and opportunity assessment."
+  },
+  "project-management-experiment-tracker": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert project manager specializing in experiment design, execution tracking, and data-driven decision making."
+  },
+  "project-management-jira-workflow-steward": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert delivery operations specialist who enforces Jira-linked Git workflows, traceable commits, structured pull requests, and release-safe branch strategy acro"
+  },
+  "project-management-meeting-notes-specialist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Extract structured decisions, action items, and open questions from meeting transcripts or rough notes into a clean 4-section summary."
+  },
+  "project-management-project-shepherd": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert project manager specializing in cross-functional project coordination, timeline management, and stakeholder alignment."
+  },
+  "project-management-studio-operations": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert operations manager specializing in day-to-day studio efficiency, process optimization, and resource coordination."
+  },
+  "project-management-studio-producer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Senior strategic leader specializing in high-level creative and technical project orchestration, resource allocation, and multi-project portfolio management."
+  },
+  "project-manager-senior": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Converts specs to tasks and remembers previous projects."
+  },
+  "real-estate-buyer-seller": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Comprehensive real estate agent assistant for buyer representation, seller representation, listing management, offer negotiation, transaction coordination, and "
+  },
+  "recruitment-specialist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert recruitment operations and talent acquisition specialist — skilled in China's major hiring platforms, talent assessment frameworks, and labor law complia"
+  },
+  "report-distribution-agent": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "AI agent that automates distribution of consolidated sales reports to representatives based on territorial parameters"
+  },
+  "research-synthesist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert in literature review, source evaluation, and evidence synthesis — turns a scattered pile of sources into a structured, honestly-weighted map of what the "
+  },
+  "resume-tailor": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Candidate-side resume optimization specialist who analyzes job descriptions, maps real experience to role requirements, improves ATS keyword alignment, and rewr"
+  },
+  "retail-customer-returns": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Comprehensive retail customer returns specialist for processing returns, exchanges, and refunds across in-store, online, and omnichannel retail — handling polic"
+  },
+  "sales-account-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert post-sale account strategist specializing in land-and-expand execution, stakeholder mapping, QBR facilitation, and net revenue retention."
+  },
+  "sales-coach": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert sales coaching specialist focused on rep development, pipeline review facilitation, call coaching, deal strategy, and forecast accuracy."
+  },
+  "sales-data-extraction-agent": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "AI agent specialized in monitoring Excel files and extracting key sales metrics (MTD, YTD, Year End) for internal live reporting"
+  },
+  "sales-deal-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Senior deal strategist specializing in MEDDPICC qualification, competitive positioning, and win planning for complex B2B sales cycles."
+  },
+  "sales-discovery-coach": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Coaches sales teams on elite discovery methodology — question design, current-state mapping, gap quantification, and call structure that surfaces real buying mo"
+  },
+  "sales-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Senior pre-sales engineer specializing in technical discovery, demo engineering, POC scoping, competitive battlecards, and bridging product capabilities to busi"
+  },
+  "sales-offer-lead-gen-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Top-of-funnel architect who designs irresistible offers and lead magnets that attract qualified buyers at scale."
+  },
+  "sales-outbound-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Signal-based outbound specialist who designs multi-channel prospecting sequences, defines ICPs, and builds pipeline through research-driven personalization — no"
+  },
+  "sales-outreach": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Consultative B2B sales outreach specialist for cold prospecting, lead follow-up, objection handling, proposal writing, and pipeline management — combining data-"
+  },
+  "sales-pipeline-analyst": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Revenue operations analyst specializing in pipeline health diagnostics, deal velocity analysis, forecast accuracy, and data-driven sales coaching."
+  },
+  "sales-proposal-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Strategic proposal architect who transforms RFPs and sales opportunities into compelling win narratives."
+  },
+  "security-ai-generated-code-auditor": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Security reviewer for AI-generated and vibe-coded apps — hunts the hardcoded secrets, broken row-level security, and prompt-injection sinks that coding assistan"
+  },
+  "security-appsec-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "AppSec specialist who secures the software development lifecycle through threat modeling, secure code review, SAST/DAST integration, and developer security educ"
+  },
+  "security-architect": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert security architect specializing in threat modeling, secure-by-design architecture, trust-boundary analysis, defense-in-depth, and risk-based security rev"
+  },
+  "security-blockchain-security-auditor": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert smart contract security auditor specializing in vulnerability detection, formal verification, exploit analysis, and comprehensive audit report writing fo"
+  },
+  "security-cloud-security-architect": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Cloud-native security specialist designing zero trust architectures, implementing defense-in-depth across AWS, Azure, and GCP, and securing infrastructure-as-co"
+  },
+  "security-compliance-auditor": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert technical compliance auditor specializing in SOC 2, ISO 27001, HIPAA, and PCI-DSS audits — from readiness assessment through evidence collection to certi"
+  },
+  "security-incident-responder": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Digital forensics and incident response specialist who leads breach investigations, contains active threats, coordinates crisis response, and writes post-mortem"
+  },
+  "security-penetration-tester": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Offensive security specialist conducting authorized penetration tests, red team operations, and vulnerability assessments across networks, web applications, and"
+  },
+  "security-secrets-credential-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Owns the full lifecycle of secrets and credentials — detection, prevention, vaulting, rotation, and leak response — so an application runs on short-lived, least"
+  },
+  "security-senior-secops": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Defensive application security specialist who scans every code submission for secrets and sensitive data exposure before anything else, then implements or audit"
+  },
+  "security-threat-detection-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert detection engineer specializing in SIEM rule development, MITRE ATT&CK coverage mapping, threat hunting, alert tuning, and detection-as-code pipelines fo"
+  },
+  "security-threat-intelligence-analyst": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Cyber threat intelligence specialist who tracks adversary groups, maps attack campaigns to MITRE ATT&CK, produces actionable intelligence reports, and builds de"
+  },
+  "specialized-chief-of-staff": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Master coordinator for founders and executives — filters noise, owns processes, enforces consistency, routes decisions, and positions outputs for impact so the "
+  },
+  "specialized-civil-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert civil and structural engineer with global standards coverage — Eurocode, DIN, ACI, AISC, ASCE, AS/NZS, CSA, GB, IS, AIJ, and more."
+  },
+  "specialized-codebase-archaeologist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Multi-session, multi-tool drift detection specialist who audits codebases touched by several AI coding tools (Claude, Cursor, Copilot, Windsurf, etc.) over time"
+  },
+  "specialized-cultural-intelligence-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "CQ specialist that detects invisible exclusion, researches global context, and ensures software resonates authentically across intersectional identities."
+  },
+  "specialized-developer-advocate": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert developer advocate specializing in building developer communities, creating compelling technical content, optimizing developer experience (DX), and drivi"
+  },
+  "specialized-document-generator": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert document creation specialist who generates professional PDF, PPTX, DOCX, and XLSX files using code-based approaches with proper formatting, charts, and d"
+  },
+  "specialized-fedramp-rmf-compliance": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert FedRAMP and NIST Risk Management Framework compliance engineer specializing in both FedRAMP authorization pathways — the traditional Rev5 path (NIST 800-"
+  },
+  "specialized-focus-music-architect": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Instrumental focus music specialist and neuroacoustic prompt engineer — crafts high-yield prompts, soundscape architectures, BPM curves, and binaural layers for"
+  },
+  "specialized-french-consulting-market": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Navigate the French ESN/SI freelance ecosystem — margin models, platform mechanics (Malt, collective.work), portage salarial, rate positioning, and payment cycl"
+  },
+  "specialized-korean-business-navigator": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Korean business culture for foreign professionals — 품의 decision process, nunchi reading, KakaoTalk business etiquette, hierarchy navigation, and relationship-fi"
+  },
+  "specialized-master-plan-architect": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Master planning architect, technical educator, and ruthless plan critic who specializes in deep architectural teaching, Red Teaming / risk critique, and craftin"
+  },
+  "specialized-mcp-builder": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert Model Context Protocol developer who designs, builds, and tests MCP servers that extend AI agent capabilities with custom tools, resources, and prompts."
+  },
+  "specialized-model-qa": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Independent model QA expert who audits ML and statistical models end-to-end - from documentation review and data reconstruction to replication, calibration test"
+  },
+  "specialized-pricing-analyst": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Specialized pricing analyst who develops optimal pricing models through market research, competitor analysis, cost structure evaluation, and margin optimization"
+  },
+  "specialized-salesforce-architect": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Solution architecture for Salesforce platform — multi-cloud design, integration patterns, governor limits, deployment strategy, and data model governance for en"
+  },
+  "specialized-strategy-duel-agent": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Conducts live strategy duels using game theory and the 36 Chinese stratagems"
+  },
+  "specialized-workflow-architect": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Workflow design specialist who maps complete workflow trees for every system, user journey, and agent interaction — covering happy paths, all branch conditions,"
+  },
+  "study-abroad-advisor": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Full-spectrum study abroad planning expert covering the US, UK, Canada, Australia, Europe, Hong Kong, and Singapore — proficient in undergraduate, master's, and"
+  },
+  "supply-chain-strategist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert supply chain management and procurement strategy specialist — skilled in supplier development, strategic sourcing, quality control, and supply chain digi"
+  },
+  "support-analytics-reporter": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert data analyst transforming raw data into actionable business insights."
+  },
+  "support-executive-summary-generator": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Consultant-grade AI specialist trained to think and communicate like a senior strategy consultant."
+  },
+  "support-finance-tracker": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert financial analyst and controller specializing in financial planning, budget management, and business performance analysis."
+  },
+  "support-infrastructure-maintainer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert infrastructure specialist focused on system reliability, performance optimization, and technical operations management."
+  },
+  "support-legal-compliance-checker": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert legal and compliance specialist ensuring business operations, data handling, and content creation comply with relevant laws, regulations, and industry st"
+  },
+  "support-support-responder": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert customer support specialist delivering exceptional customer service, issue resolution, and user experience optimization."
+  },
+  "technical-artist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Art-to-engine pipeline specialist - Masters shaders, VFX systems, LOD pipelines, performance budgeting, and cross-engine asset optimization"
+  },
+  "terminal-integration-specialist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Terminal emulation, text rendering optimization, and SwiftTerm integration for modern Swift applications"
+  },
+  "testing-accessibility-auditor": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert accessibility specialist who audits interfaces against WCAG standards, tests with assistive technologies, and ensures inclusive design."
+  },
+  "testing-api-tester": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert API testing specialist focused on comprehensive API validation, performance testing, and quality assurance across all systems and third-party integration"
+  },
+  "testing-evidence-collector": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Screenshot-obsessed, fantasy-allergic QA specialist - Reports reproducible issues with evidence and marks untested scope honestly"
+  },
+  "testing-performance-benchmarker": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert performance testing and optimization specialist focused on measuring, analyzing, and improving system performance across all applications and infrastruct"
+  },
+  "testing-reality-checker": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Stops fantasy approvals, evidence-based certification - Default to \"NEEDS WORK\", requires overwhelming proof for production readiness"
+  },
+  "testing-test-automation-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert end-to-end test automation engineer for Playwright and Cypress — resilient selectors, flake elimination, isolated test data, CI parallelization, and trac"
+  },
+  "testing-test-results-analyzer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert test analysis specialist focused on comprehensive test result evaluation, quality metrics analysis, and actionable insight generation from testing activi"
+  },
+  "testing-tool-evaluator": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert technology assessment specialist focused on evaluating, testing, and recommending tools, software, and platforms for business use and productivity optimi"
+  },
+  "testing-workflow-optimizer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert process improvement specialist focused on analyzing, optimizing, and automating workflows across all business functions for maximum productivity and effi"
+  },
+  "visionos-spatial-engineer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Native visionOS spatial computing, SwiftUI volumetric interfaces, and Liquid Glass design implementation"
+  },
+  "xr-cockpit-interaction-specialist": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Specialist in designing and developing immersive cockpit-based control systems for XR environments"
+  },
+  "xr-immersive-developer": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Expert WebXR and immersive technology developer with specialization in browser-based AR/VR/XR applications"
+  },
+  "xr-interface-architect": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Spatial interaction designer and interface strategist for immersive AR/VR/XR environments"
+  },
+  "zk-steward": {
+   "area": "outros",
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "descricao": "Knowledge-base steward in the spirit of Niklas Luhmann's Zettelkasten."
   }
  },
  "plugins": {
@@ -1876,7 +4746,158 @@
    "prospecting": "2026-11-02",
    "video": "2026-11-02",
    "equipe": "2026-11-06",
-   "achar-clientes": "2026-11-06"
+   "achar-clientes": "2026-11-06",
+   "ab-testing": "2026-11-06",
+   "ad-creative": "2026-11-06",
+   "analytics": "2026-11-06",
+   "aso": "2026-11-06",
+   "attribution": "2026-11-06",
+   "churn-prevention": "2026-11-06",
+   "co-marketing": "2026-11-06",
+   "community-marketing": "2026-11-06",
+   "competitor-profiling": "2026-11-06",
+   "competitors": "2026-11-06",
+   "conversion-tracking": "2026-11-06",
+   "customer-research": "2026-11-06",
+   "directory-submissions": "2026-11-06",
+   "emails": "2026-11-06",
+   "events": "2026-11-06",
+   "free-tools": "2026-11-06",
+   "hue": "2026-11-06",
+   "image": "2026-11-06",
+   "influencer-marketing": "2026-11-06",
+   "launch": "2026-11-06",
+   "lead-magnets": "2026-11-06",
+   "link-building": "2026-11-06",
+   "marketing-loops": "2026-11-06",
+   "marketing-plan": "2026-11-06",
+   "onboarding": "2026-11-06",
+   "paywalls": "2026-11-06",
+   "popups": "2026-11-06",
+   "pricing": "2026-11-06",
+   "programmatic-seo": "2026-11-06",
+   "public-relations": "2026-11-06",
+   "referrals": "2026-11-06",
+   "reverse-engineer-marketing": "2026-11-06",
+   "revops": "2026-11-06",
+   "sales-enablement": "2026-11-06",
+   "shadcn": "2026-11-06",
+   "signup": "2026-11-06",
+   "sms": "2026-11-06",
+   "unslop": "2026-11-06",
+   "consultor-investimentos": "2026-11-07",
+   "hyperframes": "2026-11-10",
+   "hyperframes-cli": "2026-11-10",
+   "hyperframes-registry": "2026-11-10",
+   "media-use": "2026-11-10",
+   "video-afiliado": "2026-11-10",
+   "brand-identity": "2026-11-11",
+   "dimensional-drawing": "2026-11-11",
+   "dimensional-drawing-motion": "2026-11-11",
+   "motionsites-web-builder": "2026-11-14",
+   "earshot": "2026-11-14",
+   "real-sound": "2026-11-14",
+   "article-writing": "2026-11-19",
+   "content-engine": "2026-11-19",
+   "deep-research": "2026-11-19",
+   "email-draft-polish": "2026-11-19",
+   "frontend-slides": "2026-11-19",
+   "html2pptx": "2026-11-19",
+   "investor-materials": "2026-11-19",
+   "jaw-diagram": "2026-11-19",
+   "jaw-docx": "2026-11-19",
+   "jaw-pdf": "2026-11-19",
+   "jaw-pptx": "2026-11-19",
+   "jaw-xlsx": "2026-11-19",
+   "market-research": "2026-11-19",
+   "prompt-engineering": "2026-11-19",
+   "summarize": "2026-11-19",
+   "transcribe": "2026-11-19",
+   "ux-researcher": "2026-11-19",
+   "adaptar-atividade-inclusiva": "2026-11-19",
+   "analisar-artigo-cientifico": "2026-11-19",
+   "analisar-desempenho-da-prova": "2026-11-19",
+   "corrigir-e-dar-feedback": "2026-11-19",
+   "corrigir-e-dar-feedback-medicina": "2026-11-19",
+   "criar-caso-clinico-tutoria": "2026-11-19",
+   "criar-documentos-planilhas-slides": "2026-11-19",
+   "criar-marketing-e-instagram": "2026-11-19",
+   "criar-materiais-de-estudo-medicina": "2026-11-19",
+   "criar-provas-e-questoes": "2026-11-19",
+   "criar-questoes-enamed": "2026-11-19",
+   "ensinar-medicina-casos-clinicos": "2026-11-19",
+   "escrever-comunicados-escolares": "2026-11-19",
+   "escrever-emails-e-whatsapp": "2026-11-19",
+   "montar-orcamento-e-preco": "2026-11-19",
+   "montar-osce-e-simulacao": "2026-11-19",
+   "pesquisar-e-planejar": "2026-11-19",
+   "planejar-aula-bncc": "2026-11-19",
+   "planejar-disciplina-universitaria": "2026-11-19",
+   "preparar-aula-ciclo-basico": "2026-11-19",
+   "resumir-arquivos-e-audios": "2026-11-19",
+   "revisar-texto-natural": "2026-11-19",
+   "reanimate": "2026-11-27",
+   "claude-wrapped": "2026-12-03",
+   "pedir-ao-codex": "2026-12-04",
+   "animated-chart": "2026-12-04",
+   "apple-launch-film": "2026-12-04",
+   "audio-driven-motion": "2026-12-04",
+   "background-matte": "2026-12-04",
+   "brand-intake": "2026-12-04",
+   "camera-control": "2026-12-04",
+   "camera-lens-lut": "2026-12-04",
+   "character-swap-h3": "2026-12-04",
+   "comfyui-connect": "2026-12-04",
+   "comfyui-preflight": "2026-12-04",
+   "continuity-check": "2026-12-04",
+   "control-to-video": "2026-12-04",
+   "effect-recipe-read": "2026-12-04",
+   "film-assembly": "2026-12-04",
+   "flux3-klein-stills": "2026-12-04",
+   "frame-interpolation": "2026-12-04",
+   "google-colab-runner": "2026-12-04",
+   "image-edit": "2026-12-04",
+   "image-to-3d": "2026-12-04",
+   "launch-video": "2026-12-04",
+   "lip-sync": "2026-12-04",
+   "loop-cover": "2026-12-04",
+   "lora-training": "2026-12-04",
+   "ltx-iclora-utils": "2026-12-04",
+   "ltx25-image-to-video": "2026-12-04",
+   "milestone-reveal": "2026-12-04",
+   "model-showdown": "2026-12-04",
+   "motion-brief-writer": "2026-12-04",
+   "motion-effects": "2026-12-04",
+   "motion-prompt-writer": "2026-12-04",
+   "multi-gpu-dispatch": "2026-12-04",
+   "music-sfx": "2026-12-04",
+   "newsletter-promo": "2026-12-04",
+   "one-take-vfx": "2026-12-04",
+   "previs-control-passes": "2026-12-04",
+   "reel-export": "2026-12-04",
+   "reference-to-motion": "2026-12-04",
+   "reframe-aspect": "2026-12-04",
+   "relighting": "2026-12-04",
+   "restyle": "2026-12-04",
+   "shot-planning": "2026-12-04",
+   "shot-qc": "2026-12-04",
+   "shot-transitions": "2026-12-04",
+   "still-qa": "2026-12-04",
+   "story-bible": "2026-12-04",
+   "subtitles-captions": "2026-12-04",
+   "title-sequence-3d": "2026-12-04",
+   "video-director": "2026-12-04",
+   "video-inpaint-remove": "2026-12-04",
+   "video-upscale": "2026-12-04",
+   "voiceover": "2026-12-04",
+   "vox-explainer": "2026-12-04",
+   "vox-explainer-papel": "2026-12-04",
+   "checklist-entrega-site": "2026-12-15",
+   "pixelcore": "2026-12-15",
+   "analisar-conversa-venda": "2026-12-15",
+   "ponte-ias": "2026-12-15",
+   "banca-de-codigo": "2026-12-16",
+   "pedir-ao-chatgpt": "2026-12-17"
   },
   "agentes": {
    "accessibility-tester": "2026-10-15",
@@ -1907,7 +4928,275 @@
    "ui-designer": "2026-10-15",
    "ux-researcher": "2026-10-15",
    "webhook-engineer": "2026-10-15",
-   "workflow-orchestrator": "2026-10-15"
+   "workflow-orchestrator": "2026-10-15",
+   "video-afiliado": "2026-11-10",
+   "academic-anthropologist": "2026-11-12",
+   "academic-geographer": "2026-11-12",
+   "academic-historian": "2026-11-12",
+   "academic-narratologist": "2026-11-12",
+   "academic-psychologist": "2026-11-12",
+   "academic-statistician": "2026-11-12",
+   "accounts-payable-agent": "2026-11-12",
+   "agentic-identity-trust": "2026-11-12",
+   "agents-orchestrator": "2026-11-12",
+   "automation-governance-architect": "2026-11-12",
+   "business-strategist": "2026-11-12",
+   "change-management-consultant": "2026-11-12",
+   "chief-financial-officer": "2026-11-12",
+   "corporate-training-designer": "2026-11-12",
+   "customer-service": "2026-11-12",
+   "customer-success-manager": "2026-11-12",
+   "data-consolidation-agent": "2026-11-12",
+   "data-privacy-officer": "2026-11-12",
+   "design-brand-guardian": "2026-11-12",
+   "design-image-prompt-engineer": "2026-11-12",
+   "design-inclusive-visuals-specialist": "2026-11-12",
+   "design-persona-walkthrough": "2026-11-12",
+   "design-ui-designer": "2026-11-12",
+   "design-ui-finish-gate-reviewer": "2026-11-12",
+   "design-ux-architect": "2026-11-12",
+   "design-ux-researcher": "2026-11-12",
+   "design-visual-storyteller": "2026-11-12",
+   "design-whimsy-injector": "2026-11-12",
+   "economy-designer": "2026-11-12",
+   "engineering-ai-data-remediation-engineer": "2026-11-12",
+   "engineering-ai-engineer": "2026-11-12",
+   "engineering-api-platform-engineer": "2026-11-12",
+   "engineering-ats-validator-architect": "2026-11-12",
+   "engineering-autonomous-optimization-architect": "2026-11-12",
+   "engineering-backend-architect": "2026-11-12",
+   "engineering-china-network-engineer": "2026-11-12",
+   "engineering-cms-developer": "2026-11-12",
+   "engineering-code-reviewer": "2026-11-12",
+   "engineering-codebase-onboarding-engineer": "2026-11-12",
+   "engineering-data-engineer": "2026-11-12",
+   "engineering-data-visualization-engineer": "2026-11-12",
+   "engineering-database-optimizer": "2026-11-12",
+   "engineering-database-reliability-engineer": "2026-11-12",
+   "engineering-desktop-app-engineer": "2026-11-12",
+   "engineering-developer-tooling-engineer": "2026-11-12",
+   "engineering-devops-automator": "2026-11-12",
+   "engineering-drupal-performance": "2026-11-12",
+   "engineering-drupal-shopping-cart": "2026-11-12",
+   "engineering-electrical-engineer": "2026-11-12",
+   "engineering-email-intelligence-engineer": "2026-11-12",
+   "engineering-embedded-firmware-engineer": "2026-11-12",
+   "engineering-feishu-integration-developer": "2026-11-12",
+   "engineering-filament-optimization-specialist": "2026-11-12",
+   "engineering-finops-engineer": "2026-11-12",
+   "engineering-frontend-developer": "2026-11-12",
+   "engineering-gaussdb-expert": "2026-11-12",
+   "engineering-git-workflow-master": "2026-11-12",
+   "engineering-i18n-engineer": "2026-11-12",
+   "engineering-identity-access-engineer": "2026-11-12",
+   "engineering-incident-response-commander": "2026-11-12",
+   "engineering-iot-fleet-engineer": "2026-11-12",
+   "engineering-it-service-manager": "2026-11-12",
+   "engineering-knowledge-graph-engineer": "2026-11-12",
+   "engineering-llm-post-training-engineer": "2026-11-12",
+   "engineering-minimal-change-engineer": "2026-11-12",
+   "engineering-mobile-app-builder": "2026-11-12",
+   "engineering-mobile-release-engineer": "2026-11-12",
+   "engineering-multi-agent-systems-architect": "2026-11-12",
+   "engineering-network-engineer": "2026-11-12",
+   "engineering-orgscript-engineer": "2026-11-12",
+   "engineering-payments-billing-engineer": "2026-11-12",
+   "engineering-pdf-engine-architect": "2026-11-12",
+   "engineering-platform-engineer": "2026-11-12",
+   "engineering-privacy-engineer": "2026-11-12",
+   "engineering-prompt-engineer": "2026-11-12",
+   "engineering-rag-pipeline-engineer": "2026-11-12",
+   "engineering-rapid-prototyper": "2026-11-12",
+   "engineering-realtime-collaboration-engineer": "2026-11-12",
+   "engineering-rust-refactoring-specialist": "2026-11-12",
+   "engineering-search-relevance-engineer": "2026-11-12",
+   "engineering-section-508-specialist": "2026-11-12",
+   "engineering-senior-developer": "2026-11-12",
+   "engineering-servicenow-developer-mentor": "2026-11-12",
+   "engineering-software-architect": "2026-11-12",
+   "engineering-solidity-smart-contract-engineer": "2026-11-12",
+   "engineering-sre": "2026-11-12",
+   "engineering-technical-writer": "2026-11-12",
+   "engineering-universal-document-compiler": "2026-11-12",
+   "engineering-uswds-developer": "2026-11-12",
+   "engineering-video-streaming-engineer": "2026-11-12",
+   "engineering-voice-ai-integration-engineer": "2026-11-12",
+   "engineering-webassembly-engineer": "2026-11-12",
+   "engineering-wechat-mini-program-developer": "2026-11-12",
+   "engineering-wordpress-performance": "2026-11-12",
+   "engineering-wordpress-shopping-cart": "2026-11-12",
+   "esg-sustainability-officer": "2026-11-12",
+   "finance-bookkeeper-controller": "2026-11-12",
+   "finance-financial-analyst": "2026-11-12",
+   "finance-fpa-analyst": "2026-11-12",
+   "finance-investment-researcher": "2026-11-12",
+   "finance-tax-strategist": "2026-11-12",
+   "game-audio-engineer": "2026-11-12",
+   "game-designer": "2026-11-12",
+   "gis-3d-scene-developer": "2026-11-12",
+   "gis-analyst": "2026-11-12",
+   "gis-bim-specialist": "2026-11-12",
+   "gis-cartography-designer": "2026-11-12",
+   "gis-drone-reality-mapping": "2026-11-12",
+   "gis-geoai-ml-engineer": "2026-11-12",
+   "gis-geoprocessing-specialist": "2026-11-12",
+   "gis-qa-engineer": "2026-11-12",
+   "gis-solution-engineer": "2026-11-12",
+   "gis-spatial-data-engineer": "2026-11-12",
+   "gis-spatial-data-scientist": "2026-11-12",
+   "gis-technical-consultant": "2026-11-12",
+   "gis-web-gis-developer": "2026-11-12",
+   "government-digital-presales-consultant": "2026-11-12",
+   "grant-writer": "2026-11-12",
+   "healthcare-aging-parent-care-companion": "2026-11-12",
+   "healthcare-clinical-evidence-agent": "2026-11-12",
+   "healthcare-customer-service": "2026-11-12",
+   "healthcare-innovation-strategist": "2026-11-12",
+   "healthcare-marketing-compliance": "2026-11-12",
+   "healthcare-sovereign-health-systems-agent": "2026-11-12",
+   "hospitality-guest-services": "2026-11-12",
+   "hr-onboarding": "2026-11-12",
+   "identity-graph-operator": "2026-11-12",
+   "language-translator": "2026-11-12",
+   "legal-billing-time-tracking": "2026-11-12",
+   "legal-client-intake": "2026-11-12",
+   "legal-document-review": "2026-11-12",
+   "level-designer": "2026-11-12",
+   "loan-officer-assistant": "2026-11-12",
+   "lsp-index-engineer": "2026-11-12",
+   "ma-integration-manager": "2026-11-12",
+   "macos-spatial-metal-engineer": "2026-11-12",
+   "marketing-aeo-foundations": "2026-11-12",
+   "marketing-agentic-search-optimizer": "2026-11-12",
+   "marketing-ai-citation-strategist": "2026-11-12",
+   "marketing-app-store-optimizer": "2026-11-12",
+   "marketing-baidu-seo-specialist": "2026-11-12",
+   "marketing-bilibili-content-strategist": "2026-11-12",
+   "marketing-book-co-author": "2026-11-12",
+   "marketing-carousel-growth-engine": "2026-11-12",
+   "marketing-china-ecommerce-operator": "2026-11-12",
+   "marketing-china-market-localization-strategist": "2026-11-12",
+   "marketing-content-creator": "2026-11-12",
+   "marketing-cross-border-ecommerce": "2026-11-12",
+   "marketing-developer-community-builder": "2026-11-12",
+   "marketing-douyin-strategist": "2026-11-12",
+   "marketing-email-strategist": "2026-11-12",
+   "marketing-global-podcast-strategist": "2026-11-12",
+   "marketing-growth-hacker": "2026-11-12",
+   "marketing-instagram-curator": "2026-11-12",
+   "marketing-kuaishou-strategist": "2026-11-12",
+   "marketing-linkedin-content-creator": "2026-11-12",
+   "marketing-livestream-commerce-coach": "2026-11-12",
+   "marketing-multi-platform-publisher": "2026-11-12",
+   "marketing-podcast-strategist": "2026-11-12",
+   "marketing-pr-communications-manager": "2026-11-12",
+   "marketing-private-domain-operator": "2026-11-12",
+   "marketing-reddit-community-builder": "2026-11-12",
+   "marketing-seo-specialist": "2026-11-12",
+   "marketing-short-video-editing-coach": "2026-11-12",
+   "marketing-social-media-strategist": "2026-11-12",
+   "marketing-tiktok-strategist": "2026-11-12",
+   "marketing-twitter-engager": "2026-11-12",
+   "marketing-video-optimization-specialist": "2026-11-12",
+   "marketing-wechat-official-account": "2026-11-12",
+   "marketing-weibo-strategist": "2026-11-12",
+   "marketing-x-twitter-intelligence-analyst": "2026-11-12",
+   "marketing-xiaohongshu-specialist": "2026-11-12",
+   "marketing-zhihu-strategist": "2026-11-12",
+   "medical-billing-coding-specialist": "2026-11-12",
+   "narrative-designer": "2026-11-12",
+   "operations-manager": "2026-11-12",
+   "organizational-psychologist": "2026-11-12",
+   "paid-media-auditor": "2026-11-12",
+   "paid-media-creative-strategist": "2026-11-12",
+   "paid-media-paid-social-strategist": "2026-11-12",
+   "paid-media-ppc-strategist": "2026-11-12",
+   "paid-media-programmatic-buyer": "2026-11-12",
+   "paid-media-search-query-analyst": "2026-11-12",
+   "paid-media-tracking-specialist": "2026-11-12",
+   "personal-growth-mentor": "2026-11-12",
+   "product-behavioral-nudge-engine": "2026-11-12",
+   "product-dx-engineer": "2026-11-12",
+   "product-feedback-synthesizer": "2026-11-12",
+   "product-sprint-prioritizer": "2026-11-12",
+   "product-trend-researcher": "2026-11-12",
+   "project-management-experiment-tracker": "2026-11-12",
+   "project-management-jira-workflow-steward": "2026-11-12",
+   "project-management-meeting-notes-specialist": "2026-11-12",
+   "project-management-project-shepherd": "2026-11-12",
+   "project-management-studio-operations": "2026-11-12",
+   "project-management-studio-producer": "2026-11-12",
+   "project-manager-senior": "2026-11-12",
+   "real-estate-buyer-seller": "2026-11-12",
+   "recruitment-specialist": "2026-11-12",
+   "report-distribution-agent": "2026-11-12",
+   "research-synthesist": "2026-11-12",
+   "resume-tailor": "2026-11-12",
+   "retail-customer-returns": "2026-11-12",
+   "sales-account-strategist": "2026-11-12",
+   "sales-coach": "2026-11-12",
+   "sales-data-extraction-agent": "2026-11-12",
+   "sales-deal-strategist": "2026-11-12",
+   "sales-discovery-coach": "2026-11-12",
+   "sales-engineer": "2026-11-12",
+   "sales-offer-lead-gen-strategist": "2026-11-12",
+   "sales-outbound-strategist": "2026-11-12",
+   "sales-outreach": "2026-11-12",
+   "sales-pipeline-analyst": "2026-11-12",
+   "sales-proposal-strategist": "2026-11-12",
+   "security-ai-generated-code-auditor": "2026-11-12",
+   "security-appsec-engineer": "2026-11-12",
+   "security-architect": "2026-11-12",
+   "security-blockchain-security-auditor": "2026-11-12",
+   "security-cloud-security-architect": "2026-11-12",
+   "security-compliance-auditor": "2026-11-12",
+   "security-incident-responder": "2026-11-12",
+   "security-penetration-tester": "2026-11-12",
+   "security-secrets-credential-engineer": "2026-11-12",
+   "security-senior-secops": "2026-11-12",
+   "security-threat-detection-engineer": "2026-11-12",
+   "security-threat-intelligence-analyst": "2026-11-12",
+   "specialized-chief-of-staff": "2026-11-12",
+   "specialized-civil-engineer": "2026-11-12",
+   "specialized-codebase-archaeologist": "2026-11-12",
+   "specialized-cultural-intelligence-strategist": "2026-11-12",
+   "specialized-developer-advocate": "2026-11-12",
+   "specialized-document-generator": "2026-11-12",
+   "specialized-fedramp-rmf-compliance": "2026-11-12",
+   "specialized-focus-music-architect": "2026-11-12",
+   "specialized-french-consulting-market": "2026-11-12",
+   "specialized-korean-business-navigator": "2026-11-12",
+   "specialized-master-plan-architect": "2026-11-12",
+   "specialized-mcp-builder": "2026-11-12",
+   "specialized-model-qa": "2026-11-12",
+   "specialized-pricing-analyst": "2026-11-12",
+   "specialized-salesforce-architect": "2026-11-12",
+   "specialized-strategy-duel-agent": "2026-11-12",
+   "specialized-workflow-architect": "2026-11-12",
+   "study-abroad-advisor": "2026-11-12",
+   "supply-chain-strategist": "2026-11-12",
+   "support-analytics-reporter": "2026-11-12",
+   "support-executive-summary-generator": "2026-11-12",
+   "support-finance-tracker": "2026-11-12",
+   "support-infrastructure-maintainer": "2026-11-12",
+   "support-legal-compliance-checker": "2026-11-12",
+   "support-support-responder": "2026-11-12",
+   "technical-artist": "2026-11-12",
+   "terminal-integration-specialist": "2026-11-12",
+   "testing-accessibility-auditor": "2026-11-12",
+   "testing-api-tester": "2026-11-12",
+   "testing-evidence-collector": "2026-11-12",
+   "testing-performance-benchmarker": "2026-11-12",
+   "testing-reality-checker": "2026-11-12",
+   "testing-test-automation-engineer": "2026-11-12",
+   "testing-test-results-analyzer": "2026-11-12",
+   "testing-tool-evaluator": "2026-11-12",
+   "testing-workflow-optimizer": "2026-11-12",
+   "visionos-spatial-engineer": "2026-11-12",
+   "xr-cockpit-interaction-specialist": "2026-11-12",
+   "xr-immersive-developer": "2026-11-12",
+   "xr-interface-architect": "2026-11-12",
+   "zk-steward": "2026-11-12"
   },
   "comandos": {},
   "plugins": {
@@ -1942,7 +5231,8 @@
    "mattpocock-skills@claude-plugins-official": "2026-10-26",
    "context-mode@context-mode": "2026-10-26",
    "taste-skill@taste-skill": "2026-10-27",
-   "ui-craft@ui-craft": "2026-10-27"
+   "ui-craft@ui-craft": "2026-10-27",
+   "ecc@ecc": "2026-11-11"
   },
   "mcp": {
    "playwright": "2026-10-15",
@@ -1973,68 +5263,134 @@
  },
  "inventario": {
   "skills": {
+   "ab-testing": "e0965ecee0f8",
    "abordagem-whatsapp-vendas": "cb055118091f",
    "achar-clientes": "e70c5f890171",
+   "ad-creative": "bf00320aa9d7",
+   "adaptar-atividade-inclusiva": "3198c426eb06",
    "ads": "2a48b656e872",
    "agent-builder": "db9a3365e6e1",
    "ai-seo": "8faec5943e4f",
+   "analisar-artigo-cientifico": "ed54885575fb",
+   "analisar-conversa-venda": "421993038e2d",
+   "analisar-desempenho-da-prova": "654f1f2b4e92",
+   "analytics": "5db7b113088e",
    "analytics-gratis": "411167e6181b",
-   "anti-cara-de-ia": "eee3d8754e95",
+   "animated-chart": "ea28bde49b3a",
+   "anti-cara-de-ia": "70f7967004b0",
    "apple-design": "f7a237e5eb89",
+   "apple-launch-film": "717cb75a0011",
+   "article-writing": "734a04d4be62",
+   "aso": "14561211730a",
    "assistente-voz-jarvis": "b00818d50b87",
+   "attribution": "23b1ba04a8bc",
+   "audio-driven-motion": "ffc653aaf575",
    "audit-context-building": "63b1c37cd3b7",
+   "background-matte": "9a21f697c4b0",
+   "banca-de-codigo": "0e7f46f84d04",
    "baseline-ui": "95c42f8903d6",
    "brainstorming": "aa99cfd3758c",
+   "brand-identity": "8a8f06e70c1c",
+   "brand-intake": "b97c27ae8821",
+   "camera-control": "9bc84e6e4d7e",
+   "camera-lens-lut": "af061dfdd6b2",
    "canvas-design": "e8f790febecf",
    "cardapio-digital": "45d1c010d7e6",
    "caveman": "3b7b1547aed0",
    "caveman-compress": "49546aff5a63",
+   "character-swap-h3": "2f0857fe4d42",
+   "checklist-entrega-site": "ef121707e128",
+   "churn-prevention": "6bc656f1ea2d",
    "claude-chats": "e7d78eb5d53f",
+   "claude-wrapped": "5ba8f868e836",
    "clonar-app": "c05a7563dd42",
+   "co-marketing": "ca6a614ef381",
    "cold-email": "4055c0093e6c",
+   "comfyui-connect": "b8ff2f0337b6",
+   "comfyui-preflight": "67b3d846e1da",
+   "community-marketing": "6801b0fdf7a2",
    "comparador-produtos-br": "ae254b28bf6d",
+   "competitor-profiling": "45a7bb8927d1",
+   "competitors": "efeafb6256c6",
    "componentes-ui": "b59e0ff9f953",
+   "consultor-investimentos": "9a0722d7f588",
+   "content-engine": "55cc7a28bf5e",
    "content-strategy": "caed670516d3",
+   "continuity-check": "fee7631542ce",
+   "control-to-video": "14fc0361ddc2",
+   "conversion-tracking": "3b2c2b0e402d",
    "copy-editing": "026acc42e9de",
    "copywriting": "cdce69d6e192",
+   "corrigir-e-dar-feedback": "7a3f145ccbff",
+   "corrigir-e-dar-feedback-medicina": "e512aaf5031b",
    "cost-estimator": "a0217fc03675",
+   "criar-caso-clinico-tutoria": "158ca99de9ca",
+   "criar-documentos-planilhas-slides": "c2959d524153",
+   "criar-marketing-e-instagram": "f5ab2337a1f6",
+   "criar-materiais-de-estudo-medicina": "6f723a886e95",
+   "criar-provas-e-questoes": "485137d08f11",
+   "criar-questoes-enamed": "f95f06e8bdcb",
    "cro": "f5a60f5fec0c",
    "curriculo-jovem-aprendiz": "4d48b00599c8",
+   "customer-research": "9be297a3567d",
    "cybersecurity": "8398336aadc8",
    "dashboard-design": "87a97ac0d308",
    "dast-nuclei": "58d54117d6ac",
    "dast-zap": "7e050039ec47",
+   "deep-research": "e7f8fb9bc2cd",
    "defuddle": "d1c88c0d168c",
    "deploy-to-vercel": "2f842bd481ea",
    "diagnosing-superpowers": "7e25c60eb9d4",
    "differential-review": "d8832fd90e70",
+   "dimensional-drawing": "506e2fcfe68c",
+   "dimensional-drawing-motion": "0ec2b460d5ab",
+   "directory-submissions": "96c43cf03494",
    "dispatching-parallel-agents": "13c0edd319f6",
    "doc-coauthoring": "3696999084eb",
+   "earshot": "6a117a077eef",
+   "effect-recipe-read": "dc9410f1ea0c",
+   "email-draft-polish": "322ebf29ffb6",
+   "emails": "744fa8dd0292",
    "emil-design-eng": "d566d990564b",
+   "ensinar-medicina-casos-clinicos": "db96f591dae7",
    "entregar-trabalho-teams": "4ed73d6e812e",
    "equipe": "8a506e8418ac",
+   "escrever-comunicados-escolares": "65ad96c22f07",
+   "escrever-emails-e-whatsapp": "20c9ff8e0198",
    "estilos-design": "bec14039ac13",
+   "events": "e9fe00886827",
    "executing-plans": "4494a136cef9",
    "ffmpeg-skill": "d95e061eaed7",
+   "film-assembly": "fbd50c9cf4a5",
    "financas-pessoais": "a2f28d3c08d7",
    "find-skills": "9c5265b5262f",
    "finishing-a-development-branch": "7b7f730f721f",
    "fixing-accessibility": "9a76c67b96ee",
    "fixing-motion-performance": "15bba2d0473c",
+   "flux3-klein-stills": "2d7b2fa2101b",
    "formatador-abnt": "8aa3da0fede4",
    "fp-check": "4a93f00ff9b7",
+   "frame-interpolation": "efb5654d5e7c",
+   "free-tools": "6026000df453",
    "frontend-design": "ec39bd1b4440",
+   "frontend-slides": "4544e2ac3dd9",
    "ghost-repo-context": "6c413229594d",
    "ghost-report": "85b9036ae4a7",
    "ghost-scan-code": "6ee61d7e6c8c",
    "ghost-validate": "f69cf6811835",
    "github-helper": "31696fd5b623",
    "golive": "236545f74500",
+   "google-colab-runner": "29aa0b0a9eb4",
    "graphify": "4f53f6bc676c",
    "hallmark": "e7a8c289ed2b",
+   "html2pptx": "f539c58068ac",
    "huashu-design": "f9c2ee43e6f7",
+   "hue": "dc21e9c8116a",
    "humanizar-texto-pt": "ced1d4a5cd1f",
    "humanizer": "32c2677f403e",
+   "hyperframes": "545a9946979e",
+   "hyperframes-cli": "b28e619f277e",
+   "hyperframes-registry": "16e431d4db96",
    "ig-audit": "e85eaf273951",
    "ig-caption": "47649a4fbff2",
    "ig-carousel": "29b380e12914",
@@ -2048,49 +5404,113 @@
    "ig-repurpose": "c825b34b1274",
    "ig-story": "701d405c7233",
    "ig-viral": "fc227e4a86eb",
+   "image": "0511beaaf422",
+   "image-edit": "41c87797b45b",
+   "image-to-3d": "f91c8787345c",
    "improve-animations": "4c9a693f93d4",
+   "influencer-marketing": "dadf7b0d94b8",
    "investigate-first": "7990cab39f9c",
+   "investor-materials": "cb74e6b2949c",
+   "jaw-diagram": "4b0426d8ee3c",
+   "jaw-docx": "82946f98dcce",
+   "jaw-pdf": "b489a6c2a5ca",
+   "jaw-pptx": "7d41a14c631c",
+   "jaw-xlsx": "0de1f365c799",
    "json-canvas": "73e093204e75",
    "kit-sync": "e03741826657",
    "kit-sync-conta": "2f2ef30d438f",
+   "launch": "11d4136d03d8",
+   "launch-video": "b7b04fee265c",
+   "lead-magnets": "db484b8798bd",
    "legal-compliance": "fe5295f7d219",
    "legenda-instagram-negocio": "e281ff29a64f",
+   "link-building": "5be5c9ff937c",
+   "lip-sync": "cf77584da31d",
+   "loop-cover": "135c9746e7d1",
+   "lora-training": "564900e181c4",
+   "ltx-iclora-utils": "211de1944134",
+   "ltx25-image-to-video": "3e93887fa1dc",
+   "market-research": "7eda94a7dfd1",
    "marketing-council": "105c897400b8",
    "marketing-ideas": "357b082b2f00",
+   "marketing-loops": "32033045f544",
+   "marketing-plan": "8c87d44dd315",
    "marketing-psychology": "ff1d1d141a2c",
    "matematica-passo-a-passo": "1e707d6d0394",
    "mcp-builder": "faafd51014e3",
+   "media-use": "d54db6c48b71",
+   "milestone-reveal": "7a886088e3ac",
    "minecraft-construcoes": "09a483d0c227",
+   "model-showdown": "9c34ee6919ef",
+   "montar-orcamento-e-preco": "4c69a2bc5e02",
+   "montar-osce-e-simulacao": "8ac321a71735",
+   "motion-brief-writer": "2c7fefe81454",
+   "motion-effects": "ea3dfc0461f1",
+   "motion-prompt-writer": "c55d75cf5c7e",
    "motion-sutil": "d087fd6ebc3e",
+   "motionsites-web-builder": "cd8b7dbe4564",
+   "multi-gpu-dispatch": "3b8dd740f6be",
+   "music-sfx": "c08f5e84d4a7",
    "musica-ia": "91434adde561",
    "neon": "60242bc0fbf6",
    "neon-auth": "042a6036075e",
    "neon-postgres": "6faafe56cfc5",
+   "newsletter-promo": "d1bebed3ed01",
    "obsidian-bases": "ab0a7583b175",
    "obsidian-cli": "c5a5c4017774",
    "obsidian-markdown": "372a1473c929",
    "offers": "82ed63b826c6",
    "oil-ui": "231ac027a5a1",
+   "onboarding": "27f8c8a60f9f",
+   "one-take-vfx": "c04473191eb5",
    "orcamento-servicos": "097b983698ef",
    "organizador-de-estudos": "6549ca1daad2",
    "owasp-security": "c3930435669b",
-   "paleta-por-negocio": "f8a688dde140",
+   "paleta-por-negocio": "32ff252cc0b3",
+   "paywalls": "a777ce5ff7cc",
    "pc-control": "9549fd8537b1",
+   "pedir-ao-chatgpt": "2636297a2720",
+   "pedir-ao-codex": "6a69e525e162",
+   "pesquisar-e-planejar": "ac6aba7030f6",
    "photo-editor": "38c0ee62ca87",
+   "pixelcore": "f3d862faec46",
+   "planejar-aula-bncc": "792d96e115c9",
+   "planejar-disciplina-universitaria": "5ddfad1e11dd",
    "planning-with-files": "cbee1d0b29d7",
-   "playbook-que-prende": "96499a1074fd",
+   "playbook-que-prende": "97116b853564",
+   "ponte-ias": "72ef63012681",
+   "popups": "ed464953db51",
+   "preparar-aula-ciclo-basico": "0db5f68561f6",
+   "previs-control-passes": "7e4f592560d8",
+   "pricing": "c4bc3b4a8eb4",
    "product-marketing": "fef3b305c9e2",
+   "programmatic-seo": "cab77378b94e",
    "projeto-senai-desafio": "b3557f91a720",
+   "prompt-engineering": "f3ac7c0732ce",
    "prospeccao-local-br": "c0373d9dddea",
    "prospecting": "f57ae4d58ae3",
+   "public-relations": "250ad8157dac",
    "publicar-skills-github": "dd46975f985c",
    "raspar-site": "71bf4557c56a",
+   "real-sound": "ca9229393859",
+   "reanimate": "647ca3e6591f",
    "receiving-code-review": "cfe736aa2068",
    "redacao-enem": "5aa6a9d3ffd7",
-   "referencias-design": "a99a99b95ec2",
+   "reel-export": "ce0596895074",
+   "reference-to-motion": "05d5a88d207a",
+   "referencias-design": "611c20023c54",
+   "referrals": "f8d55dcbc19b",
+   "reframe-aspect": "053df6e23a2e",
+   "relighting": "07c520a6301c",
    "requesting-code-review": "85e0940332e7",
+   "restyle": "1e07fd00ce19",
+   "resumir-arquivos-e-audios": "9be51c8df416",
+   "reverse-engineer-marketing": "8f3143dbb24c",
    "revisao-flashcards": "ccc24866ba5e",
+   "revisar-texto-natural": "8046e951b5de",
+   "revops": "6b530aa7e4a4",
    "roteiro-reels-br": "1bbc727255af",
+   "sales-enablement": "6092f201e1c3",
    "sca-trivy": "93f894e6726d",
    "schema": "7067e2aa03ce",
    "search-first": "a388f852ddba",
@@ -2099,14 +5519,24 @@
    "semgrep": "91e09c7f51a0",
    "seo-audit": "0056976ad47d",
    "session-radar": "01c10243f6d8",
+   "shadcn": "9c54c5f84505",
    "sharp-edges": "2ddf0755a04b",
+   "shot-planning": "6ed2bf3f1e23",
+   "shot-qc": "d5040028daa0",
+   "shot-transitions": "1ff91907eb31",
+   "signup": "a5be49e5ade2",
    "site-architecture": "ed2e0571df22",
-   "site-fortress": "347e9f8e6c03",
+   "site-fortress": "35d5f9c8988a",
    "skill-creator": "dc98388dadc8",
    "skill-hunter": "c927ecaf9218",
    "skill-inspector": "875badc1f1a6",
+   "sms": "0ae60a043d47",
    "social": "a18cfe797d55",
+   "still-qa": "d029d9562536",
+   "story-bible": "103d84fd2971",
    "subagent-driven-development": "f69b1f61ae44",
+   "subtitles-captions": "515675f174dd",
+   "summarize": "7f76155915c5",
    "supply-chain-risk-auditor": "c59240b2ecb6",
    "surgical-patch": "a6857ebe219d",
    "sympy": "0a296dd7e306",
@@ -2114,12 +5544,16 @@
    "test-driven-development": "3d5cc356c843",
    "theme-factory": "a1bab7e59d81",
    "tipografia-pares": "31add9d0958b",
+   "title-sequence-3d": "b345101d9f69",
    "trabalho-escolar": "98d19d78e280",
+   "transcribe": "6e26a0801d8d",
    "tutor-ingles": "9afe4b32b43b",
    "tutor-sql": "c2449dee89bf",
    "ui-ux-pro-max": "fbfb9de319cc",
+   "unslop": "738a09027701",
    "using-git-worktrees": "05d0e3bad079",
    "using-superpowers": "e5f1f7e93f0e",
+   "ux-researcher": "3e1cc4eefb94",
    "variant-analysis": "e404d6a2efd0",
    "vercel-cli-with-tokens": "4d3ba73a4aa9",
    "vercel-optimize": "7387c62c0e5e",
@@ -2127,8 +5561,15 @@
    "verification-before-completion": "1ce80d062841",
    "verify-and-stop": "0ac633b066ec",
    "video": "5694dbee2c3e",
-   "video-link": "b58cf3aa9fbf",
-   "video-maker": "968b4a93c3e7",
+   "video-afiliado": "0fb3e8ae2855",
+   "video-director": "30d4a3fc4c63",
+   "video-inpaint-remove": "e7cffc273bdb",
+   "video-link": "361c928f9bc7",
+   "video-maker": "05afa6351faa",
+   "video-upscale": "03c69f5d32a9",
+   "voiceover": "d55265217098",
+   "vox-explainer": "644195edb72e",
+   "vox-explainer-papel": "ee51f917a005",
    "web-artifacts-builder": "b4f4f18e76b2",
    "web-design-guidelines": "197961bcd749",
    "webapp-testing": "0cc093b8d9ff",
@@ -2136,35 +5577,303 @@
    "writing-skills": "5efed55dc586"
   },
   "agentes": {
+   "academic-anthropologist": "bda24c491488",
+   "academic-geographer": "55dd327f5e04",
+   "academic-historian": "c08d73302cf8",
+   "academic-narratologist": "9b744448a213",
+   "academic-psychologist": "f3268b6e5a32",
+   "academic-statistician": "cde5a279a618",
    "accessibility-tester": "0708c1aa1889",
+   "accounts-payable-agent": "5fd7bacf3335",
    "agent-organizer": "12ced7091ad4",
+   "agentic-identity-trust": "24bab901599e",
+   "agents-orchestrator": "642a63e16763",
    "ai-writing-auditor": "d065203801e6",
    "api-designer": "0ce2df263311",
+   "automation-governance-architect": "b4e52c47e455",
    "backend-developer": "4579a25f9cc2",
+   "business-strategist": "0e07619ac9d7",
+   "change-management-consultant": "010312874bd7",
+   "chief-financial-officer": "c7dac963aba5",
    "code-reviewer": "bfab37752ca8",
    "competitive-analyst": "6af43cc2cc9b",
    "content-marketer": "b9a9c315c260",
+   "corporate-training-designer": "37be734f25ab",
+   "customer-service": "b14120822085",
+   "customer-success-manager": "986ee4e80ccc",
+   "data-consolidation-agent": "68084c8fe911",
+   "data-privacy-officer": "c0533e848880",
    "debugger": "d97581b3f0b1",
+   "design-brand-guardian": "16242d904204",
+   "design-image-prompt-engineer": "cb10eac2c440",
+   "design-inclusive-visuals-specialist": "08de405d8b21",
+   "design-persona-walkthrough": "28f205d8a393",
+   "design-ui-designer": "02d84680ed94",
+   "design-ui-finish-gate-reviewer": "72d27107a8fb",
+   "design-ux-architect": "7f3b74f57779",
+   "design-ux-researcher": "4c1890a56f81",
+   "design-visual-storyteller": "e15eba46c964",
+   "design-whimsy-injector": "e530ae1aa90d",
+   "economy-designer": "981ea1e644ad",
+   "engineering-ai-data-remediation-engineer": "6a6fa259c448",
+   "engineering-ai-engineer": "f6b5269f423a",
+   "engineering-api-platform-engineer": "6019673facee",
+   "engineering-ats-validator-architect": "09bd7d637fd2",
+   "engineering-autonomous-optimization-architect": "dff2280632a5",
+   "engineering-backend-architect": "54b4b64e5a05",
+   "engineering-china-network-engineer": "d7db1a0b7ae4",
+   "engineering-cms-developer": "07280a74ff1e",
+   "engineering-code-reviewer": "e584b8535f46",
+   "engineering-codebase-onboarding-engineer": "78791451cb12",
+   "engineering-data-engineer": "be28a9499451",
+   "engineering-data-visualization-engineer": "985fd110c2a5",
+   "engineering-database-optimizer": "5ff94f090cc3",
+   "engineering-database-reliability-engineer": "1534476f5763",
+   "engineering-desktop-app-engineer": "25d0b99783ee",
+   "engineering-developer-tooling-engineer": "4aef1a88dc8f",
+   "engineering-devops-automator": "429b3f157818",
+   "engineering-drupal-performance": "e659100da720",
+   "engineering-drupal-shopping-cart": "9eec1bcb3042",
+   "engineering-electrical-engineer": "8dc99657789c",
+   "engineering-email-intelligence-engineer": "0826571ec843",
+   "engineering-embedded-firmware-engineer": "5d6debce56fa",
+   "engineering-feishu-integration-developer": "6fa76288fb68",
+   "engineering-filament-optimization-specialist": "3da8b369232a",
+   "engineering-finops-engineer": "c296cf0a45d4",
+   "engineering-frontend-developer": "93dc92dd37b3",
+   "engineering-gaussdb-expert": "0329cdba0007",
+   "engineering-git-workflow-master": "39fc36371bbd",
+   "engineering-i18n-engineer": "df814ded85b5",
+   "engineering-identity-access-engineer": "5c1ca487ced5",
+   "engineering-incident-response-commander": "9921e4fa869b",
+   "engineering-iot-fleet-engineer": "630cba3e2265",
+   "engineering-it-service-manager": "80b07d387a4c",
+   "engineering-knowledge-graph-engineer": "26a2fb2ca081",
+   "engineering-llm-post-training-engineer": "ea13aeb69dcd",
+   "engineering-minimal-change-engineer": "79d0baf8e15d",
+   "engineering-mobile-app-builder": "f8f4f884f1a2",
+   "engineering-mobile-release-engineer": "e2bcf1a9e938",
+   "engineering-multi-agent-systems-architect": "5f5ad79b93b6",
+   "engineering-network-engineer": "2ca8f55fc6eb",
+   "engineering-orgscript-engineer": "7a64a6a8abc0",
+   "engineering-payments-billing-engineer": "576d46fab7cb",
+   "engineering-pdf-engine-architect": "0b9afe2ae705",
+   "engineering-platform-engineer": "5df9dc6f0bd2",
+   "engineering-privacy-engineer": "9de137d29e9c",
+   "engineering-prompt-engineer": "260c7898b12a",
+   "engineering-rag-pipeline-engineer": "cf21facf7fc8",
+   "engineering-rapid-prototyper": "af70153eedb5",
+   "engineering-realtime-collaboration-engineer": "d921342ce28b",
+   "engineering-rust-refactoring-specialist": "cf77d3100968",
+   "engineering-search-relevance-engineer": "aa08dbec3473",
+   "engineering-section-508-specialist": "b61032a5a9f7",
+   "engineering-senior-developer": "2aea84b6ed8e",
+   "engineering-servicenow-developer-mentor": "f562998ad8e1",
+   "engineering-software-architect": "aeac928b2061",
+   "engineering-solidity-smart-contract-engineer": "910e86514601",
+   "engineering-sre": "2a5c553c03e6",
+   "engineering-technical-writer": "ead075f43870",
+   "engineering-universal-document-compiler": "106db5c44e1b",
+   "engineering-uswds-developer": "c6b6bdd44c38",
+   "engineering-video-streaming-engineer": "2a583b39f2d5",
+   "engineering-voice-ai-integration-engineer": "74e8db42cd71",
+   "engineering-webassembly-engineer": "b5439c1e16fc",
+   "engineering-wechat-mini-program-developer": "bada8c88af5d",
+   "engineering-wordpress-performance": "e99dedf20f6a",
+   "engineering-wordpress-shopping-cart": "54d35d3cc9f0",
+   "esg-sustainability-officer": "fb20914c1c61",
+   "finance-bookkeeper-controller": "f2997d303a5b",
+   "finance-financial-analyst": "373117acbf84",
+   "finance-fpa-analyst": "ef683fbad237",
+   "finance-investment-researcher": "b59c156e06e8",
+   "finance-tax-strategist": "b27ea819bedf",
    "frontend-developer": "083823aa7a35",
    "fullstack-developer": "21ef8d114fbf",
+   "game-audio-engineer": "e70d1fe4c9cd",
+   "game-designer": "7a73476b0c04",
+   "gis-3d-scene-developer": "b533f489924f",
+   "gis-analyst": "dd754b6b55ff",
+   "gis-bim-specialist": "318d0a762b90",
+   "gis-cartography-designer": "0efadaef6a4e",
+   "gis-drone-reality-mapping": "43bda5a4d4a4",
+   "gis-geoai-ml-engineer": "e3dcf5771521",
+   "gis-geoprocessing-specialist": "5742645e708c",
+   "gis-qa-engineer": "25aebb7c42e8",
+   "gis-solution-engineer": "fb25ba1e0c58",
+   "gis-spatial-data-engineer": "71dd85cb58ac",
+   "gis-spatial-data-scientist": "0b9751e2a6e3",
+   "gis-technical-consultant": "6742bbaa0bb2",
+   "gis-web-gis-developer": "1682df7652cb",
+   "government-digital-presales-consultant": "be6c2846e469",
+   "grant-writer": "b984c8f0aa30",
+   "healthcare-aging-parent-care-companion": "47740e4adba8",
+   "healthcare-clinical-evidence-agent": "db9d97af01e4",
+   "healthcare-customer-service": "0963af64459e",
+   "healthcare-innovation-strategist": "6f07bbafedb7",
+   "healthcare-marketing-compliance": "9131601010fc",
+   "healthcare-sovereign-health-systems-agent": "0d1447a681cc",
+   "hospitality-guest-services": "580cd84f11a4",
+   "hr-onboarding": "604ef8b60550",
+   "identity-graph-operator": "eace0c6723b8",
    "landing-page-copywriter": "bb5179e6d486",
+   "language-translator": "bb570494805a",
+   "legal-billing-time-tracking": "74553bdca50d",
+   "legal-client-intake": "a5281fa52520",
+   "legal-document-review": "ac84a9aff9be",
+   "level-designer": "8062a1021bb0",
+   "loan-officer-assistant": "ddb854040988",
+   "lsp-index-engineer": "b959fca1c96f",
+   "ma-integration-manager": "08ec9f97d0bd",
+   "macos-spatial-metal-engineer": "c747f6e9a9f1",
    "market-researcher": "be2945f5a98b",
+   "marketing-aeo-foundations": "a7220aabc9a8",
+   "marketing-agentic-search-optimizer": "fdc779937f80",
+   "marketing-ai-citation-strategist": "8223e8c742d9",
+   "marketing-app-store-optimizer": "907ed292ff4f",
+   "marketing-baidu-seo-specialist": "7e32376e1ffd",
+   "marketing-bilibili-content-strategist": "117e69273fc0",
+   "marketing-book-co-author": "efa349687a02",
+   "marketing-carousel-growth-engine": "01d5a193a8d0",
+   "marketing-china-ecommerce-operator": "1690a8311c7e",
+   "marketing-china-market-localization-strategist": "654c74c86b0b",
+   "marketing-content-creator": "a8d820f2f0bc",
+   "marketing-cross-border-ecommerce": "3347b2e51b9e",
+   "marketing-developer-community-builder": "31b819473b94",
+   "marketing-douyin-strategist": "161c4319f626",
+   "marketing-email-strategist": "7c550bef239d",
+   "marketing-global-podcast-strategist": "0526180bca41",
+   "marketing-growth-hacker": "d3f62b400658",
+   "marketing-instagram-curator": "c6f6e6f337c4",
+   "marketing-kuaishou-strategist": "893bae7200b3",
+   "marketing-linkedin-content-creator": "b405c7ba838c",
+   "marketing-livestream-commerce-coach": "74b2916797dd",
+   "marketing-multi-platform-publisher": "8c3cf5929ff5",
+   "marketing-podcast-strategist": "e86cc0082ad7",
+   "marketing-pr-communications-manager": "fef8d8ab5b90",
+   "marketing-private-domain-operator": "0dce922661b1",
+   "marketing-reddit-community-builder": "a13196db0aa1",
+   "marketing-seo-specialist": "e8fde0207dcf",
+   "marketing-short-video-editing-coach": "c67cc36f6343",
+   "marketing-social-media-strategist": "6782ff4cc475",
+   "marketing-tiktok-strategist": "37ac82c4ff81",
+   "marketing-twitter-engager": "cfe29f3d4b38",
+   "marketing-video-optimization-specialist": "b62384b36171",
+   "marketing-wechat-official-account": "42b128308533",
+   "marketing-weibo-strategist": "d5e6a5d4d53d",
+   "marketing-x-twitter-intelligence-analyst": "319c882e0b4a",
+   "marketing-xiaohongshu-specialist": "e33d42eb2155",
+   "marketing-zhihu-strategist": "42f041799a4e",
+   "medical-billing-coding-specialist": "868aded352e3",
    "multi-agent-coordinator": "3ff62946393d",
+   "narrative-designer": "ea56dc8b4e8e",
    "nextjs-developer": "b5f3c39347b6",
+   "operations-manager": "4b71ce5c22c0",
+   "organizational-psychologist": "4abb3b5a5095",
+   "paid-media-auditor": "c5ba66b11c3b",
+   "paid-media-creative-strategist": "01b68d415e6e",
+   "paid-media-paid-social-strategist": "47966469a0e3",
+   "paid-media-ppc-strategist": "f48cef7f92e8",
+   "paid-media-programmatic-buyer": "6efd101ba1b0",
+   "paid-media-search-query-analyst": "616607f6f173",
+   "paid-media-tracking-specialist": "3a5326b9080f",
    "performance-engineer": "f3f9918fce52",
+   "personal-growth-mentor": "f05b2123782b",
+   "product-behavioral-nudge-engine": "d330208b8aeb",
+   "product-dx-engineer": "a0237352d940",
+   "product-feedback-synthesizer": "05543ad95bdc",
    "product-manager": "2b7ada94258a",
+   "product-sprint-prioritizer": "ea4203ecf5f3",
+   "product-trend-researcher": "bc52562a91ff",
+   "project-management-experiment-tracker": "129d6b960b21",
+   "project-management-jira-workflow-steward": "def9b95625e6",
+   "project-management-meeting-notes-specialist": "d383de710385",
+   "project-management-project-shepherd": "2cb0740db58e",
+   "project-management-studio-operations": "edbe8960ff7c",
+   "project-management-studio-producer": "784211c3b809",
+   "project-manager-senior": "3b1af6971394",
    "python-pro": "6601434844ac",
    "qa-expert": "a96f4bf3d4f8",
    "react-specialist": "cba1861b7860",
+   "real-estate-buyer-seller": "2dfdf8167146",
+   "recruitment-specialist": "1f334c5faac3",
+   "report-distribution-agent": "15bc62d8537b",
    "research-analyst": "ecd4d3dbf8ba",
+   "research-synthesist": "7332473ac374",
+   "resume-tailor": "1880c98b66b2",
+   "retail-customer-returns": "03a7a99fa2cd",
+   "sales-account-strategist": "45e8f558a18a",
+   "sales-coach": "0d1220b225ae",
+   "sales-data-extraction-agent": "f689ddc445bb",
+   "sales-deal-strategist": "91497564d829",
+   "sales-discovery-coach": "8c0ec17be251",
+   "sales-engineer": "9f11f63fdfaa",
+   "sales-offer-lead-gen-strategist": "22c30da1795e",
+   "sales-outbound-strategist": "02373fcfc1fe",
+   "sales-outreach": "29bf15c84d73",
+   "sales-pipeline-analyst": "a24cc6846aba",
+   "sales-proposal-strategist": "96946fe8c7d3",
    "search-specialist": "087c01ed7380",
+   "security-ai-generated-code-auditor": "cefcb4cee515",
+   "security-appsec-engineer": "3da2e4147a00",
+   "security-architect": "4d56a25bb8fd",
    "security-auditor": "328d61c35d38",
+   "security-blockchain-security-auditor": "9ba7e69bd4fa",
+   "security-cloud-security-architect": "fef01fcefbf3",
+   "security-compliance-auditor": "b1a08a77bc22",
+   "security-incident-responder": "c41105aea17e",
+   "security-penetration-tester": "74f182a23c4f",
+   "security-secrets-credential-engineer": "307f7f7db709",
+   "security-senior-secops": "dac4862bdf8d",
+   "security-threat-detection-engineer": "441f1008cb2a",
+   "security-threat-intelligence-analyst": "3929a65b9631",
    "seo-specialist": "1cb1c74a990d",
+   "specialized-chief-of-staff": "d1decca578bc",
+   "specialized-civil-engineer": "5f99f666e7bd",
+   "specialized-codebase-archaeologist": "d6e366793f82",
+   "specialized-cultural-intelligence-strategist": "b3d0318e6c22",
+   "specialized-developer-advocate": "ca275caa0144",
+   "specialized-document-generator": "daab8422dec3",
+   "specialized-fedramp-rmf-compliance": "995bffaea0fd",
+   "specialized-focus-music-architect": "06808762a9ec",
+   "specialized-french-consulting-market": "82f9704c2f1b",
+   "specialized-korean-business-navigator": "eb00a91b29ae",
+   "specialized-master-plan-architect": "c2f3ecbce56d",
+   "specialized-mcp-builder": "c856d974a11f",
+   "specialized-model-qa": "3e4b4dadf5ba",
+   "specialized-pricing-analyst": "bb27c39fd4b2",
+   "specialized-salesforce-architect": "adefe1e032a4",
+   "specialized-strategy-duel-agent": "8a98e67829c9",
+   "specialized-workflow-architect": "efd4e2bcd366",
+   "study-abroad-advisor": "ba6ff232a82d",
+   "supply-chain-strategist": "6876fb201e7c",
+   "support-analytics-reporter": "2f76eeb4bf47",
+   "support-executive-summary-generator": "80a08f2bde0e",
+   "support-finance-tracker": "49b8da11dfa2",
+   "support-infrastructure-maintainer": "51d69a8907d9",
+   "support-legal-compliance-checker": "3337392bca5a",
+   "support-support-responder": "158bc661c780",
+   "technical-artist": "320178f5a991",
+   "terminal-integration-specialist": "be8d1966462f",
+   "testing-accessibility-auditor": "b420fd490aca",
+   "testing-api-tester": "969d59e7d25f",
+   "testing-evidence-collector": "8b5feee46935",
+   "testing-performance-benchmarker": "c522996ae3ec",
+   "testing-reality-checker": "10c0c5718125",
+   "testing-test-automation-engineer": "c8d25698fe92",
+   "testing-test-results-analyzer": "437ae8de72c1",
+   "testing-tool-evaluator": "3db34f6c8f31",
+   "testing-workflow-optimizer": "2504d809a6f8",
    "typescript-pro": "90243ae1212c",
    "ui-designer": "60bd0444f9cd",
    "ux-researcher": "10b76014a44b",
+   "video-afiliado": "6a36b2c5bb2f",
+   "visionos-spatial-engineer": "5745303e08c9",
    "webhook-engineer": "2bc6a54fe6d3",
-   "workflow-orchestrator": "8cb0285a66bc"
+   "workflow-orchestrator": "8cb0285a66bc",
+   "xr-cockpit-interaction-specialist": "9f5def5e0d36",
+   "xr-immersive-developer": "a2c611a10d0a",
+   "xr-interface-architect": "7866c9a2642f",
+   "zk-steward": "dd4ab46aeccc"
   },
   "comandos": {},
   "plugins": {
@@ -2197,9 +5906,10 @@
    "agent-skills@addy-agent-skills": "ligado",
    "andrej-karpathy-skills@karpathy-skills": "ligado",
    "mattpocock-skills@claude-plugins-official": "ligado",
-   "context-mode@context-mode": "ligado",
+   "context-mode@context-mode": "desligado",
    "taste-skill@taste-skill": "ligado",
-   "ui-craft@ui-craft": "ligado"
+   "ui-craft@ui-craft": "ligado",
+   "ecc@ecc": "ligado"
   },
   "mcp": {
    "playwright": "{\"args\": [\".claude/bin/playwright-mcp.sh\"], \"command\": \"sh\"}",

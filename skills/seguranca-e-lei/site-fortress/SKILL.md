@@ -60,7 +60,7 @@ Plugin `security-guidance` is always on: it warns while code is being written.
 - Validate every input on the server with a schema (zod/valibot). Reject unknown fields.
 - SQL only through parameterized queries / ORM; never string-concatenate.
 - No `dangerouslySetInnerHTML`/`innerHTML`/`eval` with user data; sanitize rich text (DOMPurify).
-- File uploads: check type by content, size limit, random names, store outside the app, never execute.
+- File uploads: check type by content (magic bytes, not the extension: an .exe renamed .jpg or an .svg with script must be refused), size limit, random names, store outside the app, never execute. Re-encode images server-side (caps the pixel count against 20 000 px "pixel bombs" and strips EXIF/GPS from user photos). Reject or size-check archives before unzipping (zip bombs). Serve user PDFs/SVGs as downloads with `Content-Disposition: attachment` and a strict CSP, never inline on the app domain.
 - SSRF: server never fetches arbitrary user-given URLs without an allow-list.
 - Skills `semgrep` (run `semgrep --config auto`) and `sharp-edges` for dangerous APIs.
 

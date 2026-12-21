@@ -11,8 +11,12 @@ description: Watches a video from a link or file — Instagram Reels/posts, TikT
 python3 <this-skill-dir>/scripts/watch.py "<url-or-file>" <out_dir>
 ```
 
-Output in `<out_dir>`: `transcript.txt` (timestamped speech), `frames/` (one frame every
-2 s, max 30), `summary.json` (title, author, caption, duration, views, likes, language).
+Output in `<out_dir>`: `transcript.txt` (timestamped speech), `frames/` (~40 frames spread
+over the video, up to 2 per second), `cuts/` (one frame per scene change, named by its second),
+`audio.txt` (volume every 0.5 s, silences, beat/BPM, sudden volume jumps), `summary.json`
+(metadata, duration, cut times, audio summary). Optional `--gemini` (needs `GEMINI_API_KEY`;
+sends the video to Google) writes `gemini.txt`: Gemini watches the real video with sound and
+describes visuals, tone of voice, music and effects. Only use it when the user agreed.
 
 ## Steps
 
@@ -21,8 +25,9 @@ Output in `<out_dir>`: `transcript.txt` (timestamped speech), `frames/` (one fra
    (Windows: `winget install ffmpeg`; macOS: `brew install ffmpeg`).
 2. Run the script. Use a new folder per video in the scratchpad (or `videos/<name>` if the
    user wants to keep it).
-3. Read `summary.json` and `transcript.txt`. Look at a handful of frames (start, middle, end,
-   plus any moment the transcript points to) — don't open all 30 unless needed.
+3. Read `summary.json`, `transcript.txt` and `audio.txt`. Look at the `cuts/` frames (they show
+   every scene change) plus a few `frames/` (start, middle, end, moments the transcript points
+   to). Say honestly what you could not perceive (tone of voice, exact music).
 4. Answer what the user asked: summary, step-by-step, quotes with timestamps, ideas to copy.
    If they use Obsidian, offer to save the notes there (skill `obsidian-markdown`).
 

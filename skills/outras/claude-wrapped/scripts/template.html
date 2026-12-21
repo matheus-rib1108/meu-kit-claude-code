@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Wrapped</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#141210; --ink-2:#1e1b18; --paper:#efe6d6; --paper-2:#e4d8c3;
+  --clay:#d97757; --clay-deep:#b4532f; --sage:#9db8a8; --muted:#8a8073;
+  --serif:"Fraunces",Georgia,serif; --mono:"IBM Plex Mono",ui-monospace,monospace; --sans:"Inter Tight",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:#0b0a09;color:var(--paper);font-family:var(--sans);display:grid;place-items:center;overflow:hidden;-webkit-font-smoothing:antialiased}
+.stage{position:relative;width:min(100vw,calc(100vh*9/16));height:min(100vh,calc(100vw*16/9));max-height:100vh;border-radius:clamp(0px,2vw,22px);overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+@media (max-width:600px){.stage{border-radius:0;width:100vw;height:100vh}}
+.bars{position:absolute;top:14px;left:14px;right:14px;display:flex;gap:4px;z-index:20}
+.bars i{flex:1;height:3px;border-radius:3px;background:rgba(127,117,104,.35);overflow:hidden}
+.bars i b{display:block;height:100%;width:0;background:currentColor}
+.brand{position:absolute;top:28px;left:16px;z-index:20;font:500 10px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;display:flex;align-items:center;gap:7px;opacity:.75}
+.brand svg{width:12px;height:12px}
+.nav{position:absolute;inset:0;display:flex;z-index:10}
+.nav button{flex:1;background:none;border:0;cursor:pointer}
+.nav button:first-child{flex:.45}
+.nav button:focus-visible{outline:2px solid var(--clay);outline-offset:-6px}
+.slide{position:absolute;inset:0;padding:78px 26px 34px;display:flex;flex-direction:column;opacity:0;visibility:hidden;transition:opacity .45s ease}
+.slide.on{opacity:1;visibility:visible}
+.slide.paper{background:var(--paper);color:var(--ink)}
+.slide.ink{background:var(--ink);color:var(--paper)}
+.slide.clay{background:var(--clay);color:var(--ink)}
+.slide.sage{background:var(--sage);color:var(--ink)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.025;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.ink .grain{mix-blend-mode:screen;opacity:.025}
+.kicker{font:500 11px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;opacity:.7}
+.big{font-family:var(--serif);font-weight:300;font-size:clamp(64px,22vw,128px);line-height:.88;letter-spacing:-.04em;font-variation-settings:"opsz" 144}
+.big em{font-style:italic;font-weight:400}
+.h{font-family:var(--serif);font-weight:400;font-size:clamp(28px,8.4vw,44px);line-height:1.02;letter-spacing:-.02em;font-variation-settings:"opsz" 96}
+.h em{font-style:italic;color:var(--clay)}
+.clay .h em,.sage .h em{color:var(--paper)}
+.p{font-size:15px;line-height:1.45;max-width:30ch;opacity:.82}
+.unit{font:500 13px/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;margin-top:10px}
+.spacer{flex:1}
+.rule{height:1px;background:currentColor;opacity:.2;margin:18px 0}
+.list{list-style:none;display:flex;flex-direction:column;gap:2px}
+.list li{display:grid;grid-template-columns:28px 1fr auto;align-items:baseline;gap:8px;padding:11px 0;border-bottom:1px solid rgba(127,117,104,.28)}
+.list .n{font:500 12px var(--mono);opacity:.55}
+.list .t{font-family:var(--serif);font-size:20px;letter-spacing:-.01em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.list .v{font:500 13px var(--mono);opacity:.7}
+.list li:first-child .t{font-style:italic;font-size:26px}
+.chart{display:flex;align-items:flex-end;gap:3px;height:clamp(150px,34vh,300px)}
+.chart span{flex:1;background:currentColor;opacity:.28;border-radius:2px 2px 0 0;min-height:2px;transform-origin:bottom;transform:scaleY(0);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.chart span.hi{opacity:1;background:var(--clay)}
+.clay .chart span.hi{background:var(--ink)}
+.on .chart span{transform:scaleY(1)}
+.axis{display:flex;justify-content:space-between;font:500 10px var(--mono);opacity:.55;margin-top:6px}
+.opts{display:flex;flex-direction:column;gap:10px;position:relative;z-index:15}
+.opt{font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:999px;padding:16px 20px;display:flex;align-items:baseline;justify-content:center;gap:8px;cursor:pointer;transition:background .25s,color .25s,opacity .25s}
+.opt b{font-family:var(--serif);font-weight:500;font-size:30px;letter-spacing:-.02em}
+.opt small{font:500 12px var(--mono);opacity:.7}
+.opt:hover{background:rgba(217,119,87,.15)}
+.opt.right{background:var(--clay);border-color:var(--clay);color:var(--ink)}
+.opt.wrong{opacity:.35}
+.opt:focus-visible{outline:2px solid var(--clay);outline-offset:3px}
+.verdict{min-height:22px;margin-top:14px;font:500 13px var(--mono);text-align:center;opacity:0;transition:opacity .3s}
+.verdict.show{opacity:.9}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(20,18,16,.18);border:1px solid rgba(20,18,16,.18)}
+.grid div{background:var(--paper);padding:14px 12px}
+.grid b{display:block;font-family:var(--serif);font-weight:400;font-size:26px;letter-spacing:-.02em;line-height:1}
+.grid small{font:500 10px var(--mono);letter-spacing:.08em;text-transform:uppercase;opacity:.6}
+.persona{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(44px,13vw,72px);line-height:.92;letter-spacing:-.03em}
+.seal{width:92px;height:92px;margin-bottom:18px;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.rise>*{transform:translateY(14px)}
+.on.rise>*{animation:rise .7s cubic-bezier(.2,.8,.2,1) forwards}
+.on.rise>*:nth-child(2){animation-delay:.08s}.on.rise>*:nth-child(3){animation-delay:.16s}.on.rise>*:nth-child(4){animation-delay:.24s}.on.rise>*:nth-child(5){animation-delay:.32s}.on.rise>*:nth-child(6){animation-delay:.4s}.on.rise>*:nth-child(7){animation-delay:.48s}
+@keyframes rise{from{opacity:.15}to{opacity:1;transform:none}}
+.hint{position:absolute;bottom:14px;left:0;right:0;text-align:center;font:500 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;opacity:.45;z-index:5}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rise>*{opacity:1;transform:none}.chart span{transform:none}}
+</style>
+</head>
+<body>
+<main class="stage" id="stage" aria-live="polite">
+  <div class="bars" id="bars"></div>
+  <div class="brand"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.2 7.1L21 5.6l-4.5 5.6L23 12l-6.5.8L21 18.4l-6.8-2.5L12 23l-2.2-7.1L3 18.4l4.5-5.6L1 12l6.5-.8L3 5.6l6.8 2.5z"/></svg><span id="brandTxt">Claude Wrapped</span></div>
+  <div id="slides"></div>
+  <div class="nav"><button aria-label="Voltar" id="prev"></button><button aria-label="Avançar" id="next"></button></div>
+</main>
+<script>
+const D = __DATA__;
+const $ = (h) => { const t = document.createElement('template'); t.innerHTML = h.trim(); return t.content.firstChild; };
+const fmt = (n, d = 0) => Number(n).toLocaleString('pt-BR', { maximumFractionDigits: d, minimumFractionDigits: d });
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const MES = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const MESL = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const DIA = ['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+function tokScale(n){ if(n>=1e9) return [n/1e9,'bilhões',1]; if(n>=1e6) return [n/1e6,'milhões',1]; return [n/1e3,'mil',0]; }
+const [tv, tu, td] = tokScale(D.totalTokens);
+const nice = (v) => { const p = Math.pow(10, Math.floor(Math.log10(v)) - 1); return Math.max(1, Math.round(v / p) * p); };
+const dt = new Date(D.busiestDay[0] + 'T12:00:00');
+const peakHour = D.hours.indexOf(Math.max(...D.hours));
+const peakMonth = D.months.indexOf(Math.max(...D.months));
+const peakWd = D.weekday.indexOf(Math.max(...D.weekday));
+document.getElementById('brandTxt').textContent = 'Claude Wrapped ' + D.year;
+const seal = `<svg class="seal" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="c" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><text font-family="IBM Plex Mono" font-size="8.6" letter-spacing="3.2" fill="currentColor"><textPath href="#c">CLAUDE WRAPPED · ${D.year} · PERSONALIDADE · </textPath></text><path transform="translate(38 38)" fill="#d97757" d="M12 1l2.2 7.1L21 5.6l-4.5 5.6L23 12l-6.5.8L21 18.4l-6.8-2.5L12 23l-2.2-7.1L3 18.4l4.5-5.6L1 12l6.5-.8L3 5.6l6.8 2.5z"/></svg>`;
+const list = (rows, unit = '') => `<ol class="list">${rows.map(([k, v], i) => `<li><span class="n">${String(i + 1).padStart(2, '0')}</span><span class="t">${esc(k)}</span><span class="v">${fmt(v)}${unit}</span></li>`).join('')}</ol>`;
+const bars = (arr, hi) => `<div class="chart">${arr.map((v, i) => `<span class="${i === hi ? 'hi' : ''}" style="height:${Math.max(2, v / Math.max(...arr) * 100)}%;transition-delay:${i * 25}ms"></span>`).join('')}</div>`;
+
+const quizOpts = [D.totalTokens, nice(D.totalTokens * 0.32), nice(D.totalTokens * 2.7)].sort(() => Math.random() - .5);
+const S = [];
+S.push({ cls: 'ink', hold: 6, html: `
+  <div class="spacer"></div>
+  <p class="kicker">Retrospectiva ${D.year}</p>
+  <h1 class="big" style="margin-top:14px">Seu ano<br><em>com o Claude.</em></h1>
+  <p class="p" style="margin-top:22px">Tudo lido direto do seu computador. Nada saiu daqui.</p>
+  <div class="spacer"></div>
+  <p class="kicker">Toque para começar →</p>` });
+S.push({ cls: 'paper', hold: 0, quiz: true, html: `
+  <p class="kicker">Jogo rápido</p>
+  <h2 class="h" style="margin-top:12px">Quantos tokens você acha que gastou <em>este ano?</em></h2>
+  <div class="spacer"></div>
+  <div class="opts">${quizOpts.map(v => { const [a, u, d] = tokScale(v); return `<button class="opt" data-v="${v}"><b>${fmt(a, a < 10 ? d : 0)}</b><small>${u}</small></button>`; }).join('')}</div>
+  <p class="verdict" id="verdict"></p>
+  <div class="spacer"></div>` });
+S.push({ cls: 'clay', hold: 7, html: `
+  <p class="kicker">Tokens no ano</p>
+  <div class="spacer"></div>
+  <div class="big" data-count="${tv}" data-dec="${td}">${fmt(tv, td)}</div>
+  <p class="unit">${tu} de tokens</p>
+  <div class="rule"></div>
+  <p class="p">Dá uns <b>${fmt(D.totalTokens / 120000)}</b> livros inteiros lidos e escritos. ${fmt(D.tok.output / 1e6, 1)} milhões foram respostas que o Claude escreveu pra você.</p>
+  <div class="spacer"></div>` });
+S.push({ cls: 'ink', hold: 7, html: `
+  <p class="kicker">Conversas</p>
+  <div class="spacer"></div>
+  <div class="big" data-count="${D.sessions}">${fmt(D.sessions)}</div>
+  <p class="unit">conversas abertas</p>
+  <div class="rule"></div>
+  <p class="p">Você mandou <b>${fmt(D.prompts)}</b> mensagens, em média ${fmt(D.avgPromptChars)} caracteres cada. E o Claude chamou subagentes <b>${fmt(D.subagentRuns)}</b> vezes para dividir o trabalho.</p>
+  <div class="spacer"></div>` });
+S.push({ cls: 'sage', hold: 7, html: `
+  <p class="kicker">Horas de IA trabalhando</p>
+  <div class="spacer"></div>
+  <div class="big" data-count="${D.activeHours}">${fmt(D.activeHours)}</div>
+  <p class="unit">horas</p>
+  <div class="rule"></div>
+  <p class="p">Isso é <b>${fmt(D.activeHours / 8)}</b> dias úteis de 8 horas. Uma conversa sozinha somou ${fmt(D.longestSession?.hours || 0, 1)} h de trabalho${D.longestSession?.title ? `: <i>${esc(D.longestSession.title)}</i>` : ''}.</p>
+  <div class="spacer"></div>` });
+S.push({ cls: 'paper', hold: 8, html: `
+  <p class="kicker">Ritmo do ano</p>
+  <h2 class="h" style="margin-top:12px">Seu mês mais intenso foi <em>${MESL[peakMonth]}.</em></h2>
+  <div class="spacer"></div>
+  ${bars(D.months, peakMonth)}
+  <div class="axis">${MES.map(m => `<span>${m[0]}</span>`).join('')}</div>
+  <div class="rule"></div>
+  <p class="p">${D.activeDays} dias com o Claude. O recorde: <b>${dt.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long' })}</b>, com ${fmt(D.busiestDay[1])} mensagens.</p>` });
+S.push({ cls: 'ink', hold: 8, html: `
+  <p class="kicker">Relógio</p>
+  <h2 class="h" style="margin-top:12px">Você rende mais às <em>${peakHour}h</em>, e ${DIA[peakWd]} é o seu dia.</h2>
+  <div class="spacer"></div>
+  ${bars(D.hours, peakHour)}
+  <div class="axis"><span>0h</span><span>6h</span><span>12h</span><span>18h</span><span>23h</span></div>
+  <div class="rule"></div>
+  <p class="p">Maior sequência: <b>${D.streak.best} dias seguidos</b> sem largar o Claude.</p>` });
+S.push({ cls: 'paper', hold: 8, html: `
+  <p class="kicker">Skills mais usadas</p>
+  <h2 class="h" style="margin-top:12px;margin-bottom:14px">${D.distinctSkills} skills diferentes. <em>Estas foram as favoritas.</em></h2>
+  ${list(D.topSkills.slice(0, 6), '×')}` });
+S.push({ cls: 'ink', hold: 8, html: `
+  <p class="kicker">A equipe</p>
+  <h2 class="h" style="margin-top:12px;margin-bottom:14px">Ferramentas que <em>mais trabalharam.</em></h2>
+  ${list(D.topTools.slice(0, 4), '×')}
+  ${D.topAgents.length ? `<p class="kicker" style="margin-top:22px">Agente favorito: ${esc(D.topAgents[0][0])} · ${fmt(D.topAgents[0][1])}×</p>` : ''}` });
+S.push({ cls: 'paper', hold: 8, html: `
+  <p class="kicker">Onde você construiu</p>
+  <h2 class="h" style="margin-top:12px;margin-bottom:14px">Projetos que <em>mais ocuparam</em> o ano.</h2>
+  ${list(D.topProjects.slice(0, 4), '')}
+  <div class="spacer"></div>
+  <p class="kicker">Modelo principal: ${esc((D.models[0] || ['—'])[0])}</p>` });
+S.push({ cls: 'ink', hold: 6, html: `
+  <div class="spacer"></div>
+  <p class="kicker">Agora o melhor</p>
+  <h2 class="big" style="margin-top:14px;font-size:clamp(52px,16vw,92px)">Qual das <em>12</em> personalidades é você?</h2>
+  <div class="spacer"></div>` });
+S.push({ cls: 'clay', hold: 10, html: `
+  <div class="spacer"></div>
+  ${seal}
+  <p class="kicker">Você é</p>
+  <h2 class="persona" style="margin-top:10px">${esc(D.personality.winner.name)}</h2>
+  <div class="rule"></div>
+  <p class="p" style="font-size:17px">${esc(D.personality.winner.line)}</p>
+  <p class="kicker" style="margin-top:22px">Com um pé em: ${esc(D.personality.runnerUp.name)}</p>
+  <div class="spacer"></div>` });
+S.push({ cls: 'paper', hold: 0, html: `
+  <p class="kicker">Claude Wrapped ${D.year}</p>
+  <h2 class="persona" style="margin:12px 0 18px;font-size:clamp(34px,10vw,52px)">${esc(D.personality.winner.name)}</h2>
+  <div class="grid">
+    <div><b>${fmt(tv, td)}</b><small>${tu} de tokens</small></div>
+    <div><b>${fmt(D.activeHours)}</b><small>horas de IA</small></div>
+    <div><b>${fmt(D.sessions)}</b><small>conversas</small></div>
+    <div><b>${fmt(D.prompts)}</b><small>mensagens</small></div>
+    <div><b>${D.streak.best}</b><small>dias seguidos</small></div>
+    <div><b>${D.distinctSkills}</b><small>skills usadas</small></div>
+  </div>
+  <div class="spacer"></div>
+  <p class="kicker">Skill nº 1: ${esc((D.topSkills[0] || ['—'])[0])}</p>
+  <p class="kicker" style="margin-top:6px">Pico: ${peakHour}h · ${MESL[peakMonth]}</p>
+  <div class="spacer"></div>
+  <p class="kicker" style="opacity:.5">Tire um print e compartilhe</p>` });
+
+const root = document.getElementById('slides'), barsEl = document.getElementById('bars');
+S.forEach((s, i) => {
+  const el = $(`<section class="slide ${s.cls} ${s.quiz ? '' : 'rise'}" aria-label="Tela ${i + 1} de ${S.length}">${s.html}</section>`);
+  el.prepend($('<div class="grain"></div>'));
+  root.append(el); s.el = el;
+  barsEl.append($('<i><b></b></i>'));
+});
+let cur = -1, timer = null, start = 0, raf = null;
+const tint = () => { const c = S[cur].cls; barsEl.style.color = c === 'ink' ? 'var(--paper)' : 'var(--ink)'; document.querySelector('.brand').style.color = barsEl.style.color; };
+function countUp(el) {
+  const target = +el.dataset.count, dec = +(el.dataset.dec || 0), t0 = performance.now();
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const step = (t) => { const k = Math.min(1, (t - t0) / 1400), e = 1 - Math.pow(1 - k, 4); el.textContent = fmt(target * e, dec); if (k < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+  setTimeout(() => { el.textContent = fmt(target, dec); }, 1500); // garante o número final mesmo se a aba congelar
+}
+function go(i) {
+  if (i < 0 || i >= S.length) return;
+  if (cur >= 0) S[cur].el.classList.remove('on');
+  cur = i; const s = S[cur]; s.el.classList.add('on'); tint();
+  [...barsEl.children].forEach((b, k) => b.firstChild.style.width = k < cur ? '100%' : '0');
+  s.el.querySelectorAll('[data-count]').forEach(countUp);
+  clearTimeout(timer); cancelAnimationFrame(raf);
+  if (s.hold) {
+    start = performance.now();
+    const fill = () => { const k = Math.min(1, (performance.now() - start) / (s.hold * 1000)); barsEl.children[cur].firstChild.style.width = k * 100 + '%'; if (k < 1) raf = requestAnimationFrame(fill); };
+    fill(); timer = setTimeout(() => go(cur + 1), s.hold * 1000);
+  } else barsEl.children[cur].firstChild.style.width = '100%';
+}
+document.getElementById('next').onclick = () => go(cur + 1);
+document.getElementById('prev').onclick = () => go(cur - 1);
+addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); go(cur + 1); } if (e.key === 'ArrowLeft') go(cur - 1); });
+document.querySelectorAll('.opt').forEach(b => b.addEventListener('click', e => {
+  e.stopPropagation();
+  const pick = +b.dataset.v, real = D.totalTokens;
+  document.querySelectorAll('.opt').forEach(o => o.classList.add(+o.dataset.v === real ? 'right' : 'wrong'));
+  const v = document.getElementById('verdict');
+  v.textContent = pick === real ? 'Na mosca. Você se conhece.' : pick < real ? 'Foi bem mais.' : 'Foi bem menos. Ufa.';
+  v.classList.add('show');
+  setTimeout(() => go(cur + 1), 1800);
+}));
+go(0);
+</script>
+</body>
+</html>

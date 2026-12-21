@@ -31,6 +31,7 @@ Base: `references/psicologia-e-paletas.md`, com 19 estudos citados, o capítulo 
 
 - **1 cor de destaque + neutros tingidos** (bege quente ou cinza azulado), nunca #000 e #FFF puros em tudo.
 - **O CTA tem a cor mais forte da página e só ele usa essa cor.** Se tudo é vermelho, nada é botão.
+- **Proporção 60/30/10:** 60% base (fundo), 30% suporte (títulos, preços, textos), 10% decisão (só onde se quer a ação). Em tabela de planos/pacotes, só o plano que se quer vender ganha a cor de decisão (borda, selo "mais escolhido", botão preenchido); os outros ficam com botão vazado.
 - **A foto do produto é a maior fonte de cor.** Pizza, açaí e flores já são coloridos, então o fundo deve ser calmo.
 - **Teste em tons de cinza** (filtro do DevTools). Se a hierarquia some, ela dependia só da cor.
 - **Daltonismo:** nunca use só cor para dizer certo ou errado (WCAG 1.4.1). Junte ícone ou texto.

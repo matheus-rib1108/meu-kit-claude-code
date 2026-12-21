@@ -36,6 +36,22 @@ Tire print e compare **lado a lado** com 2 referências do mesmo ramo (`referenc
 | Foto de banco de imagem genérica | Fotos do próprio negócio (`photo-editor` para tratar). Na falta, ilustração ou tipografia, nunca stock genérico | Locomotive (cultura real), Nothing (produto) |
 | Falta favicon, 404, meta description, política de privacidade | Básico de acabamento: favicon, `<title>` e descrição por página, 404 própria, termos e privacidade (`legal-compliance`), logo clicável, sem rolagem horizontal no celular | Lista de 12 itens de @tommello.edit (Instagram) |
 
+### Sinais de "vibe code" que o cliente nota (dos salvos do Instagram, out–dez/2026)
+
+Confira um por um antes de entregar:
+
+- Endereço `.vercel.app`, `.lovable.app`, `base44.app` ou rodapé "Made with Lovable/Bolt" num site que se diz profissional (use domínio próprio ou subpasta neutra).
+- Nomes de mentira: "Cliente 01, 02", "João Silva", "Empresa X", logos de parceiros inventados.
+- Contador falso ("+1.000 clientes", "98% satisfeitos") sem fonte.
+- Frase "não é X, é Y" e trios de adjetivos ("rápido, simples e seguro").
+- Botão que não faz nada, link `#`, formulário que não envia, menu que não abre no celular.
+- Sem favicon (ícone padrão do Vercel/Vite na aba), `<title>` genérico ("Vite + React", "Create Next App").
+- Bento grid + 3 cards + 3 planos na mesma página.
+- Ícone de faísca ✨ / "Powered by AI" num negócio que não vende IA.
+- Mesma fonte, mesmo raio e mesma sombra em tudo; todo bloco entra com fade-up.
+- Imagens com texto deformado ou mãos estranhas (geradas e não revisadas).
+- Botão em pílula com ícone torto: em `border-radius: 999px` o padding lateral precisa ser ≈ metade da altura, senão o ícone e o texto parecem fora do centro. Use uma escala de espaçamento só (4/8/12/16/24/32) e confira no zoom.
+
 ## 3. Regra de ouro
 
 **Referência antes de código.** IA sem referência devolve "a média da internet". Antes de construir, escolha 3 a 5 referências reais (`referencias-design`), extraia os tokens (`skillui --url`) e decida **uma** direção. A anti-cara-de-ia é a revisão final, não o ponto de partida.

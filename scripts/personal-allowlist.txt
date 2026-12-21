@@ -10,3 +10,22 @@ jane@co.com
 john@co.com
 john@example.com
 alchaincyf3@gmail.com
+
+# 21/12: endereços inventados de exemplo em skills/agentes de terceiros (ok do Matheus)
+alice.chen@stanford.edu
+alice@stanford.edu
+architecture@studio.com
+concierge@velvet-maison.com
+corey@x.com
+Corey@x.com
+dev@corp.com
+editorial@story.com
+kyoto@velvet-maison.jp
+mara@calder.studio
+paris@velvet-maison.fr
+partner@auracoffee.com
+press@yourcompany.com
+research@usercompany.com
+sup3rs3cret@db.internal
+team.alpha@acmecorp.com
+test@x.com

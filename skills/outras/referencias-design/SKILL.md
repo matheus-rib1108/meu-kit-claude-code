@@ -12,6 +12,7 @@ IA sem referência entrega a média da internet. Esta skill obriga a começar po
 1. **Escolha 3 a 5 referências** do mesmo tipo de negócio ou do estilo que o cliente quer:
    - `references/biblioteca.md`: cerca de 50 sites com análise completa e tokens.
    - `references/lista-ampla.md`: mais de 500 sites, uma linha cada.
+   - Para **movimento/animação** (reel 21/12): 60fps.design (animações de apps reais), Design Spells (detalhes de interação), Prompt Motion (vídeos de produto com o prompt) e MotionSites (skill `motionsites-web-builder`).
 
    Misture pelo menos 1 do ramo do cliente com 1 de fora do ramo (é daí que vem a ideia que ninguém do ramo usou). Mostre as escolhidas ao usuário com 1 frase do porquê de cada uma.
 2. **Extraia os tokens** das que estão no ar:

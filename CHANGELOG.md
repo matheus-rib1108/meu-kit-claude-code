@@ -2,6 +2,13 @@
 
 Tudo o que entrou (**+**), mudou (**~**) ou saiu (**−**) do kit, em cada atualização. Gerado sozinho pelo `sync-kit.ps1`.
 
+## 2026-12-22 20:27
+
+- ~ skill `hyperframes`
+- ~ skill `hyperframes-cli`
+- ~ skill `hyperframes-registry`
+- ~ skill `media-use`
+
 ## 2026-12-21 15:10
 
 - ~ skill `referencias-design`

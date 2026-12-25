@@ -52,6 +52,19 @@ Confira um por um antes de entregar:
 - Imagens com texto deformado ou mãos estranhas (geradas e não revisadas).
 - Botão em pílula com ícone torto: em `border-radius: 999px` o padding lateral precisa ser ≈ metade da altura, senão o ícone e o texto parecem fora do centro. Use uma escala de espaçamento só (4/8/12/16/24/32) e confira no zoom.
 
+### App: barra de abas padrão (salvo de 23/12)
+
+A barra fixa de 5 ícones embaixo é o sinal mais comum de app "vibe coded". Troque por uma destas, conforme o app:
+- encolhe ao rolar para baixo e volta ao subir;
+- pílula flutuante, afastada da borda;
+- barra que cresce e vira menu ao tocar;
+- deslizar entre as abas com o dedo;
+- só a aba ativa mostra o nome, e o ícone dela se anima.
+
+### Site: o que passar ao Claude antes de construir (salvo de dez/2026)
+
+Links que valem como referência de movimento e componentes: GSAP, Lenis, React Bits, 21st.dev, Motion, Anime.js, Bklit UI e Kokonut UI. A regra que vem junto: **um** momento de destaque no topo e o resto calmo. Animação em tudo vira cara de IA.
+
 ## 3. Regra de ouro
 
 **Referência antes de código.** IA sem referência devolve "a média da internet". Antes de construir, escolha 3 a 5 referências reais (`referencias-design`), extraia os tokens (`skillui --url`) e decida **uma** direção. A anti-cara-de-ia é a revisão final, não o ponto de partida.

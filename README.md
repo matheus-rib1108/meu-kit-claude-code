@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Meu kit do Claude Code: 312 skills, 297 agentes, 33 plugins e 5 conectores MCP. Instale em 1 comando." width="100%">
 </picture>
 
-![última atualização](https://img.shields.io/badge/%C3%BAltima%20atualiza%C3%A7%C3%A3o-22%2F12%2F2026-2ea44f) ![skills](https://img.shields.io/badge/skills-312-blue) ![agentes](https://img.shields.io/badge/agentes-297-blue) ![plugins](https://img.shields.io/badge/plugins-33-blue) ![MCP](https://img.shields.io/badge/MCP-5-blue) ![claude.ai](https://img.shields.io/badge/claude.ai-12-orange)
+![última atualização](https://img.shields.io/badge/%C3%BAltima%20atualiza%C3%A7%C3%A3o-25%2F12%2F2026-2ea44f) ![skills](https://img.shields.io/badge/skills-312-blue) ![agentes](https://img.shields.io/badge/agentes-297-blue) ![plugins](https://img.shields.io/badge/plugins-33-blue) ![MCP](https://img.shields.io/badge/MCP-5-blue) ![claude.ai](https://img.shields.io/badge/claude.ai-12-orange)
 
 Tudo o que eu uso no [Claude Code](https://claude.com/claude-code), num lugar só: **312 skills**,
 **297 agentes**, **33 plugins**, **5 conectores MCP** (sem nenhuma chave), os hooks,
@@ -32,7 +32,7 @@ o que está ativado na [minha conta claude.ai](#minha-conta-claudeai) e o meu `C
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/painel-dark.svg">
-  <img src="assets/painel-light.svg" alt="Painel do kit: totais, skills por área e última atualização em 22/12/2026." width="100%">
+  <img src="assets/painel-light.svg" alt="Painel do kit: totais, skills por área e última atualização em 25/12/2026." width="100%">
 </picture>
 
 O repositório se atualiza sozinho. Quando eu adiciono, mudo ou removo uma skill, agente, plugin, conector, hook
@@ -47,7 +47,7 @@ flowchart LR
   D -- achou algo --> F["Não publica<br/>e me avisa no Windows"]
 ```
 
-O que mudou em cada atualização fica no [`CHANGELOG.md`](CHANGELOG.md). **Última mudança:** 22/12/2026
+O que mudou em cada atualização fica no [`CHANGELOG.md`](CHANGELOG.md). **Última mudança:** 25/12/2026
 
 > Skills de terceiros estão aqui com a licença original (arquivo `LICENSE` e `FONTE.md` em cada pasta).
 

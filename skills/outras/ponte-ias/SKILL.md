@@ -8,7 +8,7 @@ description: Pergunta a mesma coisa para várias IAs (Codex/ChatGPT, modelos gr�
 Instalados no PC (15/12/2026):
 - **Codex** (`codex exec`, conta ChatGPT do Matheus) — ver skill `pedir-ao-codex`.
 - **OpenCode** (`opencode run`, v1.19+) — modelos grátis sem chave: `opencode/deepseek-v4.1-flash-free`, `opencode/nemotron-3.5-super-vl-free`, `opencode/mimo-v2.6-flash-free`, `opencode/hy4-flash-free` (lista: `opencode models | Select-String free`). Testados 17/12 e respondendo: flint-v1.1-free, hy4-flash-free, iceman-free, mimo-v2.6-flash-free, muse-ember-1.1-free, nemotron-3.5-lightning-free, subq-savant-1.4-free (tidepool-alpha-free não respondeu).
-- **Gemini CLI** (`gemini`) — só funciona depois que o Matheus fizer login uma vez (`gemini` no terminal, entrar com o Google). Chamar com `gemini -p "..." --skip-trust`.
+- **Gemini e Antigravity**: usar pelos **apps instalados no PC**, que já estão logados (Matheus, 25/12): computer-use, request_access com "Gemini" ou "Antigravity" (tier full), escrever no app e ler a resposta. O Gemini CLI (`gemini`) **não funciona mais para conta pessoal**: o login foi feito em 25/12, mas a resposta é "This client is no longer supported for Gemini Code Assist for individuals… migrate to Antigravity". Não usar.
 - **Grok**: sem CLI; só pela API paga da xAI. Não usar até ele pedir.
 
 ## Como chamar (PowerShell, rodar fora da pasta do projeto)

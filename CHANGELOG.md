@@ -2,6 +2,10 @@
 
 Tudo o que entrou (**+**), mudou (**~**) ou saiu (**−**) do kit, em cada atualização. Gerado sozinho pelo `sync-kit.ps1`.
 
+## 2026-12-25 04:16
+
+- ~ skill `ponte-ias`
+
 ## 2026-12-22 20:27
 
 - ~ skill `hyperframes`

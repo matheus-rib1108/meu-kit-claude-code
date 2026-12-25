@@ -21,7 +21,8 @@ Confirme 3 coisas (pergunte só o que faltar):
 Gere **2 versões**: uma mais formal e outra mais descontraída. O usuário escolhe.
 
 ## Acompanhamento
-- Sem resposta em 2–3 dias: um único lembrete curto, com algo novo (exemplo pronto, print, ideia). Depois disso, parar.
+- Primeira mensagem: print da prévia antes do link, meia frase com o porquê ("fiz por conta, vi que vocês ainda não têm site") e terminar pedindo interesse, nunca dia e horário.
+- Sem resposta: no máximo 3 lembretes, nos dias 2 (dúvida/ajuste), 5 (exemplo parecido) e 10 (prazo verdadeiro + saída educada), cada um com algo novo. Depois disso, parar. Detalhes e fontes: ia/pesquisa-conversas-vendas.md.
 - Respondeu: mande o exemplo, depois o preço com o que está incluso, e só então peça uma decisão.
 
 ## Objeções (responda curto, sem brigar)

@@ -38,3 +38,9 @@ Gere **2 versões**: uma mais formal e outra mais descontraída. O usuário esco
 - Nada de "Olá, tudo bem? 😊🚀" genérico, nada de CAIXA ALTA, nada de áudio longo.
 - Nunca prometer número de vendas. Prometa o que entrega (site no ar em X dias, Y posts por mês).
 - O usuário confirma o texto e o destinatário antes de qualquer envio.
+
+## Lições do treino com a X-Apps (25/12/2026)
+- Funcionou: ser sincero sobre o que o produto ainda não tem, fazer a conta do valor com o cliente (ex.: 2 cortes de R$ 45 pagam o mês), oferecer prévia sem compromisso, terminar sempre com um próximo passo concreto.
+- Falar em primeira pessoa ("eu te confirmo", "eu monto"). Nunca "o Matheus confirma".
+- Responder preço, limite e prazo na hora quando a regra existe. Se não existe, dizer "te confirmo até amanhã" (uma vez só) e cobrar a regra do Matheus.
+- Pedir no máximo 2 ou 3 dados por mensagem; o resto depois.

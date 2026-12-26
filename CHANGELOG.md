@@ -2,6 +2,10 @@
 
 Tudo o que entrou (**+**), mudou (**~**) ou saiu (**−**) do kit, em cada atualização. Gerado sozinho pelo `sync-kit.ps1`.
 
+## 2026-12-26 17:18
+
+- + skill `video-shotcraft`
+
 ## 2026-12-25 23:13
 
 - ~ skill `abordagem-whatsapp-vendas`

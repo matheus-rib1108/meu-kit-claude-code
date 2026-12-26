@@ -2399,6 +2399,13 @@
    "modo": "copia",
    "area": "outras",
    "descricao": "Ponte Claude → ChatGPT/Codex (conta Plus do Matheus)."
+  },
+  "video-shotcraft": {
+   "fonte": "terceiro (origem desconhecida)",
+   "licenca": "Apache-2.0",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Create cinematic product videos from frontend projects or webpages with Remotion, real page captures, shot cards, the Ink Press template, beat sync and sound de"
   }
  },
  "agentes": {
@@ -4897,7 +4904,8 @@
    "analisar-conversa-venda": "2026-12-15",
    "ponte-ias": "2026-12-15",
    "banca-de-codigo": "2026-12-16",
-   "pedir-ao-chatgpt": "2026-12-17"
+   "pedir-ao-chatgpt": "2026-12-17",
+   "video-shotcraft": "2026-12-26"
   },
   "agentes": {
    "accessibility-tester": "2026-10-15",
@@ -5566,6 +5574,7 @@
    "video-inpaint-remove": "e7cffc273bdb",
    "video-link": "361c928f9bc7",
    "video-maker": "05afa6351faa",
+   "video-shotcraft": "59b49a1bb2d8",
    "video-upscale": "03c69f5d32a9",
    "voiceover": "d55265217098",
    "vox-explainer": "644195edb72e",

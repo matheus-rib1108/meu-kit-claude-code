@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Meu kit do Claude Code: 312 skills, 297 agentes, 33 plugins e 5 conectores MCP. Instale em 1 comando." width="100%">
+  <img src="assets/banner-light.svg" alt="Meu kit do Claude Code: 313 skills, 297 agentes, 33 plugins e 5 conectores MCP. Instale em 1 comando." width="100%">
 </picture>
 
-![última atualização](https://img.shields.io/badge/%C3%BAltima%20atualiza%C3%A7%C3%A3o-25%2F12%2F2026-2ea44f) ![skills](https://img.shields.io/badge/skills-312-blue) ![agentes](https://img.shields.io/badge/agentes-297-blue) ![plugins](https://img.shields.io/badge/plugins-33-blue) ![MCP](https://img.shields.io/badge/MCP-5-blue) ![claude.ai](https://img.shields.io/badge/claude.ai-12-orange)
+![última atualização](https://img.shields.io/badge/%C3%BAltima%20atualiza%C3%A7%C3%A3o-26%2F12%2F2026-2ea44f) ![skills](https://img.shields.io/badge/skills-313-blue) ![agentes](https://img.shields.io/badge/agentes-297-blue) ![plugins](https://img.shields.io/badge/plugins-33-blue) ![MCP](https://img.shields.io/badge/MCP-5-blue) ![claude.ai](https://img.shields.io/badge/claude.ai-12-orange)
 
-Tudo o que eu uso no [Claude Code](https://claude.com/claude-code), num lugar só: **312 skills**,
+Tudo o que eu uso no [Claude Code](https://claude.com/claude-code), num lugar só: **313 skills**,
 **297 agentes**, **33 plugins**, **5 conectores MCP** (sem nenhuma chave), os hooks,
 o que está ativado na [minha conta claude.ai](#minha-conta-claudeai) e o meu `CLAUDE.md` com a tabela
 "pedido → quem faz", que diz ao Claude qual agente ou skill usar em cada pedido.
@@ -32,7 +32,7 @@ o que está ativado na [minha conta claude.ai](#minha-conta-claudeai) e o meu `C
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/painel-dark.svg">
-  <img src="assets/painel-light.svg" alt="Painel do kit: totais, skills por área e última atualização em 25/12/2026." width="100%">
+  <img src="assets/painel-light.svg" alt="Painel do kit: totais, skills por área e última atualização em 26/12/2026." width="100%">
 </picture>
 
 O repositório se atualiza sozinho. Quando eu adiciono, mudo ou removo uma skill, agente, plugin, conector, hook
@@ -47,7 +47,7 @@ flowchart LR
   D -- achou algo --> F["Não publica<br/>e me avisa no Windows"]
 ```
 
-O que mudou em cada atualização fica no [`CHANGELOG.md`](CHANGELOG.md). **Última mudança:** 25/12/2026
+O que mudou em cada atualização fica no [`CHANGELOG.md`](CHANGELOG.md). **Última mudança:** 26/12/2026
 
 > Skills de terceiros estão aqui com a licença original (arquivo `LICENSE` e `FONTE.md` em cada pasta).
 
@@ -155,7 +155,7 @@ Ferramentas que aparecem muito em vídeos mas pedem conta, chave ou assinatura, 
 
 <a id="todas-as-skills"></a>
 
-## Skills (312: 305 copiadas, o resto só com link)
+## Skills (313: 306 copiadas, o resto só com link)
 
 ### Sites e design (13)
 
@@ -383,7 +383,7 @@ Ferramentas que aparecem muito em vídeos mas pedem conta, chave ou assinatura, 
 |---|---|---|---|---|---|
 | [`minecraft-construcoes`](skills/jogos/minecraft-construcoes) | Ajuda com Minecraft Java modado: Litematica, schematics, conversão de Bedrock para Java, comandos seguros e conflitos entre mods. | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/minecraft-construcoes.zip) | própria | MIT | 15/10/2026 |
 
-### Outras (novas, ainda sem área) (136)
+### Outras (novas, ainda sem área) (137)
 
 | Skill | O que faz | Baixar | Fonte | Licença | Entrou |
 |---|---|---|---|---|---|
@@ -519,6 +519,7 @@ Ferramentas que aparecem muito em vídeos mas pedem conta, chave ou assinatura, 
 | [`video-afiliado`](skills/outras/video-afiliado) | Faz vídeos de produtos para afiliado da Shopee (Shopee Vídeo / Afiliados) e do TikTok Shop, dentro da lei brasileira (CDC, CONAR, Anvisa, Inmetro, Anatel, direi | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/video-afiliado.zip) | própria | MIT | 10/11/2026 |
 | [`video-director`](skills/outras/video-director) | Top-level orchestrator that turns a one-line video idea into a finished short (story short, product spot, music-video snippet) on ComfyUI (local, Google Colab o | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/video-director.zip) | própria | MIT | 04/12/2026 |
 | [`video-inpaint-remove`](skills/outras/video-inpaint-remove) | Remove or replace an object in a video using a mask, with open-weights Wan 2.1 VACE or LTX-2.3 in-painting in ComfyUI (tracked mask, feathering, original pixels | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/video-inpaint-remove.zip) | própria | MIT | 04/12/2026 |
+| [`video-shotcraft`](skills/outras/video-shotcraft) | Create cinematic product videos from frontend projects or webpages with Remotion, real page captures, shot cards, the Ink Press template, beat sync and sound de | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/video-shotcraft.zip) | terceiro (origem desconhecida) | Apache-2.0 | 26/12/2026 |
 | [`video-upscale`](skills/outras/video-upscale) | Upscale and restore generated video or stills with open-weights SeedVR2 in ComfyUI (one-step diffusion restoration). | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/video-upscale.zip) | própria | MIT | 04/12/2026 |
 | [`voiceover`](skills/outras/voiceover) | Narration and voice-over with open-weights Chatterbox Multilingual TTS (23 languages, optional voice reference) in ComfyUI, following one-voice narration rules. | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/voiceover.zip) | própria | MIT | 04/12/2026 |
 | [`vox-explainer`](skills/outras/vox-explainer) | Create a 60–90 second, collage-style HyperFrames explainer from a hiding-in-plain-sight topic or supplied documents and links. | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/vox-explainer.zip) | própria | MIT | 04/12/2026 |
@@ -982,7 +983,7 @@ Pode copiar o kit inteiro ou só uma skill, mudar do seu jeito e republicar. Só
 as minhas são MIT; as de terceiros seguem a licença original, que está junto. Para mandar para alguém:
 
 ```text
-Kit do Claude em português, grátis: 312 skills, 297 agentes e 33 plugins, com .zip pra instalar no claude.ai.
+Kit do Claude em português, grátis: 313 skills, 297 agentes e 33 plugins, com .zip pra instalar no claude.ai.
 https://github.com/matheus-rib1108/meu-kit-claude-code
 ```
 
@@ -1019,6 +1020,7 @@ Obrigado a quem escreveu e liberou essas skills e agentes:
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · MIT — ui-ux-pro-max
 - [obra/superpowers](https://github.com/obra/superpowers) · MIT — brainstorming, diagnosing-superpowers, dispatching-parallel-agents, executing-plans, finishing-a-development-branch, receiving-code-review, requesting-code-review, subagent-driven-development, systematic-debugging, test-driven-development, using-git-worktrees, using-superpowers, verification-before-completion, writing-plans, writing-skills
 - [shadcn-ui/ui](https://github.com/shadcn-ui/ui) · MIT — shadcn
+- [terceiro (origem desconhecida)](https://github.com/terceiro (origem desconhecida)) · Apache-2.0 — video-shotcraft
 - [trailofbits/skills](https://github.com/trailofbits/skills) · CC-BY-SA-4.0 — audit-context-building, differential-review, fp-check, semgrep, sharp-edges, supply-chain-risk-auditor, variant-analysis
 - [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) · MIT — deploy-to-vercel, vercel-cli-with-tokens, vercel-optimize, vercel-react-best-practices, web-design-guidelines
 - [vercel-labs/skills](https://github.com/vercel-labs/skills) · MIT — find-skills

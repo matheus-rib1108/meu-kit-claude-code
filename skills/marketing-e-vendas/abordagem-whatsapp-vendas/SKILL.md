@@ -44,3 +44,4 @@ Gere **2 versões**: uma mais formal e outra mais descontraída. O usuário esco
 - Falar em primeira pessoa ("eu te confirmo", "eu monto"). Nunca "o Matheus confirma".
 - Responder preço, limite e prazo na hora quando a regra existe. Se não existe, dizer "te confirmo até amanhã" (uma vez só) e cobrar a regra do Matheus.
 - Pedir no máximo 2 ou 3 dados por mensagem; o resto depois.
+- Demonstração do robô para cliente: sempre https://matheus-sites.vercel.app/robo/demo/ (pública). Nunca /robo/, que pede senha do painel.

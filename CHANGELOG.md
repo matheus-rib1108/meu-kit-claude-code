@@ -2,6 +2,16 @@
 
 Tudo o que entrou (**+**), mudou (**~**) ou saiu (**−**) do kit, em cada atualização. Gerado sozinho pelo `sync-kit.ps1`.
 
+## 2026-12-27 17:00
+
+- + skill `astryx`
+- + skill `hairline-adopt`
+- + skill `hairline-create`
+- ~ skill `hallmark`
+- ~ skill `unslop`
+- + plugin `21st@21st`
+- ~ plugin `browser-use@claude-plugins-official` (ligado → desligado)
+
 ## 2026-12-27 16:07
 
 - + plugin `agent-sdk-dev@claude-plugins-official`

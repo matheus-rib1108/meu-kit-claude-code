@@ -2413,6 +2413,27 @@
    "modo": "copia",
    "area": "outras",
    "descricao": ">-"
+  },
+  "astryx": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Astryx, a design system and UI library, is available on this computer through the astryx command; use it when building or changing UI, choosing components, layo"
+  },
+  "hairline-adopt": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Use when someone has an SVG (an icon, a logo, an illustration) and wants it as a Hairline figure, or runs /hairline-adopt with a file."
+  },
+  "hairline-create": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": "Use when someone asks for a new Hairline figure, or runs /hairline-create with an idea."
   }
  },
  "agentes": {
@@ -4913,7 +4934,10 @@
    "banca-de-codigo": "2026-12-16",
    "pedir-ao-chatgpt": "2026-12-17",
    "video-shotcraft": "2026-12-26",
-   "explainer-video": "2026-12-27"
+   "explainer-video": "2026-12-27",
+   "astryx": "2026-12-27",
+   "hairline-adopt": "2026-12-27",
+   "hairline-create": "2026-12-27"
   },
   "agentes": {
    "accessibility-tester": "2026-10-15",
@@ -5262,7 +5286,8 @@
    "plugin-dev@claude-plugins-official": "2026-12-27",
    "skill-creator@claude-plugins-official": "2026-12-27",
    "agent-sdk-dev@claude-plugins-official": "2026-12-27",
-   "claude-mem@thedotmack": "2026-12-27"
+   "claude-mem@thedotmack": "2026-12-27",
+   "21st@21st": "2026-12-27"
   },
   "mcp": {
    "playwright": "2026-10-15",
@@ -5313,6 +5338,7 @@
    "article-writing": "734a04d4be62",
    "aso": "14561211730a",
    "assistente-voz-jarvis": "b00818d50b87",
+   "astryx": "72f18bce20ac",
    "attribution": "23b1ba04a8bc",
    "audio-driven-motion": "ffc653aaf575",
    "audit-context-building": "63b1c37cd3b7",
@@ -5413,7 +5439,9 @@
    "golive": "236545f74500",
    "google-colab-runner": "29aa0b0a9eb4",
    "graphify": "4f53f6bc676c",
-   "hallmark": "e7a8c289ed2b",
+   "hairline-adopt": "49ac33c2ccef",
+   "hairline-create": "c5ed2808e560",
+   "hallmark": "44792748bb3e",
    "html2pptx": "f539c58068ac",
    "huashu-design": "f9c2ee43e6f7",
    "hue": "dc21e9c8116a",
@@ -5581,7 +5609,7 @@
    "tutor-ingles": "9afe4b32b43b",
    "tutor-sql": "c2449dee89bf",
    "ui-ux-pro-max": "fbfb9de319cc",
-   "unslop": "738a09027701",
+   "unslop": "aff75b8abfc0",
    "using-git-worktrees": "05d0e3bad079",
    "using-superpowers": "e5f1f7e93f0e",
    "ux-researcher": "3e1cc4eefb94",
@@ -5914,7 +5942,7 @@
    "context7@claude-plugins-official": "ligado",
    "hyperframes@claude-plugins-official": "ligado",
    "chrome-devtools-mcp@claude-plugins-official": "ligado",
-   "browser-use@claude-plugins-official": "ligado",
+   "browser-use@claude-plugins-official": "desligado",
    "telegram@claude-plugins-official": "desligado",
    "remember@claude-plugins-official": "desligado",
    "session-report@claude-plugins-official": "ligado",
@@ -5955,7 +5983,8 @@
    "plugin-dev@claude-plugins-official": "ligado",
    "skill-creator@claude-plugins-official": "ligado",
    "agent-sdk-dev@claude-plugins-official": "ligado",
-   "claude-mem@thedotmack": "ligado"
+   "claude-mem@thedotmack": "ligado",
+   "21st@21st": "ligado"
   },
   "mcp": {
    "playwright": "{\"args\": [\".claude/bin/playwright-mcp.sh\"], \"command\": \"sh\"}",

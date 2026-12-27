@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Meu kit do Claude Code: 314 skills, 297 agentes, 47 plugins e 5 conectores MCP. Instale em 1 comando." width="100%">
+  <img src="assets/banner-light.svg" alt="Meu kit do Claude Code: 317 skills, 297 agentes, 48 plugins e 5 conectores MCP. Instale em 1 comando." width="100%">
 </picture>
 
-![última atualização](https://img.shields.io/badge/%C3%BAltima%20atualiza%C3%A7%C3%A3o-27%2F12%2F2026-2ea44f) ![skills](https://img.shields.io/badge/skills-314-blue) ![agentes](https://img.shields.io/badge/agentes-297-blue) ![plugins](https://img.shields.io/badge/plugins-47-blue) ![MCP](https://img.shields.io/badge/MCP-5-blue) ![claude.ai](https://img.shields.io/badge/claude.ai-12-orange)
+![última atualização](https://img.shields.io/badge/%C3%BAltima%20atualiza%C3%A7%C3%A3o-27%2F12%2F2026-2ea44f) ![skills](https://img.shields.io/badge/skills-317-blue) ![agentes](https://img.shields.io/badge/agentes-297-blue) ![plugins](https://img.shields.io/badge/plugins-48-blue) ![MCP](https://img.shields.io/badge/MCP-5-blue) ![claude.ai](https://img.shields.io/badge/claude.ai-12-orange)
 
-Tudo o que eu uso no [Claude Code](https://claude.com/claude-code), num lugar só: **314 skills**,
-**297 agentes**, **47 plugins**, **5 conectores MCP** (sem nenhuma chave), os hooks,
+Tudo o que eu uso no [Claude Code](https://claude.com/claude-code), num lugar só: **317 skills**,
+**297 agentes**, **48 plugins**, **5 conectores MCP** (sem nenhuma chave), os hooks,
 o que está ativado na [minha conta claude.ai](#minha-conta-claudeai) e o meu `CLAUDE.md` com a tabela
 "pedido → quem faz", que diz ao Claude qual agente ou skill usar em cada pedido.
 
@@ -155,7 +155,7 @@ Ferramentas que aparecem muito em vídeos mas pedem conta, chave ou assinatura, 
 
 <a id="todas-as-skills"></a>
 
-## Skills (314: 307 copiadas, o resto só com link)
+## Skills (317: 310 copiadas, o resto só com link)
 
 ### Sites e design (13)
 
@@ -383,7 +383,7 @@ Ferramentas que aparecem muito em vídeos mas pedem conta, chave ou assinatura, 
 |---|---|---|---|---|---|
 | [`minecraft-construcoes`](skills/jogos/minecraft-construcoes) | Ajuda com Minecraft Java modado: Litematica, schematics, conversão de Bedrock para Java, comandos seguros e conflitos entre mods. | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/minecraft-construcoes.zip) | própria | MIT | 15/10/2026 |
 
-### Outras (novas, ainda sem área) (138)
+### Outras (novas, ainda sem área) (141)
 
 | Skill | O que faz | Baixar | Fonte | Licença | Entrou |
 |---|---|---|---|---|---|
@@ -397,6 +397,7 @@ Ferramentas que aparecem muito em vídeos mas pedem conta, chave ou assinatura, 
 | [`anti-cara-de-ia`](skills/outras/anti-cara-de-ia) | Revisa e corrige sites e apps com "cara de feito por IA" (gradiente roxo, cards iguais em grade, hero centralizado genérico, emoji como ícone, fonte Inter em tu | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/anti-cara-de-ia.zip) | própria | MIT | 26/10/2026 |
 | [`apple-launch-film`](skills/outras/apple-launch-film) | Rebuild an Apple-style Mac launch film entirely in code with Claude Code. | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/apple-launch-film.zip) | própria | MIT | 04/12/2026 |
 | [`article-writing`](skills/outras/article-writing) | Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand gui | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/article-writing.zip) | própria | MIT | 19/11/2026 |
+| [`astryx`](skills/outras/astryx) | Astryx, a design system and UI library, is available on this computer through the astryx command; use it when building or changing UI, choosing components, layo | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/astryx.zip) | própria | MIT | 27/12/2026 |
 | [`audio-driven-motion`](skills/outras/audio-driven-motion) | Make video whose motion is driven by an audio track (a talking or singing avatar with body motion, or music-reactive motion) using open-weights LTX-2 audio-to-v | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/audio-driven-motion.zip) | própria | MIT | 04/12/2026 |
 | [`background-matte`](skills/outras/background-matte) | Remove or replace backgrounds and pull mattes with open-weights BiRefNet in ComfyUI (stills to transparent or solid colour, video background removal), plus Plat | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/background-matte.zip) | própria | MIT | 04/12/2026 |
 | [`banca-de-codigo`](skills/outras/banca-de-codigo) | Banca de 5 revisores em paralelo (segurança, código, UX, QA e acessibilidade) que avaliam um site ou app e dão um veredito único "pode publicar / corrigir antes | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/banca-de-codigo.zip) | própria | MIT | 16/12/2026 |
@@ -446,6 +447,8 @@ Ferramentas que aparecem muito em vídeos mas pedem conta, chave ou assinatura, 
 | [`frame-interpolation`](skills/outras/frame-interpolation) | Raise a clip's frame rate (e.g. | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/frame-interpolation.zip) | própria | MIT | 04/12/2026 |
 | [`frontend-slides`](skills/outras/frontend-slides) | Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/frontend-slides.zip) | própria | MIT | 19/11/2026 |
 | [`google-colab-runner`](skills/outras/google-colab-runner) | Run video-director productions on Google Colab. | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/google-colab-runner.zip) | própria | MIT | 04/12/2026 |
+| [`hairline-adopt`](skills/outras/hairline-adopt) | Use when someone has an SVG (an icon, a logo, an illustration) and wants it as a Hairline figure, or runs /hairline-adopt with a file. | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/hairline-adopt.zip) | própria | MIT | 27/12/2026 |
+| [`hairline-create`](skills/outras/hairline-create) | Use when someone asks for a new Hairline figure, or runs /hairline-create with an idea. | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/hairline-create.zip) | própria | MIT | 27/12/2026 |
 | [`html2pptx`](skills/outras/html2pptx) | Convert HTML slides into native PowerPoint elements. | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/html2pptx.zip) | própria | MIT | 19/11/2026 |
 | [`huashu-design`](skills/outras/huashu-design) | 花叔Design——用HTML做高保真原型、幻灯片、动画、可视化与专家评审。任何新设计100%先出三个方向初稿给用户选（指定风格/品牌也不豁免），选定后才执行。触发词：做原型、PPT、幻灯片、动画、设计风格、评审、做个HTML页面、UI mockup、导出MP4/GIF、做个好看的。生产级Web App/需后端的系统不 | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/huashu-design.zip) | própria | MIT | 27/10/2026 |
 | `hyperframes` (só link) | Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, |  | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | sem licença | 10/11/2026 |
@@ -840,14 +843,15 @@ Ficam em [`agents/`](agents) e vão para `~/.claude/agents`. Fonte: [VoltAgent/a
 | [`qa-expert`](agents/qa-expert.md) | Estratégia e plano de testes | qualidade-e-seguranca | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | MIT | 15/10/2026 |
 | [`security-auditor`](agents/security-auditor.md) | Auditoria de segurança | qualidade-e-seguranca | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | MIT | 15/10/2026 |
 
-## Plugins (47)
+## Plugins (48)
 
 | Plugin | O que faz | Área | Fonte | Licença | Entrou | Instalar |
 |---|---|---|---|---|---|---|
+| `21st` |  |  | [21st-dev/claude-code-plugin](https://github.com/21st-dev/claude-code-plugin) | ver fonte | 27/12/2026 | `/plugin install 21st@21st` |
 | `agent-sdk-dev` |  |  | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 27/12/2026 | `/plugin install agent-sdk-dev@claude-plugins-official` |
 | `agent-skills` |  |  | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | ver fonte | 26/10/2026 | `/plugin install agent-skills@addy-agent-skills` |
 | `andrej-karpathy-skills` |  |  | [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | ver fonte | 26/10/2026 | `/plugin install andrej-karpathy-skills@karpathy-skills` |
-| `browser-use` | Usa o seu Chrome logado para tarefas em sites | navegador | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install browser-use@claude-plugins-official` |
+| `browser-use` | Usa o seu Chrome logado para tarefas em sites (desligado) | navegador | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install browser-use@claude-plugins-official` |
 | `canva` | Cria e edita designs no Canva | design | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install canva@claude-plugins-official` |
 | `cc-safety-net` | Bloqueia comandos destrutivos (rm -rf, git reset --hard, push --force) e leitura de .env/chaves | segurança | [kenryu42/cc-marketplace](https://github.com/kenryu42/cc-marketplace) | MIT | 16/10/2026 | `/plugin install cc-safety-net@cc-marketplace` |
 | `chrome-devtools-mcp` | Controla e inspeciona o Chrome (Google) | programação | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install chrome-devtools-mcp@claude-plugins-official` |
@@ -998,7 +1002,7 @@ Pode copiar o kit inteiro ou só uma skill, mudar do seu jeito e republicar. Só
 as minhas são MIT; as de terceiros seguem a licença original, que está junto. Para mandar para alguém:
 
 ```text
-Kit do Claude em português, grátis: 314 skills, 297 agentes e 47 plugins, com .zip pra instalar no claude.ai.
+Kit do Claude em português, grátis: 317 skills, 297 agentes e 48 plugins, com .zip pra instalar no claude.ai.
 https://github.com/matheus-rib1108/meu-kit-claude-code
 ```
 

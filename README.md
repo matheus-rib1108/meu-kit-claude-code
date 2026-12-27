@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Meu kit do Claude Code: 314 skills, 297 agentes, 33 plugins e 5 conectores MCP. Instale em 1 comando." width="100%">
+  <img src="assets/banner-light.svg" alt="Meu kit do Claude Code: 314 skills, 297 agentes, 47 plugins e 5 conectores MCP. Instale em 1 comando." width="100%">
 </picture>
 
-![última atualização](https://img.shields.io/badge/%C3%BAltima%20atualiza%C3%A7%C3%A3o-27%2F12%2F2026-2ea44f) ![skills](https://img.shields.io/badge/skills-314-blue) ![agentes](https://img.shields.io/badge/agentes-297-blue) ![plugins](https://img.shields.io/badge/plugins-33-blue) ![MCP](https://img.shields.io/badge/MCP-5-blue) ![claude.ai](https://img.shields.io/badge/claude.ai-12-orange)
+![última atualização](https://img.shields.io/badge/%C3%BAltima%20atualiza%C3%A7%C3%A3o-27%2F12%2F2026-2ea44f) ![skills](https://img.shields.io/badge/skills-314-blue) ![agentes](https://img.shields.io/badge/agentes-297-blue) ![plugins](https://img.shields.io/badge/plugins-47-blue) ![MCP](https://img.shields.io/badge/MCP-5-blue) ![claude.ai](https://img.shields.io/badge/claude.ai-12-orange)
 
 Tudo o que eu uso no [Claude Code](https://claude.com/claude-code), num lugar só: **314 skills**,
-**297 agentes**, **33 plugins**, **5 conectores MCP** (sem nenhuma chave), os hooks,
+**297 agentes**, **47 plugins**, **5 conectores MCP** (sem nenhuma chave), os hooks,
 o que está ativado na [minha conta claude.ai](#minha-conta-claudeai) e o meu `CLAUDE.md` com a tabela
 "pedido → quem faz", que diz ao Claude qual agente ou skill usar em cada pedido.
 
@@ -840,10 +840,11 @@ Ficam em [`agents/`](agents) e vão para `~/.claude/agents`. Fonte: [VoltAgent/a
 | [`qa-expert`](agents/qa-expert.md) | Estratégia e plano de testes | qualidade-e-seguranca | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | MIT | 15/10/2026 |
 | [`security-auditor`](agents/security-auditor.md) | Auditoria de segurança | qualidade-e-seguranca | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | MIT | 15/10/2026 |
 
-## Plugins (33)
+## Plugins (47)
 
 | Plugin | O que faz | Área | Fonte | Licença | Entrou | Instalar |
 |---|---|---|---|---|---|---|
+| `agent-sdk-dev` |  |  | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 27/12/2026 | `/plugin install agent-sdk-dev@claude-plugins-official` |
 | `agent-skills` |  |  | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | ver fonte | 26/10/2026 | `/plugin install agent-skills@addy-agent-skills` |
 | `andrej-karpathy-skills` |  |  | [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | ver fonte | 26/10/2026 | `/plugin install andrej-karpathy-skills@karpathy-skills` |
 | `browser-use` | Usa o seu Chrome logado para tarefas em sites | navegador | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install browser-use@claude-plugins-official` |
@@ -853,13 +854,20 @@ Ficam em [`agents/`](agents) e vão para `~/.claude/agents`. Fonte: [VoltAgent/a
 | `claude-code-setup` | Analisa o projeto e sugere hooks, skills e MCPs que faltam | produtividade | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 16/10/2026 | `/plugin install claude-code-setup@claude-plugins-official` |
 | `claude-hud` | Barra de status com % de contexto e limites de 5 h/semana | produtividade | [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) | MIT | 16/10/2026 | `/plugin install claude-hud@claude-hud` |
 | `claude-md-management` | Mantém o CLAUDE.md atualizado | produtividade | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install claude-md-management@claude-plugins-official` |
+| `claude-mem` |  |  | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | ver fonte | 27/12/2026 | `/plugin install claude-mem@thedotmack` |
 | `claude-security` | Varredura profunda de vulnerabilidades | segurança | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install claude-security@claude-plugins-official` |
+| `code-review` |  |  | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 27/12/2026 | `/plugin install code-review@claude-plugins-official` |
 | `code-simplifier` | Deixa o código mais limpo | programação | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install code-simplifier@claude-plugins-official` |
+| `commit-commands` |  |  | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 27/12/2026 | `/plugin install commit-commands@claude-plugins-official` |
 | `context-mode` |  (desligado) |  | [mksglu/context-mode](https://github.com/mksglu/context-mode) | ver fonte | 26/10/2026 | `/plugin install context-mode@context-mode` |
 | `context7` | Documentação atualizada das bibliotecas | programação | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install context7@claude-plugins-official` |
 | `diagram-design` |  |  | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | ver fonte | 26/10/2026 | `/plugin install diagram-design@diagram-design` |
 | `ecc` |  |  | [affaan-m/ECC](https://github.com/affaan-m/ECC) | ver fonte | 11/11/2026 | `/plugin install ecc@ecc` |
 | `expo` | Apps de celular com Expo/React Native (instalado desligado) (desligado) | apps | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install expo@claude-plugins-official` |
+| `feature-dev` |  |  | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 27/12/2026 | `/plugin install feature-dev@claude-plugins-official` |
+| `figma` |  |  | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 27/12/2026 | `/plugin install figma@claude-plugins-official` |
+| `frontend-design` |  |  | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 27/12/2026 | `/plugin install frontend-design@claude-plugins-official` |
+| `hookify` |  |  | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 27/12/2026 | `/plugin install hookify@claude-plugins-official` |
 | `hyperframes` | Vídeos em HTML renderizados em MP4 (HeyGen) | vídeo | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install hyperframes@claude-plugins-official` |
 | `impeccable` |  |  | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | ver fonte | 26/10/2026 | `/plugin install impeccable@impeccable` |
 | `lgpd-skills` |  |  | [goul4rt/lgpd-skills](https://github.com/goul4rt/lgpd-skills) | ver fonte | 26/10/2026 | `/plugin install lgpd-skills@lgpd-skills` |
@@ -867,16 +875,22 @@ Ficam em [`agents/`](agents) e vão para `~/.claude/agents`. Fonte: [VoltAgent/a
 | `mattpocock-skills` |  |  | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 26/10/2026 | `/plugin install mattpocock-skills@claude-plugins-official` |
 | `mercadopago` | Integração oficial do Mercado Pago (Pix, cartão) | pagamentos | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install mercadopago@claude-plugins-official` |
 | `modern-web-guidance` | Boas práticas web atuais (Chrome) | sites | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install modern-web-guidance@claude-plugins-official` |
+| `playwright` |  |  | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 27/12/2026 | `/plugin install playwright@claude-plugins-official` |
+| `plugin-dev` |  |  | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 27/12/2026 | `/plugin install plugin-dev@claude-plugins-official` |
 | `ponytail` | "Dev sênior preguiçoso": reaproveita o que existe e escreve menos código | programação | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | MIT | 16/10/2026 | `/plugin install ponytail@ponytail` |
+| `pr-review-toolkit` |  |  | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 27/12/2026 | `/plugin install pr-review-toolkit@claude-plugins-official` |
 | `pyright-lsp` | Entende Python de verdade (tipos) | programação | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install pyright-lsp@claude-plugins-official` |
 | `remember` | Memória contínua entre conversas (desligado) | produtividade | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install remember@claude-plugins-official` |
 | `security-guidance` | Avisa na hora quando um código inseguro é escrito | segurança | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install security-guidance@claude-plugins-official` |
 | `session-report` | Relatório de onde os tokens foram gastos | produtividade | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install session-report@claude-plugins-official` |
+| `skill-creator` |  |  | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 27/12/2026 | `/plugin install skill-creator@claude-plugins-official` |
 | `stripe` | Integração oficial do Stripe | pagamentos | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install stripe@claude-plugins-official` |
+| `supabase` |  |  | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 27/12/2026 | `/plugin install supabase@claude-plugins-official` |
 | `taste-skill` |  |  | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | ver fonte | 27/10/2026 | `/plugin install taste-skill@taste-skill` |
 | `telegram` | Conversa com o Claude Code pelo Telegram (desligado) | produtividade | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install telegram@claude-plugins-official` |
 | `typescript-lsp` | Entende TypeScript de verdade | programação | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 15/10/2026 | `/plugin install typescript-lsp@claude-plugins-official` |
 | `ui-craft` |  |  | [educlopez/ui-craft](https://github.com/educlopez/ui-craft) | ver fonte | 27/10/2026 | `/plugin install ui-craft@ui-craft` |
+| `vercel` |  |  | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ver fonte | 27/12/2026 | `/plugin install vercel@claude-plugins-official` |
 
 ## Conectores MCP (5, [`mcp/.mcp.json`](mcp/.mcp.json))
 
@@ -984,7 +998,7 @@ Pode copiar o kit inteiro ou só uma skill, mudar do seu jeito e republicar. Só
 as minhas são MIT; as de terceiros seguem a licença original, que está junto. Para mandar para alguém:
 
 ```text
-Kit do Claude em português, grátis: 314 skills, 297 agentes e 33 plugins, com .zip pra instalar no claude.ai.
+Kit do Claude em português, grátis: 314 skills, 297 agentes e 47 plugins, com .zip pra instalar no claude.ai.
 https://github.com/matheus-rib1108/meu-kit-claude-code
 ```
 

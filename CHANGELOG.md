@@ -2,6 +2,23 @@
 
 Tudo o que entrou (**+**), mudou (**~**) ou saiu (**−**) do kit, em cada atualização. Gerado sozinho pelo `sync-kit.ps1`.
 
+## 2026-12-27 16:07
+
+- + plugin `agent-sdk-dev@claude-plugins-official`
+- + plugin `claude-mem@thedotmack`
+- + plugin `code-review@claude-plugins-official`
+- + plugin `commit-commands@claude-plugins-official`
+- + plugin `feature-dev@claude-plugins-official`
+- + plugin `figma@claude-plugins-official`
+- + plugin `frontend-design@claude-plugins-official`
+- + plugin `hookify@claude-plugins-official`
+- + plugin `playwright@claude-plugins-official`
+- + plugin `plugin-dev@claude-plugins-official`
+- + plugin `pr-review-toolkit@claude-plugins-official`
+- + plugin `skill-creator@claude-plugins-official`
+- + plugin `supabase@claude-plugins-official`
+- + plugin `vercel@claude-plugins-official`
+
 ## 2026-12-27 15:49
 
 - + skill `explainer-video`

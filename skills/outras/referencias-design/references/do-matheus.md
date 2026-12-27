@@ -230,6 +230,7 @@ Só o conceito. Não repita a mesma combinação de conceito, fonte, paleta e gr
 
 ## 9. Plataforma de curso
 
+- **Calendário de quadradinhos por hábito:** cada cartão tem uma cor, um quadrado por dia (mais forte = mais feito) e o botão de marcar logo embaixo, tudo na mesma tela. (app de hábitos em SwiftUI, @junaid_jamel)
 - ⭐ **Trilha em blocos isométricos com tarefa de um minuto:** o caminho fica visível e o próximo passo é pequeno.
   - Usar: idioma, vocabulário, hábito. Não usar: curso técnico sem mostrar o conteúdo do bloco. [Dg4SFtNICsR](https://www.instagram.com/p/Dg4SFtNICsR/)
 - **Mapa de 100 passos com meta,** para enxergar o curso inteiro de uma vez.

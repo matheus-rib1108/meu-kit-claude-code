@@ -2406,6 +2406,13 @@
    "modo": "copia",
    "area": "outras",
    "descricao": "Create cinematic product videos from frontend projects or webpages with Remotion, real page captures, shot cards, the Ink Press template, beat sync and sound de"
+  },
+  "explainer-video": {
+   "fonte": "própria",
+   "licenca": "MIT",
+   "modo": "copia",
+   "area": "outras",
+   "descricao": ">-"
   }
  },
  "agentes": {
@@ -4905,7 +4912,8 @@
    "ponte-ias": "2026-12-15",
    "banca-de-codigo": "2026-12-16",
    "pedir-ao-chatgpt": "2026-12-17",
-   "video-shotcraft": "2026-12-26"
+   "video-shotcraft": "2026-12-26",
+   "explainer-video": "2026-12-27"
   },
   "agentes": {
    "accessibility-tester": "2026-10-15",
@@ -5368,6 +5376,7 @@
    "estilos-design": "bec14039ac13",
    "events": "e9fe00886827",
    "executing-plans": "4494a136cef9",
+   "explainer-video": "0ac3af0db08e",
    "ffmpeg-skill": "d95e061eaed7",
    "film-assembly": "fbd50c9cf4a5",
    "financas-pessoais": "a2f28d3c08d7",

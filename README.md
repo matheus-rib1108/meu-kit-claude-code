@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Meu kit do Claude Code: 313 skills, 297 agentes, 33 plugins e 5 conectores MCP. Instale em 1 comando." width="100%">
+  <img src="assets/banner-light.svg" alt="Meu kit do Claude Code: 314 skills, 297 agentes, 33 plugins e 5 conectores MCP. Instale em 1 comando." width="100%">
 </picture>
 
-![última atualização](https://img.shields.io/badge/%C3%BAltima%20atualiza%C3%A7%C3%A3o-27%2F12%2F2026-2ea44f) ![skills](https://img.shields.io/badge/skills-313-blue) ![agentes](https://img.shields.io/badge/agentes-297-blue) ![plugins](https://img.shields.io/badge/plugins-33-blue) ![MCP](https://img.shields.io/badge/MCP-5-blue) ![claude.ai](https://img.shields.io/badge/claude.ai-12-orange)
+![última atualização](https://img.shields.io/badge/%C3%BAltima%20atualiza%C3%A7%C3%A3o-27%2F12%2F2026-2ea44f) ![skills](https://img.shields.io/badge/skills-314-blue) ![agentes](https://img.shields.io/badge/agentes-297-blue) ![plugins](https://img.shields.io/badge/plugins-33-blue) ![MCP](https://img.shields.io/badge/MCP-5-blue) ![claude.ai](https://img.shields.io/badge/claude.ai-12-orange)
 
-Tudo o que eu uso no [Claude Code](https://claude.com/claude-code), num lugar só: **313 skills**,
+Tudo o que eu uso no [Claude Code](https://claude.com/claude-code), num lugar só: **314 skills**,
 **297 agentes**, **33 plugins**, **5 conectores MCP** (sem nenhuma chave), os hooks,
 o que está ativado na [minha conta claude.ai](#minha-conta-claudeai) e o meu `CLAUDE.md` com a tabela
 "pedido → quem faz", que diz ao Claude qual agente ou skill usar em cada pedido.
@@ -155,7 +155,7 @@ Ferramentas que aparecem muito em vídeos mas pedem conta, chave ou assinatura, 
 
 <a id="todas-as-skills"></a>
 
-## Skills (313: 306 copiadas, o resto só com link)
+## Skills (314: 307 copiadas, o resto só com link)
 
 ### Sites e design (13)
 
@@ -383,7 +383,7 @@ Ferramentas que aparecem muito em vídeos mas pedem conta, chave ou assinatura, 
 |---|---|---|---|---|---|
 | [`minecraft-construcoes`](skills/jogos/minecraft-construcoes) | Ajuda com Minecraft Java modado: Litematica, schematics, conversão de Bedrock para Java, comandos seguros e conflitos entre mods. | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/minecraft-construcoes.zip) | própria | MIT | 15/10/2026 |
 
-### Outras (novas, ainda sem área) (137)
+### Outras (novas, ainda sem área) (138)
 
 | Skill | O que faz | Baixar | Fonte | Licença | Entrou |
 |---|---|---|---|---|---|
@@ -438,6 +438,7 @@ Ferramentas que aparecem muito em vídeos mas pedem conta, chave ou assinatura, 
 | [`escrever-comunicados-escolares`](skills/outras/escrever-comunicados-escolares) | Redige mensagens para pais, alunos, coordenação e direção, pareceres descritivos, relatórios de turma, atas de reunião e e-mails institucionais com tom respeito | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/escrever-comunicados-escolares.zip) | própria | MIT | 19/11/2026 |
 | [`escrever-emails-e-whatsapp`](skills/outras/escrever-emails-e-whatsapp) | Escreve e-mails profissionais e mensagens de WhatsApp para clientes, colegas e instituições, incluindo cobrança, follow-up, proposta, resposta a reclamação e pr | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/escrever-emails-e-whatsapp.zip) | própria | MIT | 19/11/2026 |
 | [`estilos-design`](skills/outras/estilos-design) | Catálogo de 67 estilos visuais prontos (brutalism, neobrutalism, editorial, minimal, bento, glassmorphism, claymorphism, retro, vintage, riso, terracotta, premi | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/estilos-design.zip) | própria | MIT | 27/10/2026 |
+| [`explainer-video`](skills/outras/explainer-video) | >- | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/explainer-video.zip) | própria | MIT | 27/12/2026 |
 | [`film-assembly`](skills/outras/film-assembly) | Cut the final film with ffmpeg - normalise clips to one size/fps, join with cuts or crossfades (optionally snapped to music beats), lay narration over a ducked  | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/film-assembly.zip) | própria | MIT | 04/12/2026 |
 | [`fixing-accessibility`](skills/outras/fixing-accessibility) | Audit and fix HTML accessibility issues including ARIA labels, keyboard navigation, focus management, color contrast, and form errors. | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/fixing-accessibility.zip) | [ibelick/ui-skills](https://github.com/ibelick/ui-skills) | MIT | 27/10/2026 |
 | [`fixing-motion-performance`](skills/outras/fixing-motion-performance) | Audit and fix animation performance issues including layout thrashing, compositor properties, scroll-linked motion, and blur effects. | [.zip](https://github.com/matheus-rib1108/meu-kit-claude-code/releases/download/skills/fixing-motion-performance.zip) | [ibelick/ui-skills](https://github.com/ibelick/ui-skills) | MIT | 27/10/2026 |
@@ -983,7 +984,7 @@ Pode copiar o kit inteiro ou só uma skill, mudar do seu jeito e republicar. Só
 as minhas são MIT; as de terceiros seguem a licença original, que está junto. Para mandar para alguém:
 
 ```text
-Kit do Claude em português, grátis: 313 skills, 297 agentes e 33 plugins, com .zip pra instalar no claude.ai.
+Kit do Claude em português, grátis: 314 skills, 297 agentes e 33 plugins, com .zip pra instalar no claude.ai.
 https://github.com/matheus-rib1108/meu-kit-claude-code
 ```
 

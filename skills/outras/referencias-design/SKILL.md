@@ -1,18 +1,19 @@
 ---
 name: referencias-design
-description: Biblioteca de referências de design reais (sites premiados no Awwwards, Godly, Siteinspire, Land-book, Lapa Ninja e outros, mais de 500 sites) organizada por categoria (comércio local, landing, portfólio, e-commerce, SaaS, dashboard, dataviz, app), com análise de tipografia, paleta, grid, hero e movimento, tokens extraídos com SkillUI e um processo obrigatório "referência antes de código". Use SEMPRE que for criar ou refazer um site, landing page, loja, portfólio, app ou dashboard, quando o usuário pedir "faz um site bonito", "com cara de site caro", "sem cara de IA", "me dá referências", "sites parecidos com…", ou mandar um link de site que ele gostou.
+description: Biblioteca de referências de design reais (sites premiados no Awwwards, Godly, Siteinspire, Land-book, Lapa Ninja e outros, mais de 500 sites) organizada por categoria (comércio local, landing, portfólio, e-commerce, SaaS, dashboard, dataviz, app), com análise de tipografia, paleta, grid, hero e movimento, mais as ideias e os sites salvos pelo usuário, tokens extraídos com SkillUI e um processo obrigatório "referência antes de código". Use SEMPRE que for criar ou refazer um site, landing page, loja, portfólio, app ou dashboard, quando o usuário pedir "faz um site bonito", "com cara de site caro", "sem cara de IA", "me dá referências", "sites parecidos com…", ou mandar um link de site, post ou vídeo de design que ele gostou (guardar na biblioteca).
 ---
 
 # Referências de design
 
 IA sem referência entrega a média da internet. Esta skill obriga a começar por sites reais e bons.
 
-## Processo obrigatório (5 passos)
+## Processo obrigatório
 
+0. **Leia primeiro as ideias salvas pelo dono da skill**: `references/do-matheus.md`, só a seção do que vai fazer (hero, tipografia, cor, grade, movimento, componentes, 3D, app e painel, plataforma de curso, loja, vídeo, fugir da cara de IA). Escolha 1 ideia de hero, 1 de cor ou tipografia e no máximo 2 de movimento, e diga quais usou. Prefira as que não foram usadas nos últimos projetos. Os sites dele estão em `references/sites-do-matheus.csv` (url, o que pegar, estado do link): abra pelo menos 1 ao vivo.
 1. **Escolha 3 a 5 referências** do mesmo tipo de negócio ou do estilo que o cliente quer:
    - `references/biblioteca.md`: cerca de 50 sites com análise completa e tokens.
    - `references/lista-ampla.md`: mais de 500 sites, uma linha cada.
-   - Para **movimento/animação** (reel 21/12): 60fps.design (animações de apps reais), Design Spells (detalhes de interação), Prompt Motion (vídeos de produto com o prompt) e MotionSites (skill `motionsites-web-builder`).
+   - Para **movimento/animação** (reel 21/12): 60fps.design (animações de apps reais), Design Spells (detalhes de interação) e MotionSites (skill `motionsites-web-builder`).
 
    Misture pelo menos 1 do ramo do cliente com 1 de fora do ramo (é daí que vem a ideia que ninguém do ramo usou). Mostre as escolhidas ao usuário com 1 frase do porquê de cada uma.
 2. **Extraia os tokens** das que estão no ar:
@@ -37,6 +38,13 @@ IA sem referência entrega a média da internet. Esta skill obriga a começar po
 
    Corrija até as respostas serem "sim, nada, sim". Depois faça `impeccable` → `polish`.
 
+## A biblioteca cresce a cada link
+
+Quando o usuário mandar um vídeo, post ou site de design:
+1. Veja o conteúdo (skill `video-link` para vídeo) e procure o código ou endereço em `do-matheus.md` e `sites-do-matheus.csv`, para não repetir.
+2. Ideia nova: acrescente na seção certa de `do-matheus.md`, no mesmo formato (a ideia numa frase aplicável, Usar, Não usar, origem). Parecida com outra: melhore a que já existe. Passou de umas 400 linhas: junte as fracas.
+3. Site novo: uma linha no CSV, com o que pegar dele e o estado do link.
+4. Estes arquivos são públicos: nada de nome de cliente, contato, preço ou dado pessoal.
 ## O que os melhores têm em comum (resumo da pesquisa)
 
 - **Fonte própria ou incomum**, quase sempre em **par contrastante**: serifa + sans, ou sans + mono para rótulos.

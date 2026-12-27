@@ -2,6 +2,10 @@
 
 Tudo o que entrou (**+**), mudou (**~**) ou saiu (**−**) do kit, em cada atualização. Gerado sozinho pelo `sync-kit.ps1`.
 
+## 2026-12-27 04:17
+
+- ~ skill `playbook-que-prende`
+
 ## 2026-12-26 17:18
 
 - + skill `video-shotcraft`

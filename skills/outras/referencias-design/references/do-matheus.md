@@ -324,3 +324,5 @@ Só o conceito. Não repita a mesma combinação de conceito, fonte, paleta e gr
   - Usar: negócio com poucas imagens boas. Não usar: foto gerada passando por lugar, prato ou pessoa real. [Dg2nE25gxTa](https://www.instagram.com/p/Dg2nE25gxTa/)
 - **Estilos salvos para sair do comum:** jurídico escuro em vinho com pergunta direta; estúdio bege; preto e dourado com etapas numeradas; pixel art em off-white e azul.
   - Usar: como ponto de partida de clima. Não usar: a tela inteira igual. [DdZPRzDxO0b](https://www.instagram.com/p/DdZPRzDxO0b/) [DchEu1_B8Fr](https://www.instagram.com/p/DchEu1_B8Fr/) [DeyGbU1Aucj](https://www.instagram.com/p/DeyGbU1Aucj/) [DemfL7MDw-a](https://www.instagram.com/p/DemfL7MDw-a/)
+- **Faça o app parecer rápido:** o campo arruma o formato sozinho, o erro aparece ao sair do campo, a tela esqueleto entra no lugar da rodinha, o botão reage em 0,1 s, a opção mais usada já vem marcada e a espera mostra quanto falta.
+  - Usar: formulário, agendamento, busca e envio. Não usar: progresso inventado, nem mostrar pagamento ou horário como confirmado antes de o servidor responder. [DhgnWqSsdqw](https://www.instagram.com/reel/DhgnWqSsdqw/)

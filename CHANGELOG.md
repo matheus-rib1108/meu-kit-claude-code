@@ -2,6 +2,10 @@
 
 Tudo o que entrou (**+**), mudou (**~**) ou saiu (**−**) do kit, em cada atualização. Gerado sozinho pelo `sync-kit.ps1`.
 
+## 2027-01-01 16:13
+
+- ~ skill `referencias-design`
+
 ## 2026-12-28 23:20
 
 - ~ skill `referencias-design`

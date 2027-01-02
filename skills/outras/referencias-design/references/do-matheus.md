@@ -334,3 +334,5 @@ Só o conceito. Não repita a mesma combinação de conceito, fonte, paleta e gr
 - 01/01/2027 [Site de joalheria](https://www.tiktok.com/@tiomiranha_011/photo/7700322745904581906): verde-esmeralda escuro com dourado, todas as imagens no mesmo tom e video macro de 10 s da peca no hero.
 
 - 02/01/2027 https://www.instagram.com/reel/DhkOkfCvxaB/ : painéis por ramo (dente em 3D, refeição, mapa de frota). Ideia que serve: um objeto do ramo ocupa o centro da tela e a ficha com o valor fica ao lado; no anúncio, três demonstrações trocadas por miniatura.
+
+- 02/01/2027 · bibliotecas para site animado citadas por @kevin.snippet: Skiper UI, Magic UI, Origin Kit, Unlumen UI, Uiverse, Lenis, Anime.js, Spline, Particles Casberry. Conferir licença antes de usar. @jorgedaweb: entrelinha 1,5 no texto, 1,25 no subtítulo e 1 no título; cartão cresce em vez de trocar de tela. @code.xr: uma tela, uma animação, 6 segundos.

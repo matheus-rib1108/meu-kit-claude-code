@@ -332,3 +332,5 @@ Só o conceito. Não repita a mesma combinação de conceito, fonte, paleta e gr
   - Usar: um gráfico que responde a uma pergunta do dono do negócio. Não usar: painel inteiro copiado igual, nem React só por causa de uma animação. [DhoBcL2Ks-F](https://www.instagram.com/reel/DhoBcL2Ks-F/)
 - 01/01/2027 [Video que anda com a rolagem](https://www.tiktok.com/@tiomiranha_011/photo/7704861988299590920): obra virando casa pronta. Gerar o video (Google Flow) e ligar o tempo dele na rolagem; bom pra construtora, arquitetura e reforma.
 - 01/01/2027 [Site de joalheria](https://www.tiktok.com/@tiomiranha_011/photo/7700322745904581906): verde-esmeralda escuro com dourado, todas as imagens no mesmo tom e video macro de 10 s da peca no hero.
+
+- 02/01/2027 https://www.instagram.com/reel/DhkOkfCvxaB/ : painéis por ramo (dente em 3D, refeição, mapa de frota). Ideia que serve: um objeto do ramo ocupa o centro da tela e a ficha com o valor fica ao lado; no anúncio, três demonstrações trocadas por miniatura.
